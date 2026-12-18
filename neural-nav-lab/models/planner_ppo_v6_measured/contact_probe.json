@@ -1,0 +1,10 @@
+{
+  "expected_intentional_collision": true,
+  "native_contact_received": true,
+  "steps": 13,
+  "position": [
+    5.459766913497434,
+    5.000750702562906,
+    1.8824718612308018
+  ]
+}

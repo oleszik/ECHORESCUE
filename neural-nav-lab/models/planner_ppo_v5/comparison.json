@@ -1,0 +1,70 @@
+{
+  "scope": "50 development routes per model/stage; not selection or final cohort",
+  "selected_model": "runs/robustness_v5/seed2/checkpoint_000000262144.zip",
+  "rows": [
+    {
+      "model": "V4",
+      "stage": 0,
+      "episodes": 50,
+      "goals": 50,
+      "collisions": 0,
+      "mean_steps": 84.7
+    },
+    {
+      "model": "V4",
+      "stage": 1,
+      "episodes": 50,
+      "goals": 50,
+      "collisions": 0,
+      "mean_steps": 87.22
+    },
+    {
+      "model": "V4",
+      "stage": 2,
+      "episodes": 50,
+      "goals": 50,
+      "collisions": 0,
+      "mean_steps": 89.76
+    },
+    {
+      "model": "V4",
+      "stage": 3,
+      "episodes": 50,
+      "goals": 50,
+      "collisions": 0,
+      "mean_steps": 85.34
+    },
+    {
+      "model": "V5",
+      "stage": 0,
+      "episodes": 50,
+      "goals": 50,
+      "collisions": 0,
+      "mean_steps": 89.02
+    },
+    {
+      "model": "V5",
+      "stage": 1,
+      "episodes": 50,
+      "goals": 50,
+      "collisions": 0,
+      "mean_steps": 87.18
+    },
+    {
+      "model": "V5",
+      "stage": 2,
+      "episodes": 50,
+      "goals": 50,
+      "collisions": 0,
+      "mean_steps": 87.58
+    },
+    {
+      "model": "V5",
+      "stage": 3,
+      "episodes": 50,
+      "goals": 50,
+      "collisions": 0,
+      "mean_steps": 84.78
+    }
+  ]
+}

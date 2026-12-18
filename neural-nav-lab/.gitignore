@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+runs/
+gui_cutaway/build/
+gui_mission_view/build/
+/echorescue_nav/_ordered_components.so
+/echorescue_nav/_ordered_components_build.json

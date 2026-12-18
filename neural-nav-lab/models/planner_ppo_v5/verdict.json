@@ -1,0 +1,72 @@
+{
+  "stale_native_control_cycles": 178,
+  "max_pose_alignment_gap_s": 0.0,
+  "max_cpu_pose_error_m": 0.1190794078328793,
+  "max_native_pose_error_m": 0.11171242634321292,
+  "max_cpu_scan_age_s": 0.20000000000000284,
+  "max_native_scan_age_s": 0.6000000000000014,
+  "native_initial_yaw_min_rad": -3.0848286289417035,
+  "native_initial_yaw_max_rad": 3.1265914680631166,
+  "summary": [
+    {
+      "family": "connected_rooms",
+      "cpu_goals": 200,
+      "cpu_collisions": 0,
+      "native_goals": 20,
+      "native_collisions": 0,
+      "cpu_mean_steps": 77.35,
+      "native_mean_steps": 179.9,
+      "native_mean_path_m": 11.883160300158895,
+      "native_mean_control_ms": 18.620475061488115
+    },
+    {
+      "family": "corridor",
+      "cpu_goals": 200,
+      "cpu_collisions": 0,
+      "native_goals": 20,
+      "native_collisions": 0,
+      "cpu_mean_steps": 62.07,
+      "native_mean_steps": 138.6,
+      "native_mean_path_m": 9.345104801263863,
+      "native_mean_control_ms": 21.518654374737093
+    },
+    {
+      "family": "nested_deadend",
+      "cpu_goals": 200,
+      "cpu_collisions": 0,
+      "native_goals": 20,
+      "native_collisions": 0,
+      "cpu_mean_steps": 152.105,
+      "native_mean_steps": 314.95,
+      "native_mean_path_m": 19.29070971812801,
+      "native_mean_control_ms": 20.200511400399815
+    },
+    {
+      "family": "vertical_gates",
+      "cpu_goals": 200,
+      "cpu_collisions": 0,
+      "native_goals": 20,
+      "native_collisions": 0,
+      "cpu_mean_steps": 60.605,
+      "native_mean_steps": 146.4,
+      "native_mean_path_m": 8.20741010940226,
+      "native_mean_control_ms": 7.758949386312129
+    },
+    {
+      "family": "offset_rooms",
+      "cpu_goals": 200,
+      "cpu_collisions": 0,
+      "native_goals": 20,
+      "native_collisions": 0,
+      "cpu_mean_steps": 76.77,
+      "native_mean_steps": 179.1,
+      "native_mean_path_m": 11.766267990957205,
+      "native_mean_control_ms": 18.360954152059783
+    }
+  ],
+  "cpu_goals": 1000,
+  "native_goals": 100,
+  "max_settle_displacement_m": 0.2216387750714941,
+  "max_settle_speed_m_s": 0.044835396039436204,
+  "model_sha256": "9203b9c8c23067010828e62c2b9953d9ec81c63b78c1c0f194929fa61e6bd87b"
+}

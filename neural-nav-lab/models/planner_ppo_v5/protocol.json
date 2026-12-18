@@ -1,0 +1,56 @@
+{
+  "version": "heading-localization-delay-v5",
+  "families": [
+    "connected_rooms",
+    "corridor",
+    "nested_deadend",
+    "vertical_gates",
+    "offset_rooms"
+  ],
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "new_steps_per_seed": 65536,
+  "base_model": "planner_ppo_v4",
+  "fault_contract": {
+    "initial_yaw_rad": [
+      -3.141592653589793,
+      3.141592653589793
+    ],
+    "localization_bias_per_axis_m": [
+      -0.06,
+      0.06
+    ],
+    "random_walk_std_m_per_sqrt_s": 0.006,
+    "random_walk_bound_per_axis_m": 0.03,
+    "injected_scan_delay_seconds": [
+      0,
+      0.2
+    ],
+    "maximum_accepted_total_scan_age_seconds": 0.35,
+    "range_noise_std_m": 0.025,
+    "ray_dropout": 0.04
+  },
+  "development_cpu_seed_start": 2400000000,
+  "development_cpu_count_per_family": 20,
+  "development_native_seed_start": 2500000000,
+  "final_cpu_seed_start": 4000000000,
+  "final_cpu_count_per_family": 200,
+  "final_native_seed_start": 4100000000,
+  "final_native_count_per_family": 20,
+  "selection": "Development success descending; collisions ascending; mean steps ascending. Freeze policy and controller source before final tests.",
+  "gates": {
+    "cpu_minimum_success": 950,
+    "cpu_episodes": 1000,
+    "cpu_minimum_per_family_success": 180,
+    "cpu_maximum_collisions": 0,
+    "native_minimum_success": 95,
+    "native_episodes": 100,
+    "native_maximum_collisions": 0,
+    "native_maximum_settle_displacement_m": 0.3,
+    "native_maximum_settle_speed_m_s": 0.2
+  },
+  "scope": "Static V4 procedural geometry. Random initial heading with measured exact orientation; bounded position-only localization error; delayed native scans registered to interpolated measurement-time odometry. No moving obstacles, heading-estimate error, arbitrary drift, real acoustic physics or real aircraft qualification."
+}

@@ -1,0 +1,2885 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000000,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000001,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000002,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000003,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000004,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000005,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000006,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000007,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000008,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000009,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000010,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000011,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000012,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000013,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000014,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000015,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000016,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000017,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000018,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000019,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000020,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000021,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000022,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000023,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000024,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000025,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000026,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000027,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000028,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000029,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000030,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000031,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000032,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000033,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000034,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000035,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000036,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000037,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000038,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000039,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000040,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000041,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000042,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000043,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000044,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000045,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000046,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000047,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000048,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000049,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000050,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000051,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000052,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000053,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000054,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000055,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000056,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000057,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000058,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000059,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000060,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000061,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000062,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000063,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000064,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000065,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000066,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000067,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000068,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000069,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000070,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000071,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000072,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000073,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000074,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000075,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000076,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000077,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000078,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000079,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000080,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000081,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000082,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000083,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000084,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000085,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000086,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000087,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000088,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000089,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000090,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000091,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000092,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000093,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000094,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000095,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000096,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000097,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000098,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000099,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000100,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000101,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000102,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000103,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000104,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000105,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000106,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000107,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000108,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000109,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000110,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000111,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000112,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000113,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000114,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000115,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000116,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000117,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000118,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000119,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000120,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000121,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000122,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000123,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000124,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000125,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000126,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000127,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000128,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000129,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000130,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000131,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000132,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000133,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000134,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000135,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000136,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000137,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000138,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000139,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000140,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000141,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000142,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000143,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000144,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000145,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000146,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000147,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000148,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000149,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000150,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000151,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000152,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000153,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000154,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000155,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000156,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000157,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000158,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000159,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000160,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000161,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000162,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000163,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000164,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000165,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000166,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000167,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000168,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000169,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000170,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000171,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000172,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000173,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000174,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000175,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000176,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000177,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000178,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000179,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000180,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000181,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000182,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000183,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000184,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000185,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000186,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000187,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000188,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000189,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000190,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000191,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000192,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000193,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000194,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000195,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000196,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000197,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000198,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "continuous_reocclusion",
+      "seed": 15000000199,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000000,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000001,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000002,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000003,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000004,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000005,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000006,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000007,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000008,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000009,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000010,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000011,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000012,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000013,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000014,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000015,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000016,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000017,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000018,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000019,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000020,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000021,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000022,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000023,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000024,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000025,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000026,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000027,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000028,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000029,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000030,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000031,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000032,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000033,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000034,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000035,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000036,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000037,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000038,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000039,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000040,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000041,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000042,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000043,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000044,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000045,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000046,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000047,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000048,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000049,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000050,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000051,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000052,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000053,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000054,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000055,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000056,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000057,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000058,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000059,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000060,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000061,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000062,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000063,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000064,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000065,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000066,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000067,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000068,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000069,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000070,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000071,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000072,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000073,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000074,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000075,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000076,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000077,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000078,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000079,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000080,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000081,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000082,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000083,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000084,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000085,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000086,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000087,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000088,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000089,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000090,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000091,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000092,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000093,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000094,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000095,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000096,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000097,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000098,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000099,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000100,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000101,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000102,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000103,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000104,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000105,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000106,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000107,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000108,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000109,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000110,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000111,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000112,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000113,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000114,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000115,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000116,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000117,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000118,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000119,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000120,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000121,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000122,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000123,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000124,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000125,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000126,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000127,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000128,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000129,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000130,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000131,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000132,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000133,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000134,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000135,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000136,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000137,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000138,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000139,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000140,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000141,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000142,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000143,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000144,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000145,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000146,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000147,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000148,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000149,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000150,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000151,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000152,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000153,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000154,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000155,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000156,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000157,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000158,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000159,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000160,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000161,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000162,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000163,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000164,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000165,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000166,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000167,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000168,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000169,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000170,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000171,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000172,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000173,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000174,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000175,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000176,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000177,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000178,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000179,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000180,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000181,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000182,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000183,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000184,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000185,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000186,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000187,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000188,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000189,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000190,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000191,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000192,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000193,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000194,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000195,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000196,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000197,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000198,
+      "passed": true
+    },
+    {
+      "backend": "cpu",
+      "family": "occluded_reversal",
+      "seed": 15000000199,
+      "passed": true
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000000,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.38,
+          "drone_displacement_m": 2.220239169663257
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000001,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.0600000000000005,
+          "drone_displacement_m": 2.0023613623614733
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000002,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.1400000000000006,
+          "drone_displacement_m": 2.070785368065521
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000003,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.18,
+          "drone_displacement_m": 2.1209107334242483
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000004,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.18,
+          "drone_displacement_m": 2.0957636149394885
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000005,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 2.92,
+          "drone_displacement_m": 1.9675422713996948
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000006,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.2800000000000002,
+          "drone_displacement_m": 2.1897935358721337
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000007,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 2.76,
+          "drone_displacement_m": 1.8340565805569948
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000008,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 2.8999999999999995,
+          "drone_displacement_m": 1.9214952829931584
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000009,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.0199999999999996,
+          "drone_displacement_m": 2.024416838993102
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000010,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.3200000000000003,
+          "drone_displacement_m": 2.2298775083467355
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000011,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 2.7,
+          "drone_displacement_m": 1.80248999164533
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000012,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 1.8399999999999999,
+          "drone_displacement_m": 1.2648482002165709
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000013,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.48,
+          "drone_displacement_m": 2.2874005868222063
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000014,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.28,
+          "drone_displacement_m": 2.128512741747865
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000015,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.1399999999999997,
+          "drone_displacement_m": 2.0676677688612197
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000016,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.0200000000000005,
+          "drone_displacement_m": 2.0371376012934777
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000017,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.0199999999999996,
+          "drone_displacement_m": 2.014704866860127
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000018,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.3599999999999994,
+          "drone_displacement_m": 2.2606159448116316
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "continuous_reocclusion",
+      "seed": 15100000019,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 2.84,
+          "drone_displacement_m": 1.920522248045055
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000000,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 4.16,
+          "drone_displacement_m": 2.55767044375557
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000001,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 4.0600000000000005,
+          "drone_displacement_m": 2.6976508573244473
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000002,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.9199999999999995,
+          "drone_displacement_m": 2.594130071308929
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000003,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 4.02,
+          "drone_displacement_m": 2.6010941751889223
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000004,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.7199999999999998,
+          "drone_displacement_m": 2.4419654439015805
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000005,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.6399999999999997,
+          "drone_displacement_m": 2.449086511659172
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000006,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 4.16,
+          "drone_displacement_m": 2.7436193956635635
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000007,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.7399999999999998,
+          "drone_displacement_m": 2.516920525533843
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000008,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.7,
+          "drone_displacement_m": 2.473827757092498
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000009,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 4.039999999999999,
+          "drone_displacement_m": 2.682661274419094
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000010,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 4.06,
+          "drone_displacement_m": 2.678392210690612
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000011,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.4,
+          "drone_displacement_m": 2.26923340413267
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000012,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.8,
+          "drone_displacement_m": 2.5257813690835715
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000013,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.84,
+          "drone_displacement_m": 2.5734763935898153
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000014,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.8000000000000003,
+          "drone_displacement_m": 2.4630904225124186
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000015,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.6000000000000005,
+          "drone_displacement_m": 2.4463193755601096
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000016,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.6400000000000006,
+          "drone_displacement_m": 2.3782626560560454
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000017,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 4.42,
+          "drone_displacement_m": 2.9476319539425186
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000018,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 4.04,
+          "drone_displacement_m": 2.7060014806183825
+        }
+      ]
+    },
+    {
+      "backend": "native",
+      "family": "occluded_reversal",
+      "seed": 15100000019,
+      "passed": true,
+      "gap_records": [
+        {
+          "duration_s": 3.6,
+          "drone_displacement_m": 2.399950736381572
+        }
+      ]
+    }
+  ]
+}

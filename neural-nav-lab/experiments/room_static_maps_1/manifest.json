@@ -1,0 +1,40 @@
+{
+  "maps": {
+    "34010001000": {
+      "file": "static-34010001000.json",
+      "map_id": "echorescue-survey-34010001000",
+      "sha256": "3e816071ec89bd123d5eae2c367bee6705400e1b5647d289ad9b2457efe9d634"
+    },
+    "44010000000": {
+      "file": "static-44010000000.json",
+      "map_id": "echorescue-survey-44010000000",
+      "sha256": "1b7986754a6c788576db1c20f251ce1ca6b8c0bb659334cd5dbbcc468764d6c6"
+    },
+    "48010000000": {
+      "file": "static-48010000000.json",
+      "map_id": "echorescue-survey-48010000000",
+      "sha256": "9c61988b19ba8710558fe8eee209fa68bfacce75affe65bb1c95acb52c05ab78"
+    },
+    "51010000000": {
+      "file": "static-51010000000.json",
+      "map_id": "echorescue-survey-51010000000",
+      "sha256": "103f4b0c8e09fdf53066ed9121bb83cb2c6e761a488cbe86f9b5cedfd2403f44"
+    },
+    "51010000001": {
+      "file": "static-51010000001.json",
+      "map_id": "echorescue-survey-51010000001",
+      "sha256": "294bf50f11397a66248b155ef7658225e9c8c762b9cf7d836850ace9398c1ae4"
+    },
+    "51010000002": {
+      "file": "static-51010000002.json",
+      "map_id": "echorescue-survey-51010000002",
+      "sha256": "d239cb607573d0bc2406c49d37d67b10114831b8d984060cbaa978b19248e3bb"
+    },
+    "51010000003": {
+      "file": "static-51010000003.json",
+      "map_id": "echorescue-survey-51010000003",
+      "sha256": "5e78f67df4626bf92d77d97d4e9e96337330141a6d581b6559c89f1579d972d9"
+    }
+  },
+  "scope": "Publish privileged STATIC geometry as an explicitly declared map prior.\n\nThis changes the information available to the robot and defines a separate\nknown-map experiment. Mover identities/paths and evaluator witnesses are excluded.\n"
+}

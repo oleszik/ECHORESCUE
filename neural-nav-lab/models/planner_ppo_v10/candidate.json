@@ -1,0 +1,252 @@
+{
+  "status": "passed_cpu_and_native_outage_gates",
+  "selected": {
+    "name": "base",
+    "model": "models/planner_ppo_v9/model.zip",
+    "goals": 60,
+    "collisions": 0,
+    "mean_steps": 153.83333333333334,
+    "episodes": 60,
+    "scenario_failures": 0
+  },
+  "model_sha256": "9fa3eab82f145c31e77abcc5f6624cb7d3b0a3f2c0ab2622e56d814271befb4e",
+  "source_sha256": {
+    "echorescue_nav/dynamic_measured.py": "d5f12b4050457cf1725e3b7f72efbe16766329d25ba1dd80e31db704876e3e7b",
+    "echorescue_nav/dynamic_gap_tracking.py": "5dfd7eb563b96fe3dab53415bfa2f5e6cc741378e2effabb234b58d0e5a81bee",
+    "echorescue_nav/dynamic_gap_env.py": "4e3e18098072e3a9d9283dfacdb6d1963476b4577e863ebc96f3fa1ec612b8a3",
+    "echorescue_nav/dynamic_structure.py": "21da02f5ff0bc6b836856fb34cfabdc4fa15ff8ee09733a3c9b9e85ce767e34d",
+    "echorescue_nav/dynamic_scenes.py": "0920bc3de21ca8fa303b4118bd2b05c62c86722542de20913f2ced6c913bccab",
+    "echorescue_nav/dynamic_sensing.py": "b7cdabf4981373563fd9d0930b47f18996ddaa60b32ee3489638302c6bc834c8",
+    "echorescue_nav/dynamic_env.py": "fd557899128c8a7cd09838ffd2c090c347b290510cc67ae1b30ea033b97fc50e",
+    "echorescue_nav/dynamic_native.py": "4f57617ee073d06bf83d96874364c85097414b5db719104f570b2b36850a9636",
+    "echorescue_nav/robust_sensing.py": "b01426a343367f841161de7d42453a8c7f55a11b9888ac88b6aa2486b4bb61c5",
+    "echorescue_nav/robust_env.py": "d85d6ab58a9c4c93fca85a3999e294fbdb12e2da784cf972b83b533b952a08c2",
+    "echorescue_nav/robust_native.py": "73ca06a01917ae3264890e3d42a1bc6d02dd9c837e126015073d20ab5d601578",
+    "echorescue_nav/generalization.py": "181661adbf421f3789ed71b23e22863292152a09f8db1ac30f51d12d5712daff",
+    "echorescue_nav/detour_scenes.py": "6b4b1ba860192a01a8eba211187e20f99b41bde19428c97f4a6dcb544810a1d5",
+    "echorescue_nav/mapping.py": "4b73acc6ad864e516df5c0c60698f2a895d4821eb526b6cdb180a44410d406d0",
+    "echorescue_nav/search.py": "028098b9c6b5857f294d3ba0b11501343f0c517a3886109fb0d6f61a213d1f8e",
+    "echorescue_nav/selected_search.py": "aa902b8189ad474697e6be22787e02e051d7f87a63c5932af152214098e4796f",
+    "echorescue_nav/env.py": "1567b0afe5abf5b8fd031d70dd1329e3661f55d38e559acbab45b729df11b72a",
+    "echorescue_nav/safety.py": "2de3766581a8d205110e3f719f7f9fcb78f1f4b068d3164a413585fcd303af41",
+    "echorescue_nav/geometry.py": "f63a63e7f2de5f2c2eb37a40976d62b0ca8ff7d175f9a0e366355878e24b7633",
+    "echorescue_nav/gazebo_env.py": "3b6b8c9dcaa301a9a02613ceae9856ece671790e78de24e501c1979dd43d4de7",
+    "echorescue_nav/gazebo.py": "6f8ef44ebb7528e7d5f4d90b11b234fe56572d9b32618decbc9165087eb582a3",
+    "echorescue_nav/generalization_gazebo.py": "506748fc103e567783e8aa2411bff3a896d9591efd16fa7eb8fa59a0af70657b",
+    "echorescue_nav/stress_scenes.py": "1e6d738a8ba07624708a56ad71c08bf2bdfa107fbc82d7118a7eece1cd68f4cf",
+    "echorescue_nav/stress_env.py": "41d4804f2985ccb67299f6031868d84f358f556f267db5efbf88b25a10be0ae6",
+    "echorescue_nav/stress_native.py": "32d0bd845903b2cc9463e1bed40dd55e33bb15265e2c7b9b3d22afda0d96333b",
+    "echorescue_nav/reveal_scenes.py": "554f341e11a85a9e0d082dd3e2e5891f23ec9abb2e797e37dc4e247cfe2a2b5f",
+    "echorescue_nav/reveal_env.py": "e1df3968936f607fd8008f37e0bb39351a6d1f3789d0103b3bde8ee25c6a3629",
+    "echorescue_nav/reveal_native.py": "cb9e8465d69b8116703b58c17cf94fe2979c5e04b87bd0a9c12215803d1edb09",
+    "echorescue_nav/reveal_evidence.py": "6e829354464b3ba63926a914546d6adfbcc70584f9dedb636be3613f8aae729a",
+    "echorescue_nav/continuous_scenes.py": "06d791db7ccb34dd38d5d0642ffd8e797fef1ac080a473d21da3e41f0fc1d6bc",
+    "echorescue_nav/continuous_env.py": "46589dcc30b0a3912ab8e67ebf20bb152f57eec571d1ca06931cccc8b2f23f47",
+    "echorescue_nav/continuous_native.py": "f7cf7833bda33d6b71904cddc8505078ad3394b87f39ef78bdeca56810130110",
+    "echorescue_nav/continuous_evidence.py": "a5cdb2b6714096868ee50fe7c8d63ec7f4257d8bea8321fc3fcd709b7144176b",
+    "echorescue_nav/outage_scenes.py": "62109e28a61ede3dc7ce162ee15a69fab467b23ffbedb9af49d806502c4751c9",
+    "echorescue_nav/outage_env.py": "bd9fd583c8716c409c83aa023ae2823bfdf0f9671a3ad3657b0f1d9a9e1496e3",
+    "echorescue_nav/outage_native.py": "d4c0d8ee2bf9bf954ec0dfb7d1651aa603ff2c623648ff995c6afbf73fbd271b",
+    "echorescue_nav/outage_safety.py": "4d81f41e831d7a1f9227f39d63737c7312aaadfbf2de625982ab54a15023644b",
+    "echorescue_nav/outage_audit.py": "5ba6cd06196def0709a7d260a044a309e9acb47dc8a0d142b3fbd14a216d4803"
+  },
+  "protocol": {
+    "version": "outage-recovery-v10",
+    "families": [
+      "short_outage",
+      "long_outage",
+      "hidden_turn_outage"
+    ],
+    "base_model": "models/planner_ppo_v9/model.zip",
+    "base_steps": 360448,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "new_steps_per_seed": 16384,
+    "development_seed": 16030000000,
+    "development_count_per_family": 20,
+    "final_cpu_seed": 17000000000,
+    "final_cpu_count_per_family": 200,
+    "final_native_seed": 17100000000,
+    "final_native_count_per_family": 20,
+    "regression_seeds": {
+      "static": 3000010000,
+      "v6": 17200000000,
+      "v7": 17300000000,
+      "v8": 17400000000,
+      "v9": 17500000000
+    },
+    "selection": "V9 plus3 fine-tunes with the same recovery guard: all60 development scenario/trace audits required, then goals desc, collisions asc, mean steps asc. Separate legacy-guard comparison uses unchanged V9 weights and matched60 routes. Freeze weights+38 source files before regressions/cold holdouts.",
+    "cpu_gate": {
+      "episodes": 600,
+      "min_goals": 570,
+      "min_family_goals": 180,
+      "max_collisions": 0,
+      "min_dynamic_clearance_m": 0.1
+    },
+    "native_gate": {
+      "episodes": 60,
+      "min_goals": 57,
+      "min_family_goals": 18,
+      "max_collisions": 0,
+      "min_dynamic_clearance_m": 0.1,
+      "max_motion_error_m": 0.15,
+      "min_actor_displacement_m": 0.5,
+      "max_hover_displacement_m": 0.3,
+      "max_hover_speed_m_s": 0.2
+    },
+    "scenario_gate": {
+      "prior_actor_track": true,
+      "post_actor_track": true,
+      "max_post_actor_track_delay_s": 2.0,
+      "min_completed_stale_short_s": 0.7,
+      "min_completed_stale_long_s": 2.2,
+      "max_nonzero_stale_commands": 0,
+      "max_recovery_release_delay_s": 2.0,
+      "min_hidden_blind_turns": 1,
+      "min_hidden_actor_shift_m": 0.2,
+      "independent_trace_audit_required": true
+    },
+    "recovery": {
+      "stale_age_s": 0.35,
+      "distinct_fresh_scans": 3,
+      "ramp_seconds": 1.0,
+      "initial_command_norm": 0.15,
+      "normal_command_norm": 0.5,
+      "motion_tracks_flushed_on_stale": true,
+      "controller_inputs": "Measured frame, sensor age, estimated pose, velocity, mission goal; no outage schedule or actor future."
+    },
+    "faults": {
+      "short_outage_duration_s": [
+        1.0,
+        1.4
+      ],
+      "long_outage_duration_s": [
+        2.6,
+        3.0
+      ],
+      "hidden_outage_duration_s": [
+        2.6,
+        3.0
+      ],
+      "short_long_start_s": [
+        5.0,
+        5.2
+      ],
+      "hidden_start_s": [
+        4.0,
+        4.2
+      ],
+      "hidden_turn_s": [
+        5.0,
+        5.25
+      ],
+      "hidden_speed_m_s": [
+        0.48,
+        0.55
+      ],
+      "hidden_return_extent_y_m": [
+        5.4,
+        6.1
+      ],
+      "sensor": "Controller-side LiDAR delivery suppression. IMU and noisy pose continue. Frames retain original timestamps, no free-space fallback."
+    },
+    "regression_gate": {
+      "min_success_fraction": 0.95,
+      "max_collisions": 0,
+      "counts": {
+        "static": 100,
+        "v6": 100,
+        "v7": 90,
+        "v8": 90,
+        "v9": 90
+      }
+    },
+    "scope": "Single drone in bounded room; scripted horizontal actors. Outages begin ahead of the actor, not arbitrary imminent-contact blindness. Freshness confirmation/ramp is a conservative confidence heuristic, not intent prediction or a Bayesian belief. Nominal route conflicts verified; no real aircraft or realistic acoustic propagation claim."
+  },
+  "results": {
+    "summary": [
+      {
+        "family": "short_outage",
+        "cpu_goals": 200,
+        "native_goals": 20,
+        "native_min_clearance_m": 0.5809965594321395,
+        "min_native_completed_stale_s": 0.8799999999999999,
+        "max_native_actor_track_delay_s": 0.6878600640046546,
+        "max_native_release_delay_s": 0.6878600640046546,
+        "min_native_actor_shift_during_loss_m": 0.029926871419220902,
+        "min_native_hidden_blind_turns": 0
+      },
+      {
+        "family": "long_outage",
+        "cpu_goals": 200,
+        "native_goals": 20,
+        "native_min_clearance_m": 0.40929885688012557,
+        "min_native_completed_stale_s": 2.5599999999999996,
+        "max_native_actor_track_delay_s": 0.7364829533527377,
+        "max_native_release_delay_s": 0.7364829533527377,
+        "min_native_actor_shift_during_loss_m": 0.8992393892825357,
+        "min_native_hidden_blind_turns": 0
+      },
+      {
+        "family": "hidden_turn_outage",
+        "cpu_goals": 200,
+        "native_goals": 20,
+        "native_min_clearance_m": 0.5681151002945871,
+        "min_native_completed_stale_s": 2.4000000000000004,
+        "max_native_actor_track_delay_s": 0.7566392113237841,
+        "max_native_release_delay_s": 0.7566392113237841,
+        "min_native_actor_shift_during_loss_m": 0.3715853851637827,
+        "min_native_hidden_blind_turns": 1
+      }
+    ],
+    "cpu_goals": 600,
+    "native_goals": 60,
+    "cpu_collisions": 0,
+    "native_collisions": 0,
+    "cpu_min_clearance_m": 0.6099406683511076,
+    "native_min_clearance_m": 0.40929885688012557,
+    "max_native_motion_error_m": 0.022181038032416556,
+    "min_native_actor_displacement_m": 2.418578468436011,
+    "max_native_sensor_age_s": 3.26,
+    "native_stale_control_cycles": 1701,
+    "native_nonzero_stale_commands": 0,
+    "native_best_effort_cycles": 158,
+    "max_arrival_hold_displacement_m": 0.23804921907869342,
+    "max_arrival_hold_speed_m_s": 0.07296384189150382,
+    "model_sha256": "9fa3eab82f145c31e77abcc5f6624cb7d3b0a3f2c0ab2622e56d814271befb4e",
+    "matched_guard_comparison": {
+      "recovery": {
+        "goals": 60,
+        "collisions": 0,
+        "trace_contract_passes": 60,
+        "mean_steps": 153.83333333333334
+      },
+      "legacy": {
+        "goals": 60,
+        "collisions": 0,
+        "trace_contract_passes": 0,
+        "mean_steps": 152.66666666666666
+      }
+    }
+  },
+  "evidence_sha256": {
+    "resume-check.json": "ba0e657b805aab141f0c2229cb1ca331d75eaf569a66347012641f2abc5b3cb6",
+    "final_native.json": "2e586340ed43abc700c07ef225fa4b7cf3c3220b25ec8056558150124321143a",
+    "dev_base.json": "2abb1f77276bcbaf3aa3d793bd4ea2723ea9a9ff31dfbed8f4cba88906792d26",
+    "protocol.json": "e93aa76e172beeaeaac7a1881dd04ee0886547b3ac79a128b24d3f3bdc67312a",
+    "v6_regression.json": "f91af4e4a9afd0fdb6608fbe40bdcbd95d9c527d7bdcfc6f73004f1bfb3f23b6",
+    "scenario_validation.json": "23bee6f1f7997c6f351353d8a6b96d7806ea43f8a5b0787296d68d90b2023be0",
+    "dev_legacy.json": "b11f317e0dd1a65de9c7cdf26dd4547ddc36643522d4558f888b708e88c81c88",
+    "trace_contract_audit.json": "9ce458cbb26d2e56febf1e8137da08ccd6c7455ff76ad126aec7d1dbf8c32e6f",
+    "final_cpu.json": "9a17b5a466afc61ad95aad14befcd8191407ac5dd8d2659d0022154563dbd210",
+    "v7_regression.json": "f4b5f1cacb5c30dd07c73db4bf3ec53c4fc0aa9239c7139db2e4f3083df3407d",
+    "v8_regression.json": "ed640be6970d707c8caf838805c8a56d93c77cffb4e62e1f5876dd53ab39fe50",
+    "static_regression.json": "51d123856536b93990f729dab2130003a959aaa7ef018a541442a5ab65bbbbf4",
+    "v9_regression.json": "4937f9851ed0c2a3b093b49ad91920f19a85041edde9cfc3abc01c47acaa5db9",
+    "verdict.json": "b92a1a337678d189253de62108204614f11442fdd3a3d90997c3664c6b902623",
+    "selection.json": "e5cdc65a27dca2a6fada1a409ebb7ffe9dcdbda28fa0be55e2bd66882c49e591"
+  }
+}

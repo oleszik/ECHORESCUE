@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "before": {
+    "runs/reveal_v8/seed0/checkpoint_000000360448.zip": "9fa3eab82f145c31e77abcc5f6624cb7d3b0a3f2c0ab2622e56d814271befb4e",
+    "runs/reveal_v8/seed0/training.json": "37eb3339f95a0b66d35f29b339c5b1803f502c22f7c5ac75c791e8a0b976dfc5"
+  },
+  "after": {
+    "runs/reveal_v8/seed0/checkpoint_000000360448.zip": "9fa3eab82f145c31e77abcc5f6624cb7d3b0a3f2c0ab2622e56d814271befb4e",
+    "runs/reveal_v8/seed0/training.json": "37eb3339f95a0b66d35f29b339c5b1803f502c22f7c5ac75c791e8a0b976dfc5"
+  },
+  "resume": {
+    "resumed": true,
+    "remaining_before": 0,
+    "steps": 360448
+  }
+}

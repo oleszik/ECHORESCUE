@@ -1,0 +1,68 @@
+{
+  "version": "reveal-reocclusion-v8",
+  "families": [
+    "varied_reveal",
+    "reoccluded_short",
+    "reoccluded_long"
+  ],
+  "base_model": "models/planner_ppo_v7/model.zip",
+  "base_steps": 327680,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "new_steps_per_seed": 32768,
+  "development_seed": 12030000000,
+  "development_count_per_family": 30,
+  "static_regression_seed": 3000008000,
+  "v6_regression_seed": 13200000000,
+  "v7_regression_seed": 13300000000,
+  "final_cpu_seed": 13000000000,
+  "final_cpu_count_per_family": 300,
+  "final_native_seed": 13100000000,
+  "final_native_count_per_family": 30,
+  "selection": "Base plus3 fine-tunes on90 development routes; goals desc,collisions asc,mean steps asc; freeze before holdouts",
+  "cpu_gate": {
+    "episodes": 900,
+    "min_goals": 855,
+    "min_family_goals": 270,
+    "max_collisions": 0,
+    "min_dynamic_clearance_m": 0.1
+  },
+  "native_gate": {
+    "episodes": 90,
+    "min_goals": 86,
+    "min_family_goals": 27,
+    "max_collisions": 0,
+    "min_dynamic_clearance_m": 0.1,
+    "max_motion_error_m": 0.15,
+    "min_actor_displacement_m": 0.5,
+    "max_hover_displacement_m": 0.3,
+    "max_hover_speed_m_s": 0.2
+  },
+  "scenario_gate": {
+    "varied_initial_visibility_max": 0.25,
+    "later_visibility_min": 0.5,
+    "initial_reocclusion_visibility_min": 0.5,
+    "min_completed_gaps": 1,
+    "min_prior_tracked_gaps": 1,
+    "min_track_reacquisitions": 1,
+    "max_reacquire_delay_s": 2.0,
+    "short_gap_s": 2.0,
+    "long_gap_s": 6.0,
+    "max_survey_hold_error_m": 0.3,
+    "reference_reveal_distance_spread_m": 0.5
+  },
+  "regression_gate": {
+    "static_min_goals": 95,
+    "static_family_min": 18,
+    "v6_min_goals": 95,
+    "v6_family_min": 23,
+    "v7_min_goals": 86,
+    "v7_family_min": 27,
+    "max_collisions": 0
+  },
+  "mission": "Survey6s/10s for short/long reocclusion, safety and physics active; navigation after fixed timer, final goal never changed for success checking. Holds included in120s limit. No actor truth controls hold timing.",
+  "scope": "Randomized screen position/thickness/extent and actor distance; initial reveal plus surveyed visible-hidden-visible. This does not qualify arbitrary continuous-flight reocclusion or long-term hidden-motion inference. Native nominal actor speed<=0.55; feedback cap0.8; drone cap0.75; V7 sensing/safety unchanged."
+}

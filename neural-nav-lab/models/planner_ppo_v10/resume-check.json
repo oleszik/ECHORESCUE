@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "before": {
+    "runs/outage_v10/seed0/checkpoint_000000376832.zip": "e8f760cf7b2bfcc3c526399305ff2b2a078d1b64d47544fb76172f8adc0d4f7d",
+    "runs/outage_v10/seed0/training.json": "1eda06945b9974292a04c624062646fe18aab25de20dbc7ce551cbc776858d6f"
+  },
+  "after": {
+    "runs/outage_v10/seed0/checkpoint_000000376832.zip": "e8f760cf7b2bfcc3c526399305ff2b2a078d1b64d47544fb76172f8adc0d4f7d",
+    "runs/outage_v10/seed0/training.json": "1eda06945b9974292a04c624062646fe18aab25de20dbc7ce551cbc776858d6f"
+  },
+  "resume": {
+    "resumed": true,
+    "remaining_before": 0,
+    "steps": 376832
+  }
+}

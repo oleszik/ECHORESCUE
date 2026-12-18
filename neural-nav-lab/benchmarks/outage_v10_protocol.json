@@ -1,0 +1,116 @@
+{
+  "version": "outage-recovery-v10",
+  "families": [
+    "short_outage",
+    "long_outage",
+    "hidden_turn_outage"
+  ],
+  "base_model": "models/planner_ppo_v9/model.zip",
+  "base_steps": 360448,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "new_steps_per_seed": 16384,
+  "development_seed": 16030000000,
+  "development_count_per_family": 20,
+  "final_cpu_seed": 17000000000,
+  "final_cpu_count_per_family": 200,
+  "final_native_seed": 17100000000,
+  "final_native_count_per_family": 20,
+  "regression_seeds": {
+    "static": 3000010000,
+    "v6": 17200000000,
+    "v7": 17300000000,
+    "v8": 17400000000,
+    "v9": 17500000000
+  },
+  "selection": "V9 plus3 fine-tunes with the same recovery guard: all60 development scenario/trace audits required, then goals desc, collisions asc, mean steps asc. Separate legacy-guard comparison uses unchanged V9 weights and matched60 routes. Freeze weights+38 source files before regressions/cold holdouts.",
+  "cpu_gate": {
+    "episodes": 600,
+    "min_goals": 570,
+    "min_family_goals": 180,
+    "max_collisions": 0,
+    "min_dynamic_clearance_m": 0.1
+  },
+  "native_gate": {
+    "episodes": 60,
+    "min_goals": 57,
+    "min_family_goals": 18,
+    "max_collisions": 0,
+    "min_dynamic_clearance_m": 0.1,
+    "max_motion_error_m": 0.15,
+    "min_actor_displacement_m": 0.5,
+    "max_hover_displacement_m": 0.3,
+    "max_hover_speed_m_s": 0.2
+  },
+  "scenario_gate": {
+    "prior_actor_track": true,
+    "post_actor_track": true,
+    "max_post_actor_track_delay_s": 2.0,
+    "min_completed_stale_short_s": 0.7,
+    "min_completed_stale_long_s": 2.2,
+    "max_nonzero_stale_commands": 0,
+    "max_recovery_release_delay_s": 2.0,
+    "min_hidden_blind_turns": 1,
+    "min_hidden_actor_shift_m": 0.2,
+    "independent_trace_audit_required": true
+  },
+  "recovery": {
+    "stale_age_s": 0.35,
+    "distinct_fresh_scans": 3,
+    "ramp_seconds": 1.0,
+    "initial_command_norm": 0.15,
+    "normal_command_norm": 0.5,
+    "motion_tracks_flushed_on_stale": true,
+    "controller_inputs": "Measured frame, sensor age, estimated pose, velocity, mission goal; no outage schedule or actor future."
+  },
+  "faults": {
+    "short_outage_duration_s": [
+      1.0,
+      1.4
+    ],
+    "long_outage_duration_s": [
+      2.6,
+      3.0
+    ],
+    "hidden_outage_duration_s": [
+      2.6,
+      3.0
+    ],
+    "short_long_start_s": [
+      5.0,
+      5.2
+    ],
+    "hidden_start_s": [
+      4.0,
+      4.2
+    ],
+    "hidden_turn_s": [
+      5.0,
+      5.25
+    ],
+    "hidden_speed_m_s": [
+      0.48,
+      0.55
+    ],
+    "hidden_return_extent_y_m": [
+      5.4,
+      6.1
+    ],
+    "sensor": "Controller-side LiDAR delivery suppression. IMU and noisy pose continue. Frames retain original timestamps, no free-space fallback."
+  },
+  "regression_gate": {
+    "min_success_fraction": 0.95,
+    "max_collisions": 0,
+    "counts": {
+      "static": 100,
+      "v6": 100,
+      "v7": 90,
+      "v8": 90,
+      "v9": 90
+    }
+  },
+  "scope": "Single drone in bounded room; scripted horizontal actors. Outages begin ahead of the actor, not arbitrary imminent-contact blindness. Freshness confirmation/ramp is a conservative confidence heuristic, not intent prediction or a Bayesian belief. Nominal route conflicts verified; no real aircraft or realistic acoustic propagation claim."
+}

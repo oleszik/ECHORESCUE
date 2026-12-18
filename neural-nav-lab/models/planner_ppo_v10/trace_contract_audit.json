@@ -1,0 +1,6605 @@
+{
+  "passed": true,
+  "rows": [
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000000,
+      "passed": true,
+      "cycles": 151,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000001,
+      "passed": true,
+      "cycles": 155,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000002,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000003,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000004,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000005,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 7,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000006,
+      "passed": true,
+      "cycles": 141,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000007,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000008,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000009,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000010,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000011,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000012,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000013,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000014,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000015,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000016,
+      "passed": true,
+      "cycles": 139,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000017,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000018,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000019,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000020,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000021,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000022,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 7,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000023,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000024,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000025,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000026,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000027,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000028,
+      "passed": true,
+      "cycles": 141,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000029,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000030,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000031,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000032,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000033,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000034,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000035,
+      "passed": true,
+      "cycles": 155,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000036,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000037,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000038,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000039,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000040,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000041,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000042,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000043,
+      "passed": true,
+      "cycles": 151,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000044,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000045,
+      "passed": true,
+      "cycles": 141,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000046,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000047,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000048,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000049,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000050,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000051,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000052,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000053,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000054,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000055,
+      "passed": true,
+      "cycles": 142,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000056,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000057,
+      "passed": true,
+      "cycles": 152,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000058,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000059,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000060,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000061,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000062,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000063,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000064,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000065,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000066,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000067,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000068,
+      "passed": true,
+      "cycles": 153,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000069,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000070,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000071,
+      "passed": true,
+      "cycles": 140,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000072,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000073,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000074,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000075,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000076,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000077,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000078,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000079,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000080,
+      "passed": true,
+      "cycles": 198,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000081,
+      "passed": true,
+      "cycles": 140,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000082,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000083,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000084,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000085,
+      "passed": true,
+      "cycles": 140,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000086,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000087,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000088,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000089,
+      "passed": true,
+      "cycles": 142,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000090,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000091,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000092,
+      "passed": true,
+      "cycles": 141,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000093,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000094,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000095,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000096,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000097,
+      "passed": true,
+      "cycles": 151,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000098,
+      "passed": true,
+      "cycles": 155,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000099,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000100,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000101,
+      "passed": true,
+      "cycles": 152,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000102,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000103,
+      "passed": true,
+      "cycles": 142,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000104,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000105,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000106,
+      "passed": true,
+      "cycles": 142,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000107,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000108,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 15,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000109,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000110,
+      "passed": true,
+      "cycles": 153,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000111,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000112,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000113,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000114,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000115,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000116,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000117,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000118,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000119,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000120,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000121,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000122,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000123,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000124,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000125,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000126,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000127,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000128,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000129,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000130,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000131,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000132,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000133,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000134,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000135,
+      "passed": true,
+      "cycles": 137,
+      "blind_cycles": 7,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000136,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000137,
+      "passed": true,
+      "cycles": 137,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000138,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000139,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000140,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000141,
+      "passed": true,
+      "cycles": 141,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000142,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000143,
+      "passed": true,
+      "cycles": 155,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000144,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 7,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000145,
+      "passed": true,
+      "cycles": 140,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000146,
+      "passed": true,
+      "cycles": 155,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000147,
+      "passed": true,
+      "cycles": 151,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000148,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000149,
+      "passed": true,
+      "cycles": 142,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000150,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000151,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 7,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000152,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 7,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000153,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000154,
+      "passed": true,
+      "cycles": 155,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000155,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000156,
+      "passed": true,
+      "cycles": 140,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000157,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000158,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000159,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000160,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000161,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000162,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000163,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000164,
+      "passed": true,
+      "cycles": 152,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000165,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000166,
+      "passed": true,
+      "cycles": 152,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000167,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000168,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000169,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 15,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000170,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000171,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000172,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000173,
+      "passed": true,
+      "cycles": 142,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000174,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000175,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000176,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000177,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000178,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000179,
+      "passed": true,
+      "cycles": 151,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000180,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000181,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000182,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000183,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000184,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000185,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000186,
+      "passed": true,
+      "cycles": 142,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000187,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000188,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 10,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000189,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000190,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000191,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000192,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000193,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000194,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000195,
+      "passed": true,
+      "cycles": 143,
+      "blind_cycles": 8,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000196,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 12,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000197,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000198,
+      "passed": true,
+      "cycles": 190,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "short_outage",
+      "seed": 17000000199,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 9,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000000,
+      "passed": true,
+      "cycles": 153,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000001,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000002,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000003,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000004,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000005,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000006,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000007,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000008,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000009,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000010,
+      "passed": true,
+      "cycles": 198,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000011,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000012,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000013,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000014,
+      "passed": true,
+      "cycles": 185,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000015,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000016,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000017,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000018,
+      "passed": true,
+      "cycles": 152,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000019,
+      "passed": true,
+      "cycles": 152,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000020,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000021,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000022,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000023,
+      "passed": true,
+      "cycles": 152,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000024,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000025,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000026,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000027,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000028,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000029,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000030,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000031,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000032,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000033,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000034,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000035,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000036,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000037,
+      "passed": true,
+      "cycles": 151,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000038,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000039,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000040,
+      "passed": true,
+      "cycles": 186,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000041,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000042,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000043,
+      "passed": true,
+      "cycles": 153,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000044,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000045,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000046,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000047,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000048,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000049,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000050,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000051,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000052,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000053,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000054,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000055,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000056,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000057,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000058,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000059,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000060,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000061,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000062,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000063,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000064,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000065,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000066,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000067,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000068,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000069,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000070,
+      "passed": true,
+      "cycles": 171,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000071,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000072,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000073,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000074,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000075,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000076,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000077,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000078,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000079,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000080,
+      "passed": true,
+      "cycles": 200,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000081,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000082,
+      "passed": true,
+      "cycles": 189,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000083,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000084,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000085,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000086,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000087,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000088,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000089,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000090,
+      "passed": true,
+      "cycles": 152,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000091,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000092,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000093,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000094,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000095,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000096,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000097,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000098,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000099,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000100,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000101,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000102,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000103,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000104,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000105,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000106,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000107,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000108,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 31,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000109,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000110,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000111,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000112,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000113,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000114,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000115,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000116,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000117,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000118,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000119,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000120,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000121,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000122,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000123,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000124,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000125,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000126,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000127,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000128,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000129,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000130,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000131,
+      "passed": true,
+      "cycles": 153,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000132,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000133,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000134,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000135,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000136,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000137,
+      "passed": true,
+      "cycles": 144,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000138,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000139,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000140,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000141,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000142,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000143,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000144,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000145,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000146,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 31,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000147,
+      "passed": true,
+      "cycles": 151,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000148,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000149,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000150,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000151,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 23,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000152,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000153,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000154,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000155,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000156,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000157,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000158,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000159,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000160,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000161,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000162,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000163,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000164,
+      "passed": true,
+      "cycles": 155,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000165,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000166,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000167,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000168,
+      "passed": true,
+      "cycles": 168,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000169,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 31,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000170,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000171,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000172,
+      "passed": true,
+      "cycles": 151,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000173,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000174,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000175,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000176,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000177,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000178,
+      "passed": true,
+      "cycles": 145,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000179,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000180,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000181,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000182,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000183,
+      "passed": true,
+      "cycles": 191,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000184,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000185,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000186,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000187,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000188,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000189,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000190,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000191,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000192,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000193,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000194,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000195,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000196,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000197,
+      "passed": true,
+      "cycles": 146,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000198,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "long_outage",
+      "seed": 17000000199,
+      "passed": true,
+      "cycles": 147,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000000,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000001,
+      "passed": true,
+      "cycles": 169,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000002,
+      "passed": true,
+      "cycles": 176,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000003,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000004,
+      "passed": true,
+      "cycles": 167,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000005,
+      "passed": true,
+      "cycles": 151,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000006,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000007,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000008,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000009,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000010,
+      "passed": true,
+      "cycles": 174,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000011,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000012,
+      "passed": true,
+      "cycles": 168,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000013,
+      "passed": true,
+      "cycles": 171,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000014,
+      "passed": true,
+      "cycles": 176,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000015,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000016,
+      "passed": true,
+      "cycles": 174,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000017,
+      "passed": true,
+      "cycles": 174,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000018,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000019,
+      "passed": true,
+      "cycles": 167,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000020,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000021,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000022,
+      "passed": true,
+      "cycles": 174,
+      "blind_cycles": 23,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000023,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000024,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000025,
+      "passed": true,
+      "cycles": 169,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000026,
+      "passed": true,
+      "cycles": 179,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000027,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000028,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000029,
+      "passed": true,
+      "cycles": 167,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000030,
+      "passed": true,
+      "cycles": 171,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000031,
+      "passed": true,
+      "cycles": 168,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000032,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000033,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000034,
+      "passed": true,
+      "cycles": 171,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000035,
+      "passed": true,
+      "cycles": 177,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000036,
+      "passed": true,
+      "cycles": 185,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000037,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000038,
+      "passed": true,
+      "cycles": 151,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000039,
+      "passed": true,
+      "cycles": 155,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000040,
+      "passed": true,
+      "cycles": 187,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000041,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000042,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000043,
+      "passed": true,
+      "cycles": 170,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000044,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000045,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000046,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000047,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000048,
+      "passed": true,
+      "cycles": 177,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000049,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000050,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000051,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000052,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000053,
+      "passed": true,
+      "cycles": 174,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000054,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000055,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000056,
+      "passed": true,
+      "cycles": 167,
+      "blind_cycles": 31,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000057,
+      "passed": true,
+      "cycles": 176,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000058,
+      "passed": true,
+      "cycles": 167,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000059,
+      "passed": true,
+      "cycles": 183,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000060,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000061,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000062,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000063,
+      "passed": true,
+      "cycles": 169,
+      "blind_cycles": 31,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000064,
+      "passed": true,
+      "cycles": 182,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000065,
+      "passed": true,
+      "cycles": 171,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000066,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000067,
+      "passed": true,
+      "cycles": 173,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000068,
+      "passed": true,
+      "cycles": 169,
+      "blind_cycles": 31,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000069,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000070,
+      "passed": true,
+      "cycles": 169,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000071,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000072,
+      "passed": true,
+      "cycles": 185,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000073,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000074,
+      "passed": true,
+      "cycles": 167,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000075,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000076,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000077,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000078,
+      "passed": true,
+      "cycles": 180,
+      "blind_cycles": 23,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000079,
+      "passed": true,
+      "cycles": 182,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000080,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 31,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000081,
+      "passed": true,
+      "cycles": 168,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000082,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000083,
+      "passed": true,
+      "cycles": 167,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000084,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000085,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000086,
+      "passed": true,
+      "cycles": 153,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000087,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000088,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000089,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000090,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000091,
+      "passed": true,
+      "cycles": 153,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000092,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000093,
+      "passed": true,
+      "cycles": 168,
+      "blind_cycles": 23,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000094,
+      "passed": true,
+      "cycles": 150,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000095,
+      "passed": true,
+      "cycles": 172,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000096,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000097,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000098,
+      "passed": true,
+      "cycles": 170,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000099,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000100,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000101,
+      "passed": true,
+      "cycles": 171,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000102,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000103,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 23,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000104,
+      "passed": true,
+      "cycles": 153,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000105,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000106,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000107,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000108,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000109,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000110,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000111,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000112,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000113,
+      "passed": true,
+      "cycles": 151,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000114,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000115,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000116,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000117,
+      "passed": true,
+      "cycles": 170,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000118,
+      "passed": true,
+      "cycles": 152,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000119,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000120,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000121,
+      "passed": true,
+      "cycles": 167,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000122,
+      "passed": true,
+      "cycles": 183,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000123,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000124,
+      "passed": true,
+      "cycles": 155,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000125,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000126,
+      "passed": true,
+      "cycles": 189,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000127,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000128,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000129,
+      "passed": true,
+      "cycles": 183,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000130,
+      "passed": true,
+      "cycles": 168,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000131,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000132,
+      "passed": true,
+      "cycles": 174,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000133,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000134,
+      "passed": true,
+      "cycles": 168,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000135,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000136,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000137,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000138,
+      "passed": true,
+      "cycles": 178,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000139,
+      "passed": true,
+      "cycles": 182,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000140,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000141,
+      "passed": true,
+      "cycles": 153,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000142,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000143,
+      "passed": true,
+      "cycles": 173,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000144,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000145,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000146,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000147,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000148,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000149,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000150,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000151,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 23,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000152,
+      "passed": true,
+      "cycles": 175,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000153,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000154,
+      "passed": true,
+      "cycles": 192,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000155,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000156,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000157,
+      "passed": true,
+      "cycles": 155,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000158,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000159,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 24,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000160,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000161,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000162,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 23,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000163,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000164,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000165,
+      "passed": true,
+      "cycles": 173,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000166,
+      "passed": true,
+      "cycles": 176,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000167,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000168,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000169,
+      "passed": true,
+      "cycles": 167,
+      "blind_cycles": 31,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000170,
+      "passed": true,
+      "cycles": 173,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000171,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000172,
+      "passed": true,
+      "cycles": 173,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000173,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000174,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000175,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000176,
+      "passed": true,
+      "cycles": 181,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000177,
+      "passed": true,
+      "cycles": 184,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000178,
+      "passed": true,
+      "cycles": 161,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000179,
+      "passed": true,
+      "cycles": 180,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000180,
+      "passed": true,
+      "cycles": 157,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000181,
+      "passed": true,
+      "cycles": 149,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000182,
+      "passed": true,
+      "cycles": 169,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000183,
+      "passed": true,
+      "cycles": 187,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000184,
+      "passed": true,
+      "cycles": 154,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000185,
+      "passed": true,
+      "cycles": 175,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000186,
+      "passed": true,
+      "cycles": 159,
+      "blind_cycles": 29,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000187,
+      "passed": true,
+      "cycles": 148,
+      "blind_cycles": 26,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000188,
+      "passed": true,
+      "cycles": 174,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000189,
+      "passed": true,
+      "cycles": 155,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000190,
+      "passed": true,
+      "cycles": 156,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000191,
+      "passed": true,
+      "cycles": 175,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000192,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000193,
+      "passed": true,
+      "cycles": 171,
+      "blind_cycles": 23,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000194,
+      "passed": true,
+      "cycles": 174,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000195,
+      "passed": true,
+      "cycles": 158,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000196,
+      "passed": true,
+      "cycles": 181,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000197,
+      "passed": true,
+      "cycles": 162,
+      "blind_cycles": 27,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000198,
+      "passed": true,
+      "cycles": 182,
+      "blind_cycles": 28,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "cpu",
+      "family": "hidden_turn_outage",
+      "seed": 17000000199,
+      "passed": true,
+      "cycles": 173,
+      "blind_cycles": 25,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000000,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000001,
+      "passed": true,
+      "cycles": 181,
+      "blind_cycles": 14,
+      "releases": 2,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000002,
+      "passed": true,
+      "cycles": 174,
+      "blind_cycles": 18,
+      "releases": 2,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000003,
+      "passed": true,
+      "cycles": 187,
+      "blind_cycles": 18,
+      "releases": 2,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000004,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 16,
+      "releases": 2,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000005,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000006,
+      "passed": true,
+      "cycles": 168,
+      "blind_cycles": 17,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000007,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000008,
+      "passed": true,
+      "cycles": 168,
+      "blind_cycles": 18,
+      "releases": 2,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000009,
+      "passed": true,
+      "cycles": 169,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000010,
+      "passed": true,
+      "cycles": 160,
+      "blind_cycles": 15,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000011,
+      "passed": true,
+      "cycles": 165,
+      "blind_cycles": 15,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000012,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 15,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000013,
+      "passed": true,
+      "cycles": 167,
+      "blind_cycles": 15,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000014,
+      "passed": true,
+      "cycles": 164,
+      "blind_cycles": 18,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000015,
+      "passed": true,
+      "cycles": 176,
+      "blind_cycles": 14,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000016,
+      "passed": true,
+      "cycles": 166,
+      "blind_cycles": 13,
+      "releases": 2,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000017,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 11,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000018,
+      "passed": true,
+      "cycles": 163,
+      "blind_cycles": 13,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "short_outage",
+      "seed": 17100000019,
+      "passed": true,
+      "cycles": 169,
+      "blind_cycles": 15,
+      "releases": 2,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000000,
+      "passed": true,
+      "cycles": 175,
+      "blind_cycles": 32,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000001,
+      "passed": true,
+      "cycles": 210,
+      "blind_cycles": 37,
+      "releases": 3,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000002,
+      "passed": true,
+      "cycles": 181,
+      "blind_cycles": 37,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000003,
+      "passed": true,
+      "cycles": 215,
+      "blind_cycles": 39,
+      "releases": 2,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000004,
+      "passed": true,
+      "cycles": 240,
+      "blind_cycles": 38,
+      "releases": 6,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000005,
+      "passed": true,
+      "cycles": 173,
+      "blind_cycles": 33,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000006,
+      "passed": true,
+      "cycles": 177,
+      "blind_cycles": 36,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000007,
+      "passed": true,
+      "cycles": 176,
+      "blind_cycles": 36,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000008,
+      "passed": true,
+      "cycles": 179,
+      "blind_cycles": 39,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000009,
+      "passed": true,
+      "cycles": 181,
+      "blind_cycles": 34,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000010,
+      "passed": true,
+      "cycles": 175,
+      "blind_cycles": 37,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000011,
+      "passed": true,
+      "cycles": 174,
+      "blind_cycles": 36,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000012,
+      "passed": true,
+      "cycles": 213,
+      "blind_cycles": 36,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000013,
+      "passed": true,
+      "cycles": 182,
+      "blind_cycles": 34,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000014,
+      "passed": true,
+      "cycles": 183,
+      "blind_cycles": 37,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000015,
+      "passed": true,
+      "cycles": 184,
+      "blind_cycles": 33,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000016,
+      "passed": true,
+      "cycles": 235,
+      "blind_cycles": 36,
+      "releases": 2,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000017,
+      "passed": true,
+      "cycles": 173,
+      "blind_cycles": 32,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000018,
+      "passed": true,
+      "cycles": 171,
+      "blind_cycles": 32,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "long_outage",
+      "seed": 17100000019,
+      "passed": true,
+      "cycles": 213,
+      "blind_cycles": 35,
+      "releases": 3,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000000,
+      "passed": true,
+      "cycles": 176,
+      "blind_cycles": 33,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000001,
+      "passed": true,
+      "cycles": 215,
+      "blind_cycles": 36,
+      "releases": 2,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000002,
+      "passed": true,
+      "cycles": 183,
+      "blind_cycles": 37,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000003,
+      "passed": true,
+      "cycles": 184,
+      "blind_cycles": 37,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000004,
+      "passed": true,
+      "cycles": 187,
+      "blind_cycles": 34,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000005,
+      "passed": true,
+      "cycles": 187,
+      "blind_cycles": 33,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000006,
+      "passed": true,
+      "cycles": 188,
+      "blind_cycles": 36,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000007,
+      "passed": true,
+      "cycles": 200,
+      "blind_cycles": 37,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000008,
+      "passed": true,
+      "cycles": 183,
+      "blind_cycles": 38,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000009,
+      "passed": true,
+      "cycles": 179,
+      "blind_cycles": 33,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000010,
+      "passed": true,
+      "cycles": 188,
+      "blind_cycles": 37,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000011,
+      "passed": true,
+      "cycles": 180,
+      "blind_cycles": 34,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000012,
+      "passed": true,
+      "cycles": 182,
+      "blind_cycles": 36,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000013,
+      "passed": true,
+      "cycles": 184,
+      "blind_cycles": 34,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000014,
+      "passed": true,
+      "cycles": 180,
+      "blind_cycles": 38,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000015,
+      "passed": true,
+      "cycles": 194,
+      "blind_cycles": 32,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000016,
+      "passed": true,
+      "cycles": 190,
+      "blind_cycles": 33,
+      "releases": 2,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000017,
+      "passed": true,
+      "cycles": 183,
+      "blind_cycles": 30,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000018,
+      "passed": true,
+      "cycles": 177,
+      "blind_cycles": 32,
+      "releases": 1,
+      "violations": []
+    },
+    {
+      "backend": "native",
+      "family": "hidden_turn_outage",
+      "seed": 17100000019,
+      "passed": true,
+      "cycles": 187,
+      "blind_cycles": 33,
+      "releases": 1,
+      "violations": []
+    }
+  ]
+}

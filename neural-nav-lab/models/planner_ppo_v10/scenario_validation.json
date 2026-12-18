@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "summary": [
+    {
+      "backend": "cpu",
+      "episodes": 600
+    },
+    {
+      "backend": "native",
+      "episodes": 60
+    }
+  ],
+  "invalid": []
+}

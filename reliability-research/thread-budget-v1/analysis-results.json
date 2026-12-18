@@ -1,0 +1,103 @@
+{
+  "snapshot_unix": 1793134177.4943311,
+  "completed": 14,
+  "successes": 8,
+  "failures": 6,
+  "failure_timings": [
+    {
+      "case": "evaluation-001",
+      "category": "return_clearance_or_disarm_failure",
+      "watchdog_requests": 1,
+      "real_time_factor": 0.6646583378657263,
+      "last_icp_before_land": {
+        "wall": 1793132022.113989,
+        "ratio": 0.540364,
+        "compute_s": 0.101616
+      },
+      "first_icp_after_land": {
+        "wall": 1793132023.3001053,
+        "ratio": 0.532379,
+        "compute_s": 0.048567
+      },
+      "icp_output_gap_s": 1.1861162185668945
+    },
+    {
+      "case": "evaluation-002",
+      "category": "return_clearance_or_disarm_failure",
+      "watchdog_requests": 1,
+      "real_time_factor": 0.6409943080991871,
+      "last_icp_before_land": {
+        "wall": 1793132159.1574433,
+        "ratio": 0.574003,
+        "compute_s": 0.03518
+      },
+      "first_icp_after_land": {
+        "wall": 1793132160.7118726,
+        "ratio": 0.554825,
+        "compute_s": 0.06116
+      },
+      "icp_output_gap_s": 1.554429292678833
+    },
+    {
+      "case": "evaluation-003",
+      "category": "return_clearance_or_disarm_failure",
+      "watchdog_requests": 1,
+      "real_time_factor": 0.5355321887864388,
+      "last_icp_before_land": {
+        "wall": 1793132273.5140693,
+        "ratio": 0.569213,
+        "compute_s": 0.035067
+      },
+      "first_icp_after_land": {
+        "wall": 1793132275.2712824,
+        "ratio": 0.639237,
+        "compute_s": 0.046624
+      },
+      "icp_output_gap_s": 1.7572131156921387
+    },
+    {
+      "case": "evaluation-005",
+      "category": "return_clearance_or_disarm_failure",
+      "watchdog_requests": 1,
+      "real_time_factor": 0.6690031893922549,
+      "last_icp_before_land": {
+        "wall": 1793132552.6904073,
+        "ratio": 0.60836,
+        "compute_s": 0.051419
+      },
+      "first_icp_after_land": {
+        "wall": 1793132553.6212049,
+        "ratio": 0.602837,
+        "compute_s": 0.053705
+      },
+      "icp_output_gap_s": 0.9307975769042969
+    },
+    {
+      "case": "evaluation-011",
+      "category": "return_clearance_or_disarm_failure",
+      "watchdog_requests": 1,
+      "real_time_factor": 0.677269359796967,
+      "last_icp_before_land": {
+        "wall": 1793133531.3805957,
+        "ratio": 0.622897,
+        "compute_s": 0.072394
+      },
+      "first_icp_after_land": {
+        "wall": 1793133532.4427664,
+        "ratio": 0.61197,
+        "compute_s": 0.063459
+      },
+      "icp_output_gap_s": 1.0621707439422607
+    },
+    {
+      "case": "evaluation-014",
+      "category": "false_person_report",
+      "watchdog_requests": 0,
+      "real_time_factor": 0.8268247472616462,
+      "last_icp_before_land": null,
+      "first_icp_after_land": null,
+      "icp_output_gap_s": null
+    }
+  ],
+  "scope": "Timing correlation, not proof of causal improvement from the proposed profile"
+}

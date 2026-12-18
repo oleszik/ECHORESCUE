@@ -1,0 +1,5432 @@
+{
+  "run": "runs/model-search/candidate_262k_dense_predictive",
+  "clearance": 0.4,
+  "episodes": 200,
+  "scene_seed": 50000,
+  "results": [
+    {
+      "level": 0,
+      "success_rate": 0.98,
+      "collision_rate": 0.0,
+      "seconds": 8.203063382999972,
+      "rows": [
+        {
+          "seed": 50000,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4230011173987683,
+          "interventions": 1,
+          "steps": 52
+        },
+        {
+          "seed": 50001,
+          "success": false,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.6102510790846299,
+          "interventions": 6,
+          "steps": 240
+        },
+        {
+          "seed": 50002,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.40547077587657443,
+          "interventions": 2,
+          "steps": 40
+        },
+        {
+          "seed": 50003,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4477955279761162,
+          "interventions": 2,
+          "steps": 49
+        },
+        {
+          "seed": 50004,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44638757904623444,
+          "interventions": 0,
+          "steps": 72
+        },
+        {
+          "seed": 50005,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.40948599220601517,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50006,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.3767012451096453,
+          "interventions": 9,
+          "steps": 32
+        },
+        {
+          "seed": 50007,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4112788848427309,
+          "interventions": 4,
+          "steps": 41
+        },
+        {
+          "seed": 50008,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4372108692797776,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50009,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.36055347253911824,
+          "interventions": 2,
+          "steps": 32
+        },
+        {
+          "seed": 50010,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44766603914290076,
+          "interventions": 0,
+          "steps": 30
+        },
+        {
+          "seed": 50011,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4445798068829835,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50012,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43395959744811036,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50013,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.41984751708653745,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50014,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43051884035935817,
+          "interventions": 3,
+          "steps": 49
+        },
+        {
+          "seed": 50015,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4152529419884224,
+          "interventions": 15,
+          "steps": 21
+        },
+        {
+          "seed": 50016,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42362047523971336,
+          "interventions": 6,
+          "steps": 50
+        },
+        {
+          "seed": 50017,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44649446312940044,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50018,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4270098061887042,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50019,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43829467368971187,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50020,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4162192423805977,
+          "interventions": 0,
+          "steps": 30
+        },
+        {
+          "seed": 50021,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4260637558632689,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50022,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44226571574935136,
+          "interventions": 0,
+          "steps": 28
+        },
+        {
+          "seed": 50023,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44428975747456384,
+          "interventions": 0,
+          "steps": 28
+        },
+        {
+          "seed": 50024,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.40670761474089084,
+          "interventions": 0,
+          "steps": 47
+        },
+        {
+          "seed": 50025,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4361947167409391,
+          "interventions": 3,
+          "steps": 33
+        },
+        {
+          "seed": 50026,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4325198535481553,
+          "interventions": 4,
+          "steps": 28
+        },
+        {
+          "seed": 50027,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4225718619713998,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50028,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.394849719786905,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50029,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42579150908069047,
+          "interventions": 0,
+          "steps": 45
+        },
+        {
+          "seed": 50030,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44907636720156097,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50031,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44992901664094914,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50032,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4499221625673599,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50033,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4484978787813335,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50034,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.3852649566519634,
+          "interventions": 0,
+          "steps": 30
+        },
+        {
+          "seed": 50035,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42767525772958037,
+          "interventions": 0,
+          "steps": 47
+        },
+        {
+          "seed": 50036,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4313890862712401,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50037,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4156759605485134,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50038,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4416265460250307,
+          "interventions": 4,
+          "steps": 30
+        },
+        {
+          "seed": 50039,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4146592123838732,
+          "interventions": 3,
+          "steps": 42
+        },
+        {
+          "seed": 50040,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44655148971917313,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50041,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4326770548023334,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50042,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4467024568569121,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50043,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4451829116707955,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50044,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4377228893795503,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50045,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.41916499740629015,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50046,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.41792138835334275,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50047,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44948828712915856,
+          "interventions": 1,
+          "steps": 32
+        },
+        {
+          "seed": 50048,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44919590510703145,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50049,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42541682353170285,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50050,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4328910486593378,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50051,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42538133392169014,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50052,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42404870109832726,
+          "interventions": 0,
+          "steps": 53
+        },
+        {
+          "seed": 50053,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4376145329730137,
+          "interventions": 0,
+          "steps": 45
+        },
+        {
+          "seed": 50054,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4491044530091307,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50055,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.36417840999860057,
+          "interventions": 5,
+          "steps": 31
+        },
+        {
+          "seed": 50056,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4348754446190042,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50057,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43774589284599824,
+          "interventions": 0,
+          "steps": 29
+        },
+        {
+          "seed": 50058,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4498639560752996,
+          "interventions": 0,
+          "steps": 57
+        },
+        {
+          "seed": 50059,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44161612227839686,
+          "interventions": 2,
+          "steps": 40
+        },
+        {
+          "seed": 50060,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42237968842846296,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50061,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43463240789692414,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50062,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4395593604144057,
+          "interventions": 0,
+          "steps": 49
+        },
+        {
+          "seed": 50063,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.3983353116870264,
+          "interventions": 0,
+          "steps": 47
+        },
+        {
+          "seed": 50064,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.41668441804218964,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50065,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4290859736473497,
+          "interventions": 0,
+          "steps": 45
+        },
+        {
+          "seed": 50066,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42192014416827656,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50067,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.41436510502643076,
+          "interventions": 0,
+          "steps": 30
+        },
+        {
+          "seed": 50068,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4339823768461553,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50069,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.3793806946694354,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50070,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.39845536432575857,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50071,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42277606256642547,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50072,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44136614549926034,
+          "interventions": 3,
+          "steps": 27
+        },
+        {
+          "seed": 50073,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4395695644329309,
+          "interventions": 11,
+          "steps": 42
+        },
+        {
+          "seed": 50074,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4396347971737533,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50075,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4160221985088104,
+          "interventions": 5,
+          "steps": 49
+        },
+        {
+          "seed": 50076,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4440277583019692,
+          "interventions": 11,
+          "steps": 46
+        },
+        {
+          "seed": 50077,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4213991136689372,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50078,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4346888139818878,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50079,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4330793565445377,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50080,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44864397901413416,
+          "interventions": 0,
+          "steps": 48
+        },
+        {
+          "seed": 50081,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44268888521040956,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50082,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4247455704295507,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50083,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42587116154656435,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50084,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44394592226061425,
+          "interventions": 0,
+          "steps": 54
+        },
+        {
+          "seed": 50085,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42121074892796834,
+          "interventions": 0,
+          "steps": 51
+        },
+        {
+          "seed": 50086,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43440984536071625,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50087,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42412442854393484,
+          "interventions": 0,
+          "steps": 48
+        },
+        {
+          "seed": 50088,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44410939617342726,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50089,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4395521376047466,
+          "interventions": 0,
+          "steps": 30
+        },
+        {
+          "seed": 50090,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4019219084603568,
+          "interventions": 20,
+          "steps": 27
+        },
+        {
+          "seed": 50091,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4372065910820236,
+          "interventions": 1,
+          "steps": 37
+        },
+        {
+          "seed": 50092,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.40880116843412445,
+          "interventions": 6,
+          "steps": 28
+        },
+        {
+          "seed": 50093,
+          "success": false,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.5629417825117181,
+          "interventions": 0,
+          "steps": 240
+        },
+        {
+          "seed": 50094,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4351659977030869,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50095,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4109290093893091,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50096,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4290396749148421,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50097,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4232949388430689,
+          "interventions": 9,
+          "steps": 33
+        },
+        {
+          "seed": 50098,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.40873227997396167,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50099,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.3782196379121348,
+          "interventions": 2,
+          "steps": 31
+        },
+        {
+          "seed": 50100,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43535758654185946,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50101,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43796433720509953,
+          "interventions": 1,
+          "steps": 51
+        },
+        {
+          "seed": 50102,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4490728078979673,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50103,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4353264494141071,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50104,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4352844253109306,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50105,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43603448957457674,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50106,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42799262468249943,
+          "interventions": 0,
+          "steps": 50
+        },
+        {
+          "seed": 50107,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44553305692321293,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50108,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4390000278155979,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50109,
+          "success": false,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.5760164555738674,
+          "interventions": 2,
+          "steps": 240
+        },
+        {
+          "seed": 50110,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43356573933217124,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50111,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4304351805266738,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50112,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4245237345480275,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50113,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4111860531530905,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50114,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.38829099224743047,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50115,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4434235380170925,
+          "interventions": 1,
+          "steps": 49
+        },
+        {
+          "seed": 50116,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4449348763939206,
+          "interventions": 6,
+          "steps": 42
+        },
+        {
+          "seed": 50117,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42653481639307433,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50118,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4458190028755207,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50119,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4167765600974173,
+          "interventions": 7,
+          "steps": 31
+        },
+        {
+          "seed": 50120,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.3899870895109108,
+          "interventions": 4,
+          "steps": 28
+        },
+        {
+          "seed": 50121,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42964077447063825,
+          "interventions": 5,
+          "steps": 30
+        },
+        {
+          "seed": 50122,
+          "success": false,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.5661550039486095,
+          "interventions": 3,
+          "steps": 240
+        },
+        {
+          "seed": 50123,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44476592879690513,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50124,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42165604863776834,
+          "interventions": 5,
+          "steps": 25
+        },
+        {
+          "seed": 50125,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.40890127045294555,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50126,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43623931318949744,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50127,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.39647391888315375,
+          "interventions": 2,
+          "steps": 30
+        },
+        {
+          "seed": 50128,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4228886079684807,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50129,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44644769858678063,
+          "interventions": 0,
+          "steps": 63
+        },
+        {
+          "seed": 50130,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42223665434732705,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50131,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43145124544652036,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50132,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4252736082060021,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50133,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4176480318122392,
+          "interventions": 2,
+          "steps": 41
+        },
+        {
+          "seed": 50134,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4134064817080085,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50135,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.39856508808156366,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50136,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4483278924993192,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50137,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43284421367639253,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50138,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43650513548713166,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50139,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44106847358407536,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50140,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.41645701413618913,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50141,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4122703027262461,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50142,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4181840752657699,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50143,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44728712289000694,
+          "interventions": 8,
+          "steps": 47
+        },
+        {
+          "seed": 50144,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.430556287388345,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50145,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4418518171069994,
+          "interventions": 1,
+          "steps": 48
+        },
+        {
+          "seed": 50146,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4498644376551053,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50147,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4210799162558335,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50148,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4480662327812733,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50149,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4478253312242064,
+          "interventions": 8,
+          "steps": 52
+        },
+        {
+          "seed": 50150,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.39800595103661496,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50151,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.41813537615072316,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50152,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44849278452886193,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50153,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4238141339783283,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50154,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4447945645198381,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50155,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.441901843978773,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50156,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.40148377857352957,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50157,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44580204574892035,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50158,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43925141568992015,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50159,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4306252864570472,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50160,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4479741647361987,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50161,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4231003909933216,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50162,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43240369776184673,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50163,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42622794521755847,
+          "interventions": 2,
+          "steps": 28
+        },
+        {
+          "seed": 50164,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4386299731284908,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50165,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4366402379617938,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50166,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4332294546192813,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50167,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43341031761867704,
+          "interventions": 3,
+          "steps": 49
+        },
+        {
+          "seed": 50168,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4152048881384403,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50169,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.441883162016928,
+          "interventions": 5,
+          "steps": 49
+        },
+        {
+          "seed": 50170,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4417896576806498,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50171,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4251050236341058,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50172,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43433922266137825,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50173,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4305251250490914,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50174,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.36439889065490283,
+          "interventions": 7,
+          "steps": 31
+        },
+        {
+          "seed": 50175,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4381751305341327,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50176,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44416838916687507,
+          "interventions": 0,
+          "steps": 48
+        },
+        {
+          "seed": 50177,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.43086183508385123,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50178,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.41925765064236437,
+          "interventions": 0,
+          "steps": 30
+        },
+        {
+          "seed": 50179,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4434160388020637,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50180,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44433833780158305,
+          "interventions": 0,
+          "steps": 48
+        },
+        {
+          "seed": 50181,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44043389071780026,
+          "interventions": 1,
+          "steps": 30
+        },
+        {
+          "seed": 50182,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.420767204793213,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50183,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4086687970048305,
+          "interventions": 0,
+          "steps": 50
+        },
+        {
+          "seed": 50184,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4361954069821313,
+          "interventions": 0,
+          "steps": 28
+        },
+        {
+          "seed": 50185,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4318383920766398,
+          "interventions": 2,
+          "steps": 42
+        },
+        {
+          "seed": 50186,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.3660894405530528,
+          "interventions": 6,
+          "steps": 32
+        },
+        {
+          "seed": 50187,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42939245579775454,
+          "interventions": 3,
+          "steps": 31
+        },
+        {
+          "seed": 50188,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44686323763974045,
+          "interventions": 7,
+          "steps": 49
+        },
+        {
+          "seed": 50189,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4257630760929037,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50190,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44107589236797984,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50191,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4351385751214351,
+          "interventions": 0,
+          "steps": 28
+        },
+        {
+          "seed": 50192,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.44457842726563046,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50193,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42750508288454514,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50194,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.42338942173929583,
+          "interventions": 0,
+          "steps": 45
+        },
+        {
+          "seed": 50195,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4460360473400598,
+          "interventions": 3,
+          "steps": 49
+        },
+        {
+          "seed": 50196,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.3733177598745456,
+          "interventions": 20,
+          "steps": 27
+        },
+        {
+          "seed": 50197,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.39575056589372765,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50198,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4485545558786691,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50199,
+          "success": true,
+          "collision": false,
+          "difficulty": 0,
+          "distance": 0.4300471522300274,
+          "interventions": 6,
+          "steps": 42
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "success_rate": 0.96,
+      "collision_rate": 0.015,
+      "seconds": 10.819601051000063,
+      "rows": [
+        {
+          "seed": 50000,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4440795584418279,
+          "interventions": 2,
+          "steps": 51
+        },
+        {
+          "seed": 50001,
+          "success": false,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.578727491621294,
+          "interventions": 7,
+          "steps": 240
+        },
+        {
+          "seed": 50002,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.41292987920861873,
+          "interventions": 2,
+          "steps": 39
+        },
+        {
+          "seed": 50003,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44992319197037484,
+          "interventions": 2,
+          "steps": 55
+        },
+        {
+          "seed": 50004,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44508730374025257,
+          "interventions": 0,
+          "steps": 55
+        },
+        {
+          "seed": 50005,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42791976916809094,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50006,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4100786518604895,
+          "interventions": 10,
+          "steps": 37
+        },
+        {
+          "seed": 50007,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4493639981088454,
+          "interventions": 15,
+          "steps": 42
+        },
+        {
+          "seed": 50008,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44418690001075956,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50009,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.36364388915585816,
+          "interventions": 1,
+          "steps": 37
+        },
+        {
+          "seed": 50010,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.37968170117888367,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50011,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44612324156374744,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50012,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42469519243777554,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50013,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42355137992109804,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50014,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4196568043667652,
+          "interventions": 2,
+          "steps": 49
+        },
+        {
+          "seed": 50015,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.39305239655444785,
+          "interventions": 13,
+          "steps": 22
+        },
+        {
+          "seed": 50016,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.41384561077710114,
+          "interventions": 5,
+          "steps": 38
+        },
+        {
+          "seed": 50017,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44922100951846633,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50018,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4390054917180515,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50019,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4015863966787273,
+          "interventions": 2,
+          "steps": 37
+        },
+        {
+          "seed": 50020,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3958893940782404,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50021,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4440979528428484,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50022,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.39409692975689425,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50023,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44354521164125355,
+          "interventions": 1,
+          "steps": 35
+        },
+        {
+          "seed": 50024,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42256507979905517,
+          "interventions": 0,
+          "steps": 47
+        },
+        {
+          "seed": 50025,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3474817764768104,
+          "interventions": 2,
+          "steps": 38
+        },
+        {
+          "seed": 50026,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4011581510387754,
+          "interventions": 4,
+          "steps": 30
+        },
+        {
+          "seed": 50027,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.39782846314624926,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50028,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.411040745158473,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50029,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3864195312963955,
+          "interventions": 12,
+          "steps": 48
+        },
+        {
+          "seed": 50030,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4180625333839147,
+          "interventions": 1,
+          "steps": 41
+        },
+        {
+          "seed": 50031,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42257249003468766,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50032,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42583367371048847,
+          "interventions": 1,
+          "steps": 29
+        },
+        {
+          "seed": 50033,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4337656852120268,
+          "interventions": 5,
+          "steps": 37
+        },
+        {
+          "seed": 50034,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4497515163071546,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50035,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4278918928432784,
+          "interventions": 3,
+          "steps": 53
+        },
+        {
+          "seed": 50036,
+          "success": false,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.7570293950717136,
+          "interventions": 22,
+          "steps": 240
+        },
+        {
+          "seed": 50037,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44907610666917014,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50038,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.38694959774035975,
+          "interventions": 19,
+          "steps": 42
+        },
+        {
+          "seed": 50039,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43835785500717617,
+          "interventions": 4,
+          "steps": 45
+        },
+        {
+          "seed": 50040,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42536313188416464,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50041,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.427131704349598,
+          "interventions": 4,
+          "steps": 41
+        },
+        {
+          "seed": 50042,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4499697648203657,
+          "interventions": 1,
+          "steps": 38
+        },
+        {
+          "seed": 50043,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.41239876037314427,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50044,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43711232830266933,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50045,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4348980852514031,
+          "interventions": 2,
+          "steps": 47
+        },
+        {
+          "seed": 50046,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4233622531087326,
+          "interventions": 8,
+          "steps": 38
+        },
+        {
+          "seed": 50047,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4208533165617895,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50048,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4482724903721469,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50049,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4352719819227501,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50050,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44723448215599804,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50051,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43668767037525513,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50052,
+          "success": false,
+          "collision": true,
+          "difficulty": 1,
+          "distance": 2.843093287116751,
+          "interventions": 6,
+          "steps": 33
+        },
+        {
+          "seed": 50053,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.39090273643145224,
+          "interventions": 3,
+          "steps": 34
+        },
+        {
+          "seed": 50054,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43892219912086755,
+          "interventions": 7,
+          "steps": 43
+        },
+        {
+          "seed": 50055,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4124642272362487,
+          "interventions": 7,
+          "steps": 38
+        },
+        {
+          "seed": 50056,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4296484617320097,
+          "interventions": 8,
+          "steps": 43
+        },
+        {
+          "seed": 50057,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.37965859365158955,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50058,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4300935102553804,
+          "interventions": 6,
+          "steps": 56
+        },
+        {
+          "seed": 50059,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42682837574075594,
+          "interventions": 1,
+          "steps": 40
+        },
+        {
+          "seed": 50060,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42963447670273514,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50061,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44128680956088534,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50062,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44725426311788213,
+          "interventions": 0,
+          "steps": 49
+        },
+        {
+          "seed": 50063,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43322704500741854,
+          "interventions": 0,
+          "steps": 48
+        },
+        {
+          "seed": 50064,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43202935830351213,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50065,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4441421921955076,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50066,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44796578322798275,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50067,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.353292149215553,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50068,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.38774789110649177,
+          "interventions": 15,
+          "steps": 40
+        },
+        {
+          "seed": 50069,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4107163430133569,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50070,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4132156341310954,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50071,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4159100829865632,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50072,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4008364540436945,
+          "interventions": 6,
+          "steps": 29
+        },
+        {
+          "seed": 50073,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.401615318080623,
+          "interventions": 22,
+          "steps": 45
+        },
+        {
+          "seed": 50074,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3855998989263028,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50075,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44777253660977245,
+          "interventions": 6,
+          "steps": 35
+        },
+        {
+          "seed": 50076,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43802890914224096,
+          "interventions": 11,
+          "steps": 38
+        },
+        {
+          "seed": 50077,
+          "success": false,
+          "collision": true,
+          "difficulty": 1,
+          "distance": 2.4507359217976727,
+          "interventions": 12,
+          "steps": 32
+        },
+        {
+          "seed": 50078,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4379076733929445,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50079,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42279055152313116,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50080,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.40696326821200474,
+          "interventions": 0,
+          "steps": 49
+        },
+        {
+          "seed": 50081,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4446406252122933,
+          "interventions": 13,
+          "steps": 40
+        },
+        {
+          "seed": 50082,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.424526786082416,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50083,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4328061963566797,
+          "interventions": 13,
+          "steps": 41
+        },
+        {
+          "seed": 50084,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42199951821821946,
+          "interventions": 1,
+          "steps": 47
+        },
+        {
+          "seed": 50085,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4030306524805307,
+          "interventions": 2,
+          "steps": 50
+        },
+        {
+          "seed": 50086,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4440560344904028,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50087,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4386498337505699,
+          "interventions": 0,
+          "steps": 48
+        },
+        {
+          "seed": 50088,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43371563761276827,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50089,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3817194918821673,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50090,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4316240553320962,
+          "interventions": 20,
+          "steps": 30
+        },
+        {
+          "seed": 50091,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4436020715658332,
+          "interventions": 5,
+          "steps": 38
+        },
+        {
+          "seed": 50092,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4239305514129973,
+          "interventions": 10,
+          "steps": 31
+        },
+        {
+          "seed": 50093,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4340803236662907,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50094,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4037767428238636,
+          "interventions": 25,
+          "steps": 38
+        },
+        {
+          "seed": 50095,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43351284894967695,
+          "interventions": 0,
+          "steps": 30
+        },
+        {
+          "seed": 50096,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.388618630625371,
+          "interventions": 5,
+          "steps": 39
+        },
+        {
+          "seed": 50097,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43899540757168826,
+          "interventions": 10,
+          "steps": 38
+        },
+        {
+          "seed": 50098,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.35026997310450203,
+          "interventions": 15,
+          "steps": 50
+        },
+        {
+          "seed": 50099,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.34879486940346766,
+          "interventions": 5,
+          "steps": 36
+        },
+        {
+          "seed": 50100,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44884212394216616,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50101,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4427661145472845,
+          "interventions": 1,
+          "steps": 52
+        },
+        {
+          "seed": 50102,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.41891093350165576,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50103,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4395740775228155,
+          "interventions": 0,
+          "steps": 27
+        },
+        {
+          "seed": 50104,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43856792646082904,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50105,
+          "success": false,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.5940075647188526,
+          "interventions": 2,
+          "steps": 240
+        },
+        {
+          "seed": 50106,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.435559966023894,
+          "interventions": 1,
+          "steps": 42
+        },
+        {
+          "seed": 50107,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4301445629066454,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50108,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4032279473392343,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50109,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4196112440427629,
+          "interventions": 8,
+          "steps": 57
+        },
+        {
+          "seed": 50110,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4328643001375404,
+          "interventions": 0,
+          "steps": 52
+        },
+        {
+          "seed": 50111,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43417225277781346,
+          "interventions": 0,
+          "steps": 28
+        },
+        {
+          "seed": 50112,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.448670481217011,
+          "interventions": 1,
+          "steps": 45
+        },
+        {
+          "seed": 50113,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3951765944161675,
+          "interventions": 11,
+          "steps": 45
+        },
+        {
+          "seed": 50114,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.39459924859311785,
+          "interventions": 5,
+          "steps": 36
+        },
+        {
+          "seed": 50115,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44018049305710855,
+          "interventions": 2,
+          "steps": 38
+        },
+        {
+          "seed": 50116,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4442574851342897,
+          "interventions": 8,
+          "steps": 41
+        },
+        {
+          "seed": 50117,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3982099364335543,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50118,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.41057680256027346,
+          "interventions": 2,
+          "steps": 37
+        },
+        {
+          "seed": 50119,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43327647912971384,
+          "interventions": 8,
+          "steps": 37
+        },
+        {
+          "seed": 50120,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4409451634219581,
+          "interventions": 4,
+          "steps": 30
+        },
+        {
+          "seed": 50121,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4104690336836243,
+          "interventions": 5,
+          "steps": 34
+        },
+        {
+          "seed": 50122,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4306811457630916,
+          "interventions": 3,
+          "steps": 48
+        },
+        {
+          "seed": 50123,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3975195987840151,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50124,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4133716576418236,
+          "interventions": 6,
+          "steps": 26
+        },
+        {
+          "seed": 50125,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.38726832121958565,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50126,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44307552244810744,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50127,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4168318770388815,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50128,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.37575576285053064,
+          "interventions": 0,
+          "steps": 45
+        },
+        {
+          "seed": 50129,
+          "success": false,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4920422701676935,
+          "interventions": 0,
+          "steps": 240
+        },
+        {
+          "seed": 50130,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3852906823263899,
+          "interventions": 1,
+          "steps": 36
+        },
+        {
+          "seed": 50131,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42357738087870983,
+          "interventions": 0,
+          "steps": 47
+        },
+        {
+          "seed": 50132,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.41208420580367944,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50133,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44484827305607894,
+          "interventions": 2,
+          "steps": 41
+        },
+        {
+          "seed": 50134,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42845498272503874,
+          "interventions": 6,
+          "steps": 31
+        },
+        {
+          "seed": 50135,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4308228862065031,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50136,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3585466745998636,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50137,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44700329664189015,
+          "interventions": 11,
+          "steps": 51
+        },
+        {
+          "seed": 50138,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4158217875112687,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50139,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42659392986958866,
+          "interventions": 0,
+          "steps": 45
+        },
+        {
+          "seed": 50140,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4388762563004692,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50141,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.427997136356871,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50142,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4136707442090316,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50143,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43747415318483834,
+          "interventions": 8,
+          "steps": 28
+        },
+        {
+          "seed": 50144,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.38949743131673176,
+          "interventions": 0,
+          "steps": 28
+        },
+        {
+          "seed": 50145,
+          "success": false,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.6842479612935519,
+          "interventions": 0,
+          "steps": 240
+        },
+        {
+          "seed": 50146,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4171641365868788,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50147,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44399916758178576,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50148,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42574100910322704,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50149,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4341054119764179,
+          "interventions": 8,
+          "steps": 50
+        },
+        {
+          "seed": 50150,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4177643429902909,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50151,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4296360281172053,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50152,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4273527929011741,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50153,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4432196453166571,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50154,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.37833943524266694,
+          "interventions": 4,
+          "steps": 35
+        },
+        {
+          "seed": 50155,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42970845099532284,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50156,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.443291727515099,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50157,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4159627717621243,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50158,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.41448424733373873,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50159,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43648610343665717,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50160,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.38897815687889,
+          "interventions": 1,
+          "steps": 31
+        },
+        {
+          "seed": 50161,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44357898336124346,
+          "interventions": 0,
+          "steps": 45
+        },
+        {
+          "seed": 50162,
+          "success": false,
+          "collision": true,
+          "difficulty": 1,
+          "distance": 3.618673625519705,
+          "interventions": 5,
+          "steps": 18
+        },
+        {
+          "seed": 50163,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3680076555190977,
+          "interventions": 18,
+          "steps": 31
+        },
+        {
+          "seed": 50164,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.41399897082992204,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50165,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4098838761730605,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50166,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4368706285351525,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50167,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42460723118397425,
+          "interventions": 2,
+          "steps": 43
+        },
+        {
+          "seed": 50168,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4100671869149754,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50169,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4320417339002765,
+          "interventions": 13,
+          "steps": 48
+        },
+        {
+          "seed": 50170,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4433511419547365,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50171,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4444362845475633,
+          "interventions": 10,
+          "steps": 40
+        },
+        {
+          "seed": 50172,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43939487293429097,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50173,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4382786393871883,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50174,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3890417466130395,
+          "interventions": 8,
+          "steps": 37
+        },
+        {
+          "seed": 50175,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4349209434424518,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50176,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44786273624472905,
+          "interventions": 0,
+          "steps": 47
+        },
+        {
+          "seed": 50177,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43270555534461835,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50178,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4268668377508413,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50179,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4286675196295941,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50180,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43305620394901884,
+          "interventions": 1,
+          "steps": 47
+        },
+        {
+          "seed": 50181,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.3947462055275895,
+          "interventions": 2,
+          "steps": 35
+        },
+        {
+          "seed": 50182,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4135264258019623,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50183,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4194015490370274,
+          "interventions": 2,
+          "steps": 50
+        },
+        {
+          "seed": 50184,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4054532651572771,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50185,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.431878967437482,
+          "interventions": 3,
+          "steps": 28
+        },
+        {
+          "seed": 50186,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.404878264735803,
+          "interventions": 7,
+          "steps": 38
+        },
+        {
+          "seed": 50187,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4036814013503827,
+          "interventions": 3,
+          "steps": 37
+        },
+        {
+          "seed": 50188,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.440075737423282,
+          "interventions": 12,
+          "steps": 37
+        },
+        {
+          "seed": 50189,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43069588727414576,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50190,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.42170087929183986,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50191,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.35445372359532545,
+          "interventions": 11,
+          "steps": 35
+        },
+        {
+          "seed": 50192,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.41907567242985244,
+          "interventions": 1,
+          "steps": 41
+        },
+        {
+          "seed": 50193,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4391685953678605,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50194,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44352016501351327,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50195,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.379380446269828,
+          "interventions": 7,
+          "steps": 34
+        },
+        {
+          "seed": 50196,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44489941180641257,
+          "interventions": 112,
+          "steps": 146
+        },
+        {
+          "seed": 50197,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.43353816681585355,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50198,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.4008399995930172,
+          "interventions": 1,
+          "steps": 28
+        },
+        {
+          "seed": 50199,
+          "success": true,
+          "collision": false,
+          "difficulty": 1,
+          "distance": 0.44009078952505487,
+          "interventions": 7,
+          "steps": 41
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "success_rate": 0.98,
+      "collision_rate": 0.01,
+      "seconds": 13.719569562999823,
+      "rows": [
+        {
+          "seed": 50000,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44552216793559357,
+          "interventions": 1,
+          "steps": 50
+        },
+        {
+          "seed": 50001,
+          "success": false,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.7027879004023602,
+          "interventions": 11,
+          "steps": 240
+        },
+        {
+          "seed": 50002,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44820483634820346,
+          "interventions": 8,
+          "steps": 47
+        },
+        {
+          "seed": 50003,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4438828735123896,
+          "interventions": 3,
+          "steps": 52
+        },
+        {
+          "seed": 50004,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44461693517218215,
+          "interventions": 6,
+          "steps": 65
+        },
+        {
+          "seed": 50005,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43997222916421874,
+          "interventions": 11,
+          "steps": 40
+        },
+        {
+          "seed": 50006,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4449563803156748,
+          "interventions": 16,
+          "steps": 44
+        },
+        {
+          "seed": 50007,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4232774058873006,
+          "interventions": 12,
+          "steps": 42
+        },
+        {
+          "seed": 50008,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4043067480157004,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50009,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3841142387747328,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50010,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42596728462391376,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50011,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.40596417874388235,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50012,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43965029886088014,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50013,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.41210689801701594,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50014,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44488888097428414,
+          "interventions": 4,
+          "steps": 46
+        },
+        {
+          "seed": 50015,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.38694730125709603,
+          "interventions": 15,
+          "steps": 22
+        },
+        {
+          "seed": 50016,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4129237630441797,
+          "interventions": 10,
+          "steps": 42
+        },
+        {
+          "seed": 50017,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4125016126870088,
+          "interventions": 6,
+          "steps": 41
+        },
+        {
+          "seed": 50018,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42540425181643804,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50019,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4223969909954625,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50020,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4342066264092826,
+          "interventions": 5,
+          "steps": 40
+        },
+        {
+          "seed": 50021,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42558635090792124,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50022,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.40279816522751144,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50023,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3733464556873037,
+          "interventions": 2,
+          "steps": 35
+        },
+        {
+          "seed": 50024,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4067693378083095,
+          "interventions": 0,
+          "steps": 47
+        },
+        {
+          "seed": 50025,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42126976035864055,
+          "interventions": 3,
+          "steps": 43
+        },
+        {
+          "seed": 50026,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4299468382787928,
+          "interventions": 9,
+          "steps": 30
+        },
+        {
+          "seed": 50027,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4466989902664817,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50028,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.38066726264269424,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50029,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4292754851013405,
+          "interventions": 11,
+          "steps": 49
+        },
+        {
+          "seed": 50030,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.41070947004997854,
+          "interventions": 1,
+          "steps": 46
+        },
+        {
+          "seed": 50031,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42978116705992,
+          "interventions": 1,
+          "steps": 34
+        },
+        {
+          "seed": 50032,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3981173567273302,
+          "interventions": 2,
+          "steps": 30
+        },
+        {
+          "seed": 50033,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3874247999660004,
+          "interventions": 10,
+          "steps": 39
+        },
+        {
+          "seed": 50034,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.39390567496257967,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50035,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4366147065365126,
+          "interventions": 5,
+          "steps": 54
+        },
+        {
+          "seed": 50036,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4487958183602775,
+          "interventions": 83,
+          "steps": 131
+        },
+        {
+          "seed": 50037,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42487527842149486,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50038,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3935607232118831,
+          "interventions": 18,
+          "steps": 47
+        },
+        {
+          "seed": 50039,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4463126181766466,
+          "interventions": 3,
+          "steps": 38
+        },
+        {
+          "seed": 50040,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.441586214059387,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50041,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3913218563053658,
+          "interventions": 5,
+          "steps": 48
+        },
+        {
+          "seed": 50042,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.399935536826503,
+          "interventions": 1,
+          "steps": 44
+        },
+        {
+          "seed": 50043,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4364916786242619,
+          "interventions": 15,
+          "steps": 70
+        },
+        {
+          "seed": 50044,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42491169856852384,
+          "interventions": 0,
+          "steps": 32
+        },
+        {
+          "seed": 50045,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4331889675248497,
+          "interventions": 3,
+          "steps": 51
+        },
+        {
+          "seed": 50046,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4125564882240497,
+          "interventions": 7,
+          "steps": 36
+        },
+        {
+          "seed": 50047,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.41826853741050596,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50048,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.443996688460536,
+          "interventions": 0,
+          "steps": 47
+        },
+        {
+          "seed": 50049,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4260579673615429,
+          "interventions": 1,
+          "steps": 42
+        },
+        {
+          "seed": 50050,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.447914275069514,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50051,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.433713255757541,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50052,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43152782889761077,
+          "interventions": 13,
+          "steps": 55
+        },
+        {
+          "seed": 50053,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3570968392074077,
+          "interventions": 2,
+          "steps": 38
+        },
+        {
+          "seed": 50054,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42018596087738375,
+          "interventions": 7,
+          "steps": 48
+        },
+        {
+          "seed": 50055,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42774767341392844,
+          "interventions": 7,
+          "steps": 44
+        },
+        {
+          "seed": 50056,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.392986531443195,
+          "interventions": 9,
+          "steps": 41
+        },
+        {
+          "seed": 50057,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.39474735965028745,
+          "interventions": 6,
+          "steps": 36
+        },
+        {
+          "seed": 50058,
+          "success": false,
+          "collision": true,
+          "difficulty": 2,
+          "distance": 4.39814800388972,
+          "interventions": 7,
+          "steps": 29
+        },
+        {
+          "seed": 50059,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4441687412594146,
+          "interventions": 2,
+          "steps": 64
+        },
+        {
+          "seed": 50060,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4061978493741308,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50061,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42720848066450967,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50062,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.41152208450063765,
+          "interventions": 3,
+          "steps": 49
+        },
+        {
+          "seed": 50063,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4251140330138906,
+          "interventions": 0,
+          "steps": 45
+        },
+        {
+          "seed": 50064,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.37953754689625696,
+          "interventions": 3,
+          "steps": 38
+        },
+        {
+          "seed": 50065,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4010421534800662,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50066,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.449755994920335,
+          "interventions": 0,
+          "steps": 44
+        },
+        {
+          "seed": 50067,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4306162498383094,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50068,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4131880534716263,
+          "interventions": 12,
+          "steps": 42
+        },
+        {
+          "seed": 50069,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44266659076828374,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50070,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43936120584125904,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50071,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4279171208814985,
+          "interventions": 0,
+          "steps": 31
+        },
+        {
+          "seed": 50072,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4440424760163421,
+          "interventions": 13,
+          "steps": 49
+        },
+        {
+          "seed": 50073,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43649847773864425,
+          "interventions": 23,
+          "steps": 43
+        },
+        {
+          "seed": 50074,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43160417590123323,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50075,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44209484623882356,
+          "interventions": 5,
+          "steps": 39
+        },
+        {
+          "seed": 50076,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4385558626223144,
+          "interventions": 13,
+          "steps": 42
+        },
+        {
+          "seed": 50077,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44462109832552177,
+          "interventions": 6,
+          "steps": 40
+        },
+        {
+          "seed": 50078,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4336870234848019,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50079,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4244767712683326,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50080,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4237570196099524,
+          "interventions": 1,
+          "steps": 54
+        },
+        {
+          "seed": 50081,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.41926903284654565,
+          "interventions": 11,
+          "steps": 47
+        },
+        {
+          "seed": 50082,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44870746515641746,
+          "interventions": 9,
+          "steps": 43
+        },
+        {
+          "seed": 50083,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4173874230378819,
+          "interventions": 16,
+          "steps": 54
+        },
+        {
+          "seed": 50084,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4343073323911154,
+          "interventions": 4,
+          "steps": 52
+        },
+        {
+          "seed": 50085,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4360819102182762,
+          "interventions": 0,
+          "steps": 50
+        },
+        {
+          "seed": 50086,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.403549679449305,
+          "interventions": 0,
+          "steps": 28
+        },
+        {
+          "seed": 50087,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4221944289189664,
+          "interventions": 0,
+          "steps": 47
+        },
+        {
+          "seed": 50088,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44857102597491777,
+          "interventions": 13,
+          "steps": 39
+        },
+        {
+          "seed": 50089,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4384045580380947,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50090,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.39975150779180224,
+          "interventions": 23,
+          "steps": 34
+        },
+        {
+          "seed": 50091,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.38414986825585185,
+          "interventions": 6,
+          "steps": 40
+        },
+        {
+          "seed": 50092,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4217679369252433,
+          "interventions": 11,
+          "steps": 35
+        },
+        {
+          "seed": 50093,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4369523390552425,
+          "interventions": 3,
+          "steps": 48
+        },
+        {
+          "seed": 50094,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3867761307541961,
+          "interventions": 13,
+          "steps": 38
+        },
+        {
+          "seed": 50095,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.40130841846437676,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50096,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.39235701979772153,
+          "interventions": 2,
+          "steps": 40
+        },
+        {
+          "seed": 50097,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43024726228781524,
+          "interventions": 35,
+          "steps": 57
+        },
+        {
+          "seed": 50098,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4406268548989107,
+          "interventions": 14,
+          "steps": 57
+        },
+        {
+          "seed": 50099,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3843920620905846,
+          "interventions": 5,
+          "steps": 42
+        },
+        {
+          "seed": 50100,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3734333354542515,
+          "interventions": 6,
+          "steps": 29
+        },
+        {
+          "seed": 50101,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4325406600596104,
+          "interventions": 4,
+          "steps": 53
+        },
+        {
+          "seed": 50102,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.38336645052545665,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50103,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4358158347836747,
+          "interventions": 0,
+          "steps": 25
+        },
+        {
+          "seed": 50104,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3725623580706726,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50105,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4278766535633643,
+          "interventions": 2,
+          "steps": 43
+        },
+        {
+          "seed": 50106,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.38695993252895444,
+          "interventions": 3,
+          "steps": 43
+        },
+        {
+          "seed": 50107,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4494653850843131,
+          "interventions": 0,
+          "steps": 34
+        },
+        {
+          "seed": 50108,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4255636299381434,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50109,
+          "success": false,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.6203122057735836,
+          "interventions": 15,
+          "steps": 240
+        },
+        {
+          "seed": 50110,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43346427541985766,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50111,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.425200551445828,
+          "interventions": 0,
+          "steps": 28
+        },
+        {
+          "seed": 50112,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4215904478482491,
+          "interventions": 8,
+          "steps": 46
+        },
+        {
+          "seed": 50113,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3684884378036303,
+          "interventions": 12,
+          "steps": 51
+        },
+        {
+          "seed": 50114,
+          "success": false,
+          "collision": true,
+          "difficulty": 2,
+          "distance": 3.6573286860739365,
+          "interventions": 6,
+          "steps": 19
+        },
+        {
+          "seed": 50115,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3881378680612279,
+          "interventions": 5,
+          "steps": 42
+        },
+        {
+          "seed": 50116,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4089523524482487,
+          "interventions": 9,
+          "steps": 36
+        },
+        {
+          "seed": 50117,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4334836702010152,
+          "interventions": 3,
+          "steps": 43
+        },
+        {
+          "seed": 50118,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4391316134137506,
+          "interventions": 5,
+          "steps": 43
+        },
+        {
+          "seed": 50119,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3512184536405311,
+          "interventions": 11,
+          "steps": 43
+        },
+        {
+          "seed": 50120,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.305462814496158,
+          "interventions": 5,
+          "steps": 34
+        },
+        {
+          "seed": 50121,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44285103002142145,
+          "interventions": 12,
+          "steps": 39
+        },
+        {
+          "seed": 50122,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4410345910592623,
+          "interventions": 6,
+          "steps": 179
+        },
+        {
+          "seed": 50123,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4147984848780431,
+          "interventions": 5,
+          "steps": 43
+        },
+        {
+          "seed": 50124,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.398397823500324,
+          "interventions": 6,
+          "steps": 27
+        },
+        {
+          "seed": 50125,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42433877551142873,
+          "interventions": 2,
+          "steps": 41
+        },
+        {
+          "seed": 50126,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44511456875570676,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50127,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.38292577385645654,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50128,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.40065548391449324,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50129,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4407918840398475,
+          "interventions": 0,
+          "steps": 95
+        },
+        {
+          "seed": 50130,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4060933568021346,
+          "interventions": 3,
+          "steps": 39
+        },
+        {
+          "seed": 50131,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43524573717828735,
+          "interventions": 0,
+          "steps": 48
+        },
+        {
+          "seed": 50132,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4061264894461199,
+          "interventions": 10,
+          "steps": 48
+        },
+        {
+          "seed": 50133,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.41224766260646484,
+          "interventions": 1,
+          "steps": 27
+        },
+        {
+          "seed": 50134,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42070306030769383,
+          "interventions": 2,
+          "steps": 35
+        },
+        {
+          "seed": 50135,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42229791161926333,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50136,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4023512617487215,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50137,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4487518911802133,
+          "interventions": 18,
+          "steps": 54
+        },
+        {
+          "seed": 50138,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4280025841747402,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50139,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4396171779623972,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50140,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3643747631746453,
+          "interventions": 2,
+          "steps": 38
+        },
+        {
+          "seed": 50141,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42896066084182627,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50142,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43437744113182947,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50143,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4170938879890931,
+          "interventions": 10,
+          "steps": 30
+        },
+        {
+          "seed": 50144,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.41908186833864847,
+          "interventions": 0,
+          "steps": 27
+        },
+        {
+          "seed": 50145,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3883176293273901,
+          "interventions": 3,
+          "steps": 23
+        },
+        {
+          "seed": 50146,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44733450865708246,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50147,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4388324590263184,
+          "interventions": 11,
+          "steps": 43
+        },
+        {
+          "seed": 50148,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3976477374303641,
+          "interventions": 0,
+          "steps": 41
+        },
+        {
+          "seed": 50149,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4195792263082167,
+          "interventions": 9,
+          "steps": 51
+        },
+        {
+          "seed": 50150,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4043147395016127,
+          "interventions": 0,
+          "steps": 39
+        },
+        {
+          "seed": 50151,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.442199929499972,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50152,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3936507829668896,
+          "interventions": 10,
+          "steps": 42
+        },
+        {
+          "seed": 50153,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4203803882214766,
+          "interventions": 5,
+          "steps": 36
+        },
+        {
+          "seed": 50154,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4207874354561159,
+          "interventions": 9,
+          "steps": 41
+        },
+        {
+          "seed": 50155,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.37223660068417,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50156,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44003804019048987,
+          "interventions": 1,
+          "steps": 41
+        },
+        {
+          "seed": 50157,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4165343898313464,
+          "interventions": 10,
+          "steps": 35
+        },
+        {
+          "seed": 50158,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3827547666605649,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50159,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4493023109845283,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50160,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.38734701168675323,
+          "interventions": 16,
+          "steps": 42
+        },
+        {
+          "seed": 50161,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.444447607577855,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50162,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.39586926115343857,
+          "interventions": 13,
+          "steps": 43
+        },
+        {
+          "seed": 50163,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.40269521840278905,
+          "interventions": 16,
+          "steps": 35
+        },
+        {
+          "seed": 50164,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.40726278070256544,
+          "interventions": 2,
+          "steps": 41
+        },
+        {
+          "seed": 50165,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3667621578471151,
+          "interventions": 0,
+          "steps": 38
+        },
+        {
+          "seed": 50166,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43708665007662784,
+          "interventions": 10,
+          "steps": 46
+        },
+        {
+          "seed": 50167,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4362861881465374,
+          "interventions": 4,
+          "steps": 43
+        },
+        {
+          "seed": 50168,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4315341829121961,
+          "interventions": 1,
+          "steps": 40
+        },
+        {
+          "seed": 50169,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43894556734173323,
+          "interventions": 7,
+          "steps": 48
+        },
+        {
+          "seed": 50170,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44001760615710783,
+          "interventions": 2,
+          "steps": 40
+        },
+        {
+          "seed": 50171,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.40961994561619364,
+          "interventions": 12,
+          "steps": 45
+        },
+        {
+          "seed": 50172,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43487102833255115,
+          "interventions": 6,
+          "steps": 41
+        },
+        {
+          "seed": 50173,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.40114091988158684,
+          "interventions": 0,
+          "steps": 43
+        },
+        {
+          "seed": 50174,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3907223473848462,
+          "interventions": 9,
+          "steps": 42
+        },
+        {
+          "seed": 50175,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42887472180155856,
+          "interventions": 0,
+          "steps": 42
+        },
+        {
+          "seed": 50176,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4127207634976987,
+          "interventions": 0,
+          "steps": 46
+        },
+        {
+          "seed": 50177,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43220161417120084,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50178,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3832231430078648,
+          "interventions": 0,
+          "steps": 40
+        },
+        {
+          "seed": 50179,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4322409571958217,
+          "interventions": 0,
+          "steps": 35
+        },
+        {
+          "seed": 50180,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43282755733917977,
+          "interventions": 4,
+          "steps": 46
+        },
+        {
+          "seed": 50181,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.3635757411740927,
+          "interventions": 2,
+          "steps": 39
+        },
+        {
+          "seed": 50182,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4220287249400109,
+          "interventions": 3,
+          "steps": 48
+        },
+        {
+          "seed": 50183,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.40274672455858457,
+          "interventions": 2,
+          "steps": 55
+        },
+        {
+          "seed": 50184,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4425758490287277,
+          "interventions": 0,
+          "steps": 33
+        },
+        {
+          "seed": 50185,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.42075334377439694,
+          "interventions": 4,
+          "steps": 28
+        },
+        {
+          "seed": 50186,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.37676528155536215,
+          "interventions": 23,
+          "steps": 51
+        },
+        {
+          "seed": 50187,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4372182673168258,
+          "interventions": 3,
+          "steps": 44
+        },
+        {
+          "seed": 50188,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44237844175085234,
+          "interventions": 15,
+          "steps": 44
+        },
+        {
+          "seed": 50189,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43848252497519796,
+          "interventions": 0,
+          "steps": 37
+        },
+        {
+          "seed": 50190,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.424106794482225,
+          "interventions": 12,
+          "steps": 49
+        },
+        {
+          "seed": 50191,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4167390451316336,
+          "interventions": 13,
+          "steps": 43
+        },
+        {
+          "seed": 50192,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4189553043679107,
+          "interventions": 1,
+          "steps": 46
+        },
+        {
+          "seed": 50193,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4332736835792079,
+          "interventions": 0,
+          "steps": 36
+        },
+        {
+          "seed": 50194,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.39434017237258445,
+          "interventions": 0,
+          "steps": 45
+        },
+        {
+          "seed": 50195,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44949723075305476,
+          "interventions": 6,
+          "steps": 36
+        },
+        {
+          "seed": 50196,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44996111884651047,
+          "interventions": 47,
+          "steps": 53
+        },
+        {
+          "seed": 50197,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.43549027512115934,
+          "interventions": 3,
+          "steps": 47
+        },
+        {
+          "seed": 50198,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.4410116291871472,
+          "interventions": 0,
+          "steps": 29
+        },
+        {
+          "seed": 50199,
+          "success": true,
+          "collision": false,
+          "difficulty": 2,
+          "distance": 0.44453679672829854,
+          "interventions": 7,
+          "steps": 44
+        }
+      ]
+    }
+  ]
+}

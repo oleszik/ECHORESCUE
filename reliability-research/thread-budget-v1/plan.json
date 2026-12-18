@@ -1,0 +1,34 @@
+{
+  "prepared_unix": 1793134177.5382118,
+  "scope": "Post-baseline development comparison only; no change to the frozen 100-mission run",
+  "order": [
+    "current_policy",
+    "bounded_policy",
+    "bounded_policy",
+    "current_policy",
+    "current_policy",
+    "bounded_policy"
+  ],
+  "source_case": "lockstep-v2/evaluation-001; already exposed failure, deliberately development-only",
+  "prerequisites": [
+    "All 100 baseline attempts complete",
+    "No unresolved baseline safety halt",
+    "Frozen source hashes still match",
+    "PCL normal-estimation outputs agree within 1e-5, with identical null masks"
+  ],
+  "environment": {
+    "OMP_THREAD_LIMIT": "1",
+    "OMP_WAIT_POLICY": "PASSIVE",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "promotion": "Never automatic; review repeat outcomes and then use fresh evaluation worlds",
+  "file_sha256": {
+    "after_campaign.py": "41db2c541ff171f905bc27c3a46858d957e1e26a6c71bac340f14e220d384d07",
+    "normals_probe.cpp": "72c0a890a35ae12c2ec61d695d3aa7f44d9c7406d805de610eecdbaaf3bb3d62",
+    "probe.py": "409a1654f6205ccc974c34e4b343e5cba2365c40c79f71f9614f3c0aa79726bc",
+    "candidate.env": "705a08986400a4c9e3bc894a9367c5703f55cf0473eb752b457906bf05fbc37a",
+    "analyze.py": "ee6512b49843283f233dce6c0fde07439500a444b1588b4e762c519a9c041d99"
+  }
+}

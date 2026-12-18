@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "echorescue-neural-nav"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy>=1.17,<2", "gymnasium>=1.2,<2", "stable-baselines3>=2.7,<3", "tensorboard", "matplotlib"]
+[project.scripts]
+echorescue-nav = "echorescue_nav.cli:main"
+echorescue-nav-planned = "echorescue_nav.planned_model:main"
+[tool.setuptools.packages.find]
+include = ["echorescue_nav*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

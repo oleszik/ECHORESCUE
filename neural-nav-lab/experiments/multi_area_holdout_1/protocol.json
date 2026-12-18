@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "created_at": 1795937319.7666078,
+  "scope": "Three assigned destination-side areas, synthetic single beacon; not whole-building coverage",
+  "source_sha256": {
+    "echorescue_nav/multi_area.py": "79002b8820c8b72284516ee13e51909a65b9065aa4dfbb85e1aec04080a4458b",
+    "scripts/multi_area_mission.py": "387468b6154305543c19d0539932463364b765dc60ee32ced7d58bffccd502c4",
+    "scripts/multi_area_live.py": "d240049ab5a38a2013391d4933ac151af438bf913deed67c644ab03146ffe08f",
+    "tests/test_multi_area.py": "177466657824191d78d98d3de139a2d390bb20e83a2d3dac415580e07f5c44c5"
+  },
+  "model_sha256": "9fa3eab82f145c31e77abcc5f6624cb7d3b0a3f2c0ab2622e56d814271befb4e",
+  "jobs": [
+    {
+      "name": "cpu-doorway-0",
+      "profile": "v6",
+      "family": "doorway",
+      "backend": "cpu",
+      "seed": 27011000000,
+      "count": 4
+    },
+    {
+      "name": "cpu-doorway-1",
+      "profile": "v6",
+      "family": "doorway",
+      "backend": "cpu",
+      "seed": 27011000004,
+      "count": 4
+    },
+    {
+      "name": "native-doorway",
+      "profile": "v6",
+      "family": "doorway",
+      "backend": "native",
+      "seed": 27011001000,
+      "count": 2
+    },
+    {
+      "name": "cpu-crossing_loss-0",
+      "profile": "near",
+      "family": "crossing_loss",
+      "backend": "cpu",
+      "seed": 27011000000,
+      "count": 4
+    },
+    {
+      "name": "cpu-crossing_loss-1",
+      "profile": "near",
+      "family": "crossing_loss",
+      "backend": "cpu",
+      "seed": 27011000004,
+      "count": 4
+    },
+    {
+      "name": "native-crossing_loss",
+      "profile": "near",
+      "family": "crossing_loss",
+      "backend": "native",
+      "seed": 27011001000,
+      "count": 2
+    }
+  ],
+  "expected_cpu": 32,
+  "expected_native": 8,
+  "promotion_gates": {
+    "all_expected_unique_episodes": true,
+    "completion_rate": 1.0,
+    "collisions": 0,
+    "all_command_audits": true,
+    "single_reset": true,
+    "three_searches_before_return": true
+  },
+  "policy": "No tuning, seed replacement, or retry of recorded failures; incomplete cohorts cannot pass. Original single-area default remains unless all gates pass."
+}

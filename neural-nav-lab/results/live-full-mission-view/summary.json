@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "app_tests": 783,
+  "skipped": 2,
+  "navigation_and_view_tests": 125,
+  "targeted_app_tests": 56,
+  "typed_source_files": 64,
+  "compile_passed": true,
+  "viewer_cases": [
+    {
+      "case": "doorway",
+      "steps": 686,
+      "home_error_m": 0.044724469321442695,
+      "collision": false,
+      "passed": true
+    },
+    {
+      "case": "outage",
+      "steps": 473,
+      "home_error_m": 0.055367800644834424,
+      "collision": false,
+      "passed": true
+    }
+  ],
+  "early_gui_exit_cleanup_passed": true,
+  "completed_scene_worker_lock_verified": true,
+  "legacy_viewer_hashes_verified": 5,
+  "frozen_navigation_files": 135,
+  "frozen_mission_files": 4,
+  "model_sha256": "9fa3eab82f145c31e77abcc5f6624cb7d3b0a3f2c0ab2622e56d814271befb4e",
+  "viewer_sha256": {
+    "echorescue_nav/mission_gui.py": "59f2afd34e1cdfaf2028459a1f1138774ca68fbef7b7f7208fffaa9172f3e6c6",
+    "scripts/search_return_live.py": "67397c03d349aaca3e1abbe63e6d6b1b8647124d1a2f040b99447450c54950e7",
+    "gui_mission_view/MissionView.cc": "475b680d92743648146779ac0153c942ba0e453d6403ae9a975cb2905d1b4a60",
+    "gui_mission_view/EchoMissionView.qml": "1e34fa11f8ae8f52e4ceaa7f616a0b551882f01dda1d7eb4b6e2aa734f2021ac",
+    "gui_mission_view/CMakeLists.txt": "9bba10c8a79fd4cc89575e7a0181f5576969c1910528d24631bc572c335a2b4f",
+    "gui_mission_view/resources.qrc": "3b28f50bc7decd7bf1d884bcfbf264d1721f0d57d04aaef0b2bcd9d4d47a1286",
+    "gui_mission_view/build/libEchoMissionView.so": "b52e9fac88d98579422a467addf3e7bc2c1d53022712b18ec73e8b5dbb1930fe"
+  }
+}

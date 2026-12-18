@@ -1,0 +1,17 @@
+# Assigned-zone search-and-return evaluation — fixed protocol
+
+This separate application mission extension uses the immutable Simulation Release 1.0 navigation controller and retained PPO weights. One drone flies to its assigned search-zone coordinate, listens for two seconds, returns to its recorded estimated home coordinate, brakes, and completes a continuous two-second stable hold. A negative search is a valid result. This is not human detection, whole-building exploration, real acoustics, battery qualification or ArduPilot integration.
+
+There is exactly one environment reset at the start of each mission. Vehicle pose/velocity, map, sensor pipeline, clock and moving obstacles continue between phases. Only the requested navigation goal and stale planned path change on the return transition. The executive never clears collision or time-limit termination. The beacon sensor alone receives geometry: <=2.5 m range, direct line of sight including moving bodies, independent 75% packet reception, no false positives in this bounded model. Three distinct packets aged <=0.2 s confirm a signal. Signal truth never steers the drone.
+
+Outbound and return limits are 1,200 control steps each, search 20 steps. Settling requires three consecutive measured samples within 0.2 m of estimated home and <=0.15 m/s, followed by 20 uninterrupted stable steps. Motion interrupts hold and returns to settling, with a total 120-step deadline after home arrival. All interrupted holds are retained as phase events. Final independent true-home error must be <=0.65 m, hold drift <=0.30 m and final speed <=0.20 m/s. A collision, search error, timeout, missing return, missing hold, extra reset or command-audit failure fails the mission.
+
+Fresh CPU cohort: profiles/families `v6/doorway`, `v6/double_crossing`, `near/crossing_loss`; seeds 25040000000–25040000003, each beacon present and absent: 24 missions on 12 unique scene seeds/families.
+
+Fresh native Gazebo cohort: `v6/doorway`, `near/crossing_loss`; seeds 25050000000–25050000001, each beacon present and absent: 8 missions on 4 unique scene seeds/families. Native geometry, actor motion, contacts and sensor delivery remain physical Gazebo simulation. Require minimum body clearance >=0.1 m and maximum actor tracking error <=0.15 m.
+
+Acceptance: >=95% mission success for each backend, >=90% for every tested profile/family, zero collisions, all command audits, one reset per mission, and all declared native clearance/path limits. Positive/negative pairs share scene configuration and are not independent scene draws. CPU and native cohorts are separate. Source and policy hashes are fixed before these executions. Retain every failure; no accepted-case retries or tuning on this cohort. Development includes failed stopping checks and is not acceptance evidence.
+
+Stop after completing this cohort and reporting its verdict. If it passes, the bounded assigned-zone mission is accepted; no harder mandatory test is added. If it fails, keep one-way navigation qualification intact, mark this mission extension unqualified, report the exact blocker, and do not alter this cohort to manufacture a pass.
+
+Leg arrival is decided only from measured position within 0.45 m of the requested goal. Simulator goal termination is cleared only as a plant-adapter leg event, never as the executive arrival input. The first candidate/cohort is withdrawn because its executive used evaluator arrival; all its partial data and source snapshot are retained, excluded from acceptance.

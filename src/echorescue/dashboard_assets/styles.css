@@ -535,3 +535,6 @@ h2 { font-size: 1.125rem; }
   .map-legend { position: static; border-width: 1px 0 0; border-radius: 0; }
   .canvas-wrap { overflow: auto; }
 }
+
+.research-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 16px; }
+.research-grid .validation-mark { flex-wrap: wrap; gap: 8px; }

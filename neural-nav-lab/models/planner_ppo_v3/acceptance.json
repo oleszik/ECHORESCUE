@@ -1,0 +1,32 @@
+{
+  "scope": "Single-drone simulated detour navigation; not real-flight qualification",
+  "families": [
+    "open",
+    "blocks",
+    "barrier",
+    "doorway",
+    "u_trap"
+  ],
+  "cpu": {
+    "episodes_per_family": 100,
+    "seed_start": 3000000000,
+    "min_success_per_family": 0.9,
+    "min_overall_success": 0.95,
+    "max_collision_per_family": 0.02
+  },
+  "gazebo": {
+    "episodes_per_family": 6,
+    "seed_start": 3100000000,
+    "min_goals_per_family": 5,
+    "min_overall_success": 0.9,
+    "max_collisions": 0,
+    "settle_check": {
+      "duration_s": 1,
+      "max_displacement_m": 0.3,
+      "max_speed_m_s": 0.2,
+      "max_collisions": 0
+    }
+  },
+  "training_scene_seed_limit": 2147483647,
+  "note": "Final scene IDs lie strictly outside the training scene-seed range"
+}
