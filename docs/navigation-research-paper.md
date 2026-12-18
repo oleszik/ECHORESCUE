@@ -26,7 +26,7 @@ The [thread-budget study](../reliability-research/thread-budget-v1/README.md) is
 
 ## Limitations
 
-The cold navigation results apply to the stated simulator distributions, pose and sensing assumptions, and single-vehicle scenarios. The cold cohorts and the later room experiments evaluate different configurations. Zero observed collisions does not establish a general collision rate. The offline warning replay cannot predict the closed-loop trajectory after changed control actions, and the OpenMP probe does not establish a flight-reliability improvement. The current full lab regression has one documented room-geometry failure involving a structural surface at startup.
+The cold navigation results apply to the stated simulator distributions, pose and sensing assumptions, and single-vehicle scenarios. The cold cohorts and the later room experiments evaluate different configurations. Zero observed collisions does not establish a general collision rate. The offline warning replay cannot predict the closed-loop trajectory after changed control actions, and the OpenMP probe does not establish a flight-reliability improvement. The original 1.0.0 regression recorded a startup failure at step 12 in the experimental geometry shield. The follow-up uses the strict face-history rule for risk retirement. Passing this replay does not establish moving-occupant coverage in complete missions.
 
 ## Reproducibility
 
