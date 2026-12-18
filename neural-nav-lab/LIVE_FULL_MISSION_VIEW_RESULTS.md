@@ -40,7 +40,7 @@ cmake -S gui_mission_view -B gui_mission_view/build
 cmake --build gui_mission_view/build -j2
 ```
 
-[Exact acceptance summary](results/live-full-mission-view/summary.json) · [Application guide](application-integration/overlay/docs/dashboard-simulation-controls.md) · [Reviewable application patch](application-integration/application.patch)
+[Exact acceptance summary](results/live-full-mission-view/summary.json) · [Application guide](application-integration/overlay/docs/dashboard-simulation-controls.md) · Reviewable application patch (archived)
 
 The final live scene is intentionally retained for inspection; use Close Gazebo view before starting a new mission. Next useful extension: search several assigned areas before returning home, using the same frozen controller as the baseline.
 

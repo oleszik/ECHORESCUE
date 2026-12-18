@@ -13,7 +13,7 @@ The qualified single-drone Simulation Release 1.0 is integrated into the applica
 
 The first broad test invocation lacked the repository's local Node executable on PATH and reported 13 missing-Node failures. Running the project's existing `scripts/run_offline_tests.sh` resolved all of them without changing application behavior. An earlier attempt with the ML environment lacked OpenCV; the app tests use their configured `.venv-ros2` environment instead. No dependencies were installed.
 
-[Application usage](application-integration/overlay/docs/neural-navigation-integration.md) · [Acceptance evidence](application-integration/evidence/summary.json) · [Reviewable patch](application-integration/application.patch)
+[Application usage](application-integration/overlay/docs/neural-navigation-integration.md) · [Acceptance evidence](application-integration/evidence/summary.json) · Reviewable patch (archived)
 
 The frozen release archive remains unchanged; this application adapter is a separate additive integration. Native `watch` uses the lab's simulator controller. It does not substitute neural commands into ArduPilot or qualify flight hardware, grid rescue behavior, multiple drones or realistic acoustic propagation.
 

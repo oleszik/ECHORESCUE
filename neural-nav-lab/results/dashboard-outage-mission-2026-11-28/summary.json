@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "dashboard_job_id": "1795870541725284023-fe7ec8",
+  "backend": "Native Gazebo",
+  "scenario": "Crossing with LiDAR outage",
+  "seed": 25000000000,
+  "beacon_confirmed": true,
+  "returned": true,
+  "settled": true,
+  "collision": false,
+  "reset_count": 1,
+  "steps": 528,
+  "simulation_seconds": 52.800000000000004,
+  "wall_seconds": 60.175851821899414,
+  "scheduled_lidar_delivery_outages_s": [
+    [
+      2.6454677413866903,
+      7.7168198261453504
+    ]
+  ],
+  "max_control_lidar_age_s": 5.4,
+  "lidar_stale_cycles": 77,
+  "acoustic_emergency_cycles_while_lidar_stale": 77,
+  "control_mode_counts": {
+    "lidar": 257,
+    "acoustic_emergency": 77,
+    "lidar_emergency": 194
+  },
+  "home_error_m": 0.0344619319157824,
+  "hold_drift_m": 0.12266713235948358,
+  "hold_final_speed_m_s": 0.023728264670517207,
+  "min_body_clearance_m": 0.8629365480379765,
+  "max_actor_path_error_m": 0.00967871364946049,
+  "independent_command_audit": {
+    "passed": true,
+    "emergency_cycles": 271,
+    "modality_violations": [],
+    "lidar_recovery_audit": {
+      "passed": true,
+      "cycles": 528,
+      "blind_cycles": 77,
+      "releases": 11,
+      "violations": []
+    }
+  },
+  "events": [
+    {
+      "from_phase": "outbound",
+      "to_phase": "search",
+      "step": 271
+    },
+    {
+      "from_phase": "search",
+      "to_phase": "return",
+      "step": 291
+    },
+    {
+      "from_phase": "return",
+      "to_phase": "settle",
+      "step": 464
+    },
+    {
+      "from_phase": "settle",
+      "to_phase": "hold",
+      "step": 508
+    },
+    {
+      "from_phase": "hold",
+      "to_phase": "complete",
+      "step": 528
+    }
+  ],
+  "model_sha256": "9fa3eab82f145c31e77abcc5f6624cb7d3b0a3f2c0ab2622e56d814271befb4e",
+  "scope": "Single dashboard demonstration of bounded LiDAR delivery loss with working acoustic sensing and pose; not a new qualification cohort",
+  "recorded_normal_route_resumed_step": 133,
+  "outage_replay_index": 22
+}

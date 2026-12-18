@@ -16,7 +16,7 @@ All eight previously reported local type errors are resolved. No type-check flag
 
 Exact pre-edit copies of both files are retained under `application-integration/maintenance-before` and the application's `artifacts/neural-navigation-integration/maintenance-before`. The original application fingerprint baseline was not replaced. The original integration's three reviewed edits remain separate; this maintenance adds two specifically backed-up edits. `evidence_dwell.py` was outside the original tracked-file fingerprint inventory, so it is verified against its separately captured pre-maintenance hash.
 
-[Exact logs and summary](results/typecheck-maintenance/summary.json) · [Small reviewable patch](results/typecheck-maintenance/typecheck.patch)
+[Exact logs and summary](results/typecheck-maintenance/summary.json) · Small reviewable patch (archived)
 
 ## Reproduce
 

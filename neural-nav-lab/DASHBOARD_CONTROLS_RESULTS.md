@@ -31,7 +31,7 @@ scripts/run_offline_tests.sh tests/test_neural_controls.py tests/test_neural_nav
 
 A dashboard bound outside loopback has controls disabled. Graceful shutdown cleans up owned jobs. An abruptly killed server does not adopt the old worker on restart; the worker lock still prevents duplicate launches. Completed run telemetry remains available. Cancellation is not pause, landing or a successful return.
 
-[Application guide](application-integration/overlay/docs/dashboard-simulation-controls.md) · [Exact acceptance summary](results/dashboard-controls/summary.json) · [Reviewable application patch](application-integration/application.patch)
+[Application guide](application-integration/overlay/docs/dashboard-simulation-controls.md) · [Exact acceptance summary](results/dashboard-controls/summary.json) · Reviewable application patch (archived)
 
 Next: resolve the eight existing repo-wide type-check errors before claiming a fully green local type gate. Further model training is not required for these controls.
 

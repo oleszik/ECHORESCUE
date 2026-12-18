@@ -20,7 +20,7 @@ Phase events: search began at 23.2 s; return began at 25.2 s; home arrival at 64
 
 The completed result and replay remain at http://127.0.0.1:8000/neural-navigation. To repeat, select **Doorway search and return**, **Native Gazebo (headless)**, **Present**, seed **25000000000**, then **Start mission**. Native sensor scheduling can change exact trajectories and timing between runs.
 
-[Full summary](results/dashboard-native-mission-2026-11-28/summary.json) · [Raw mission and command trace](results/dashboard-native-mission-2026-11-28/raw-mission-results.json) · [Replay](results/dashboard-native-mission-2026-11-28/mission-replay.json)
+[Full summary](results/dashboard-native-mission-2026-11-28/summary.json) · Raw mission and command trace (archived) · Replay (archived)
 
 Next: run the crossing-with-LiDAR-outage scenario through these same controls to inspect recovery behavior.
 

@@ -1,0 +1,80 @@
+{
+  "scope": "Additional GUI replays, not cold qualification",
+  "episodes": [
+    {
+      "episode": 1,
+      "success": true,
+      "collision": false,
+      "steps": 198,
+      "min_dynamic_clearance": 0.7175555125943869,
+      "recovery_trace_audit": {
+        "passed": true,
+        "emergency_cycles": 118,
+        "modality_violations": [],
+        "lidar_recovery_audit": {
+          "passed": true,
+          "cycles": 198,
+          "blind_cycles": 4,
+          "releases": 4,
+          "violations": []
+        }
+      }
+    },
+    {
+      "episode": 2,
+      "success": true,
+      "collision": false,
+      "steps": 196,
+      "min_dynamic_clearance": 0.7938042597778363,
+      "recovery_trace_audit": {
+        "passed": true,
+        "emergency_cycles": 119,
+        "modality_violations": [],
+        "lidar_recovery_audit": {
+          "passed": true,
+          "cycles": 196,
+          "blind_cycles": 6,
+          "releases": 3,
+          "violations": []
+        }
+      }
+    }
+  ],
+  "restart_audits": [
+    {
+      "render_frames": 181,
+      "hidden_boundaries": 5,
+      "still_visible": 0,
+      "nav_sequence": 0,
+      "motion_segments": 0,
+      "overlay_ready": false
+    },
+    {
+      "render_frames": 2400,
+      "hidden_boundaries": 5,
+      "still_visible": 0,
+      "nav_sequence": 102,
+      "motion_segments": 0,
+      "overlay_ready": true
+    },
+    {
+      "render_frames": 4570,
+      "hidden_boundaries": 5,
+      "still_visible": 0,
+      "nav_sequence": 101,
+      "motion_segments": 0,
+      "overlay_ready": true
+    }
+  ],
+  "emergency_label_observed": true,
+  "active_overlay": {
+    "render_frames": 4570,
+    "hidden_boundaries": 5,
+    "still_visible": 0,
+    "nav_sequence": 101,
+    "motion_segments": 0,
+    "overlay_ready": true,
+    "lidar_hits": 798,
+    "route_points": 45
+  }
+}

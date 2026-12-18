@@ -35,7 +35,7 @@ To repeat through the page, choose Crossing with LiDAR outage, Native Gazebo (he
 PYTHONPATH=src .venv-ros2/bin/python -m echorescue.cli neural mission --profile near --family crossing_loss --backend native --beacon present --seed 25000000000
 ```
 
-Native sensor scheduling can change exact paths/timing between executions. [Full summary](results/dashboard-outage-mission-2026-11-28/summary.json), [raw mission and command trace](results/dashboard-outage-mission-2026-11-28/raw-mission-results.json), [replay](results/dashboard-outage-mission-2026-11-28/mission-replay.json), world and identity files are saved with hashes.
+Native sensor scheduling can change exact paths/timing between executions. [Full summary](results/dashboard-outage-mission-2026-11-28/summary.json), raw mission and command trace (archived), replay (archived), world and identity files are saved with hashes.
 
 Next: add a live Gazebo window for these full search-and-return missions alongside the dashboard.
 

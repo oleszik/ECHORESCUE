@@ -1,0 +1,17 @@
+{
+  "typecheck_errors_remaining": 0,
+  "source_files_checked": 64,
+  "fresh_uncached_typecheck": true,
+  "affected_tests_passed": 26,
+  "application_tests_passed": 778,
+  "skipped": 2,
+  "compile_check": "passed",
+  "changed_application_files": [
+    "src/echorescue/evidence_dwell.py",
+    "src/echorescue/sim_integration.py"
+  ],
+  "exact_pre_edit_backups_verified": true,
+  "navigation_frozen_files_verified": 135,
+  "mission_frozen_files_verified": 4,
+  "model_sha256": "9fa3eab82f145c31e77abcc5f6624cb7d3b0a3f2c0ab2622e56d814271befb4e"
+}

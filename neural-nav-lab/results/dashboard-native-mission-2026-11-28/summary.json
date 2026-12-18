@@ -1,0 +1,75 @@
+{
+  "dashboard_job_id": "1795864884943655863-f565be",
+  "backend": "Native Gazebo",
+  "scenario": "Doorway search and return",
+  "beacon": "present",
+  "seed": 25000000000,
+  "passed": true,
+  "collision": false,
+  "beacon_confirmed": true,
+  "returned": true,
+  "settled": true,
+  "reset_count": 1,
+  "simulation_seconds": 67.8,
+  "wall_seconds": 87.42572569847107,
+  "steps": 678,
+  "home_error_m": 0.02149914571673534,
+  "hold_drift_m": 0.11075018900250522,
+  "hold_final_speed_m_s": 0.016794334763635437,
+  "min_body_clearance_m": 0.5239557245196697,
+  "max_actor_path_error_m": 0.009311677448733846,
+  "contract_audit": {
+    "passed": true,
+    "emergency_cycles": 447,
+    "modality_violations": [],
+    "lidar_recovery_audit": {
+      "passed": true,
+      "cycles": 678,
+      "blind_cycles": 5,
+      "releases": 4,
+      "violations": []
+    }
+  },
+  "events": [
+    {
+      "from_phase": "outbound",
+      "to_phase": "search",
+      "step": 232
+    },
+    {
+      "from_phase": "search",
+      "to_phase": "return",
+      "step": 252
+    },
+    {
+      "from_phase": "return",
+      "to_phase": "settle",
+      "step": 648
+    },
+    {
+      "from_phase": "settle",
+      "to_phase": "hold",
+      "step": 658
+    },
+    {
+      "from_phase": "hold",
+      "to_phase": "complete",
+      "step": 678
+    }
+  ],
+  "model_sha256": "9fa3eab82f145c31e77abcc5f6624cb7d3b0a3f2c0ab2622e56d814271befb4e",
+  "scope": "Dashboard-launched demonstration using native headless Gazebo; not a new qualification cohort",
+  "independent_command_audit": {
+    "passed": true,
+    "emergency_cycles": 447,
+    "modality_violations": [],
+    "lidar_recovery_audit": {
+      "passed": true,
+      "cycles": 678,
+      "blind_cycles": 5,
+      "releases": 4,
+      "violations": []
+    }
+  },
+  "continuous_trace_verified": true
+}
