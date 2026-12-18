@@ -38,6 +38,8 @@ EchoRescue investigates how autonomous aerial robots can explore indoor environm
 
 ### Navigation and reliability research
 
+The [1.0.0 research snapshot](https://github.com/oleszik/ECHORESCUE/releases/tag/navigation-research-v1.0.0) includes the navigation source, reports and public tests. For a fresh checkout, follow the [lab build and test instructions](neural-nav-lab/README.md#files-in-this-checkout). The full suite also requires the archived inputs listed there.
+
 [Research release notes](docs/research-release-notes.md) · [Technical paper](docs/navigation-research-paper.md)
 
 - [Neural Navigation Lab](neural-nav-lab/README.md) contains the opt-in PPO and Gazebo navigation research, including native LiDAR, independent command safety, outage recovery, and a live mission view. [Simulation Release 1.0 results](neural-nav-lab/SIMULATION_RELEASE_1_RESULTS.md) record the bounded release evaluation. [The temporal-warning study](neural-nav-lab/ROOM_TEMPORAL_CAUTION_RESULTS.md) documents the tradeoff between suppressing static noise and retaining genuine motion warnings.
