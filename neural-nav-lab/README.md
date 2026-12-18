@@ -42,15 +42,17 @@ The runnable test subset uses the Python dependencies, the local clustering acce
 source /opt/ros/lyrical/setup.bash
 cmake -S gui_mission_view -B gui_mission_view/build
 cmake --build gui_mission_view/build -j2
-.venv/bin/python -m pytest -q -k 'ordered_components or mission_gui or temporal_caution'
+.venv/bin/python -m pytest -q @tests/public-pytest.args
 ```
 
-The full suite also reads the following archived inputs. Restore these paths before running `.venv/bin/python -m pytest -q`.
+The public test selection omits the 200 cases that depend on the archived inputs below. Restore these paths before running `.venv/bin/python -m pytest -q`.
 
 - `experiments/room_background_replay_fixture_1/observations.json`
 - `experiments/room_interval_replay_1/observations.json`
 - `experiments/room_recovery_holdout_1/cpu-0/mission-results.json`
 - `experiments/room_timed_development_1/first_failure_snapshot.json`
+- `models/planner_ppo_v3/model.zip`
+- `models/selected_cpu_ppo/model.zip`
 
 ## Machine and compatibility
 
