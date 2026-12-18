@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "summary": [
+    {
+      "backend": "cpu",
+      "episodes": 900,
+      "nominal_conflicts": 900
+    },
+    {
+      "backend": "native",
+      "episodes": 90,
+      "nominal_conflicts": 90
+    }
+  ],
+  "invalid": []
+}

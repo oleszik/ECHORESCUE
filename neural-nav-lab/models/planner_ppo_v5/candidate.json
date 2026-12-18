@@ -1,0 +1,166 @@
+{
+  "selected": {
+    "seed": 2,
+    "model": "runs/robustness_v5/seed2/checkpoint_000000262144.zip",
+    "goals": 100,
+    "collisions": 0,
+    "mean_steps": 87.68,
+    "episodes": 100
+  },
+  "model_sha256": "9203b9c8c23067010828e62c2b9953d9ec81c63b78c1c0f194929fa61e6bd87b",
+  "protocol": {
+    "version": "heading-localization-delay-v5",
+    "families": [
+      "connected_rooms",
+      "corridor",
+      "nested_deadend",
+      "vertical_gates",
+      "offset_rooms"
+    ],
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "new_steps_per_seed": 65536,
+    "base_model": "planner_ppo_v4",
+    "fault_contract": {
+      "initial_yaw_rad": [
+        -3.141592653589793,
+        3.141592653589793
+      ],
+      "localization_bias_per_axis_m": [
+        -0.06,
+        0.06
+      ],
+      "random_walk_std_m_per_sqrt_s": 0.006,
+      "random_walk_bound_per_axis_m": 0.03,
+      "injected_scan_delay_seconds": [
+        0,
+        0.2
+      ],
+      "maximum_accepted_total_scan_age_seconds": 0.35,
+      "range_noise_std_m": 0.025,
+      "ray_dropout": 0.04
+    },
+    "development_cpu_seed_start": 2400000000,
+    "development_cpu_count_per_family": 20,
+    "development_native_seed_start": 2500000000,
+    "final_cpu_seed_start": 4000000000,
+    "final_cpu_count_per_family": 200,
+    "final_native_seed_start": 4100000000,
+    "final_native_count_per_family": 20,
+    "selection": "Development success descending; collisions ascending; mean steps ascending. Freeze policy and controller source before final tests.",
+    "gates": {
+      "cpu_minimum_success": 950,
+      "cpu_episodes": 1000,
+      "cpu_minimum_per_family_success": 180,
+      "cpu_maximum_collisions": 0,
+      "native_minimum_success": 95,
+      "native_episodes": 100,
+      "native_maximum_collisions": 0,
+      "native_maximum_settle_displacement_m": 0.3,
+      "native_maximum_settle_speed_m_s": 0.2
+    },
+    "scope": "Static V4 procedural geometry. Random initial heading with measured exact orientation; bounded position-only localization error; delayed native scans registered to interpolated measurement-time odometry. No moving obstacles, heading-estimate error, arbitrary drift, real acoustic physics or real aircraft qualification."
+  },
+  "source_sha256": {
+    "echorescue_nav/robust_sensing.py": "b01426a343367f841161de7d42453a8c7f55a11b9888ac88b6aa2486b4bb61c5",
+    "echorescue_nav/robust_env.py": "d85d6ab58a9c4c93fca85a3999e294fbdb12e2da784cf972b83b533b952a08c2",
+    "echorescue_nav/robust_native.py": "73ca06a01917ae3264890e3d42a1bc6d02dd9c837e126015073d20ab5d601578",
+    "echorescue_nav/generalization.py": "181661adbf421f3789ed71b23e22863292152a09f8db1ac30f51d12d5712daff",
+    "echorescue_nav/detour_scenes.py": "6b4b1ba860192a01a8eba211187e20f99b41bde19428c97f4a6dcb544810a1d5",
+    "echorescue_nav/mapping.py": "4b73acc6ad864e516df5c0c60698f2a895d4821eb526b6cdb180a44410d406d0",
+    "echorescue_nav/search.py": "028098b9c6b5857f294d3ba0b11501343f0c517a3886109fb0d6f61a213d1f8e",
+    "echorescue_nav/selected_search.py": "aa902b8189ad474697e6be22787e02e051d7f87a63c5932af152214098e4796f",
+    "echorescue_nav/env.py": "1567b0afe5abf5b8fd031d70dd1329e3661f55d38e559acbab45b729df11b72a",
+    "echorescue_nav/safety.py": "2de3766581a8d205110e3f719f7f9fcb78f1f4b068d3164a413585fcd303af41",
+    "echorescue_nav/geometry.py": "f63a63e7f2de5f2c2eb37a40976d62b0ca8ff7d175f9a0e366355878e24b7633",
+    "echorescue_nav/gazebo_env.py": "3b6b8c9dcaa301a9a02613ceae9856ece671790e78de24e501c1979dd43d4de7",
+    "echorescue_nav/gazebo.py": "6f8ef44ebb7528e7d5f4d90b11b234fe56572d9b32618decbc9165087eb582a3",
+    "echorescue_nav/generalization_gazebo.py": "506748fc103e567783e8aa2411bff3a896d9591efd16fa7eb8fa59a0af70657b"
+  },
+  "status": "passed_cpu_and_native_generalization_gates",
+  "results": {
+    "stale_native_control_cycles": 178,
+    "max_pose_alignment_gap_s": 0.0,
+    "max_cpu_pose_error_m": 0.1190794078328793,
+    "max_native_pose_error_m": 0.11171242634321292,
+    "max_cpu_scan_age_s": 0.20000000000000284,
+    "max_native_scan_age_s": 0.6000000000000014,
+    "native_initial_yaw_min_rad": -3.0848286289417035,
+    "native_initial_yaw_max_rad": 3.1265914680631166,
+    "summary": [
+      {
+        "family": "connected_rooms",
+        "cpu_goals": 200,
+        "cpu_collisions": 0,
+        "native_goals": 20,
+        "native_collisions": 0,
+        "cpu_mean_steps": 77.35,
+        "native_mean_steps": 179.9,
+        "native_mean_path_m": 11.883160300158895,
+        "native_mean_control_ms": 18.620475061488115
+      },
+      {
+        "family": "corridor",
+        "cpu_goals": 200,
+        "cpu_collisions": 0,
+        "native_goals": 20,
+        "native_collisions": 0,
+        "cpu_mean_steps": 62.07,
+        "native_mean_steps": 138.6,
+        "native_mean_path_m": 9.345104801263863,
+        "native_mean_control_ms": 21.518654374737093
+      },
+      {
+        "family": "nested_deadend",
+        "cpu_goals": 200,
+        "cpu_collisions": 0,
+        "native_goals": 20,
+        "native_collisions": 0,
+        "cpu_mean_steps": 152.105,
+        "native_mean_steps": 314.95,
+        "native_mean_path_m": 19.29070971812801,
+        "native_mean_control_ms": 20.200511400399815
+      },
+      {
+        "family": "vertical_gates",
+        "cpu_goals": 200,
+        "cpu_collisions": 0,
+        "native_goals": 20,
+        "native_collisions": 0,
+        "cpu_mean_steps": 60.605,
+        "native_mean_steps": 146.4,
+        "native_mean_path_m": 8.20741010940226,
+        "native_mean_control_ms": 7.758949386312129
+      },
+      {
+        "family": "offset_rooms",
+        "cpu_goals": 200,
+        "cpu_collisions": 0,
+        "native_goals": 20,
+        "native_collisions": 0,
+        "cpu_mean_steps": 76.77,
+        "native_mean_steps": 179.1,
+        "native_mean_path_m": 11.766267990957205,
+        "native_mean_control_ms": 18.360954152059783
+      }
+    ],
+    "cpu_goals": 1000,
+    "native_goals": 100,
+    "max_settle_displacement_m": 0.2216387750714941,
+    "max_settle_speed_m_s": 0.044835396039436204,
+    "model_sha256": "9203b9c8c23067010828e62c2b9953d9ec81c63b78c1c0f194929fa61e6bd87b"
+  },
+  "evidence_sha256": {
+    "resume-check.json": "e1b020421f4610751131647944a25d29f96f71290b058a52ae04686cdebc3cd0",
+    "comparison.json": "cb1858d24ee60c3e64409d6203336cc9a747559aaed437c57e05f9e9ff4da09f",
+    "final_native.json": "57e28e7ce7ba13f4aa79b401e9547800148dc2e35e9c7cfa3bc25aaf82b2e5af",
+    "protocol.json": "d62493bb637cb3ec530a78994cea0c6932b05a8d37f0202561ba06850585c8dd",
+    "frame_probe.json": "ac1fbe3c4c8290135d3855e58265d701f0d0c48144cbcc90d680c0c203a7eb7a",
+    "final_cpu.json": "14b192144fc1d669da0665790e76f2faa8fa531ef747b88181a1343ff23f14f1",
+    "verdict.json": "d159ea6dc077a81edd325e6d280689119cea97dd94b80b8fe13f5d7df517be7b",
+    "selection.json": "0d20b0b9ec6daa0063d574e7c9474b13805d09f8614dfc847f06e905c261bc7c"
+  }
+}

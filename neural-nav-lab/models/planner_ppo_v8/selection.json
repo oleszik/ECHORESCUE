@@ -1,0 +1,44 @@
+{
+  "selected": {
+    "name": "0",
+    "model": "runs/reveal_v8/seed0/checkpoint_000000360448.zip",
+    "goals": 90,
+    "collisions": 0,
+    "mean_steps": 208.4,
+    "episodes": 90
+  },
+  "scores": [
+    {
+      "name": "0",
+      "model": "runs/reveal_v8/seed0/checkpoint_000000360448.zip",
+      "goals": 90,
+      "collisions": 0,
+      "mean_steps": 208.4,
+      "episodes": 90
+    },
+    {
+      "name": "2",
+      "model": "runs/reveal_v8/seed2/checkpoint_000000360448.zip",
+      "goals": 90,
+      "collisions": 0,
+      "mean_steps": 210.8111111111111,
+      "episodes": 90
+    },
+    {
+      "name": "1",
+      "model": "runs/reveal_v8/seed1/checkpoint_000000360448.zip",
+      "goals": 90,
+      "collisions": 0,
+      "mean_steps": 210.92222222222222,
+      "episodes": 90
+    },
+    {
+      "name": "base",
+      "model": "models/planner_ppo_v7/model.zip",
+      "goals": 90,
+      "collisions": 0,
+      "mean_steps": 210.93333333333334,
+      "episodes": 90
+    }
+  ]
+}

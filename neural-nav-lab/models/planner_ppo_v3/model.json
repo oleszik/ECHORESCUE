@@ -1,0 +1,208 @@
+{
+  "name": "EchoRescue sensor-planned PPO waypoint navigator v3",
+  "status": "passed_cpu_and_gazebo_detour_gates",
+  "policy_steps": 131072,
+  "local_ppo_steps": 65536,
+  "detour_ppo_steps": 65536,
+  "supervised_warmstart_examples": 30000,
+  "policy_sha256": "e8b9a180ef16afffae7b0963441b01807c5440e9c7503e7d72c0860103f23ca7",
+  "source_sha256": {
+    "mapping.py": "4b73acc6ad864e516df5c0c60698f2a895d4821eb526b6cdb180a44410d406d0",
+    "detour_scenes.py": "6b4b1ba860192a01a8eba211187e20f99b41bde19428c97f4a6dcb544810a1d5",
+    "detour_gazebo.py": "24041b08c7fa893042dda4c645c7cbdfc5e58cb16daf9a8baec8a66e51b4d09e",
+    "physical_search.py": "cb8526ef66beccc689c03bea7c2acd4aa167caa969ad516257c12ab19ce699a2",
+    "search.py": "028098b9c6b5857f294d3ba0b11501343f0c517a3886109fb0d6f61a213d1f8e",
+    "gazebo_env.py": "3b6b8c9dcaa301a9a02613ceae9856ece671790e78de24e501c1979dd43d4de7",
+    "selected_search.py": "aa902b8189ad474697e6be22787e02e051d7f87a63c5932af152214098e4796f",
+    "env.py": "1567b0afe5abf5b8fd031d70dd1329e3661f55d38e559acbab45b729df11b72a",
+    "geometry.py": "f63a63e7f2de5f2c2eb37a40976d62b0ca8ff7d175f9a0e366355878e24b7633"
+  },
+  "mapping": {
+    "resolution_m": 0.25,
+    "inflation_m": 0.65,
+    "size_m": [
+      10,
+      10,
+      4
+    ],
+    "unknown": "optimistic traversability with extra cost",
+    "update_steps": 5,
+    "discretization_buffer_m": 0.1,
+    "effective_inflation_radius_m": 0.75
+  },
+  "planning": {
+    "algorithm": "6-connected 3D A* with sensor-built occupancy memory",
+    "replan_steps": 10,
+    "waypoint_lookahead_m": 1.4,
+    "privileged_geometry": false
+  },
+  "physical": {
+    "command_scale": 0.5,
+    "predictive_clearance_m": 0.6,
+    "final_approach": "proportional inside1m of final goal"
+  },
+  "acceptance": {
+    "scope": "Single-drone simulated detour navigation; not real-flight qualification",
+    "families": [
+      "open",
+      "blocks",
+      "barrier",
+      "doorway",
+      "u_trap"
+    ],
+    "cpu": {
+      "episodes_per_family": 100,
+      "seed_start": 3000000000,
+      "min_success_per_family": 0.9,
+      "min_overall_success": 0.95,
+      "max_collision_per_family": 0.02
+    },
+    "gazebo": {
+      "episodes_per_family": 6,
+      "seed_start": 3100000000,
+      "min_goals_per_family": 5,
+      "min_overall_success": 0.9,
+      "max_collisions": 0,
+      "settle_check": {
+        "duration_s": 1,
+        "max_displacement_m": 0.3,
+        "max_speed_m_s": 0.2,
+        "max_collisions": 0
+      }
+    },
+    "training_scene_seed_limit": 2147483647,
+    "note": "Final scene IDs lie strictly outside the training scene-seed range"
+  },
+  "limitations": [
+    "Known room geofence and localized pose/goal are assumed",
+    "Static scenes; no moving-obstacle qualification",
+    "PPO is a local waypoint follower; route choice comes from the classical sensor-map planner",
+    "Unknown cells are optimistic, backed by replanning and the independent shield",
+    "No real-flight qualification"
+  ],
+  "training_demonstrations": "30000 synthetic goal/velocity PD-labelled states,30 supervised epochs; then65536 local PPO transitions and65536 sensor-planned detour PPO transitions",
+  "results": {
+    "cpu_pass": true,
+    "gazebo_pass": true,
+    "settling_pass": true,
+    "fault_pilot_pass": true,
+    "cpu": [
+      {
+        "family": "open",
+        "episodes": 100,
+        "goals": 100,
+        "collisions": 0,
+        "mean_steps": 52.97,
+        "mean_path": 7.434873991970125
+      },
+      {
+        "family": "blocks",
+        "episodes": 100,
+        "goals": 100,
+        "collisions": 0,
+        "mean_steps": 59.95,
+        "mean_path": 8.662986266536215
+      },
+      {
+        "family": "barrier",
+        "episodes": 100,
+        "goals": 100,
+        "collisions": 0,
+        "mean_steps": 62.39,
+        "mean_path": 9.622511654140139
+      },
+      {
+        "family": "doorway",
+        "episodes": 100,
+        "goals": 100,
+        "collisions": 0,
+        "mean_steps": 59.64,
+        "mean_path": 9.165523262865925
+      },
+      {
+        "family": "u_trap",
+        "episodes": 100,
+        "goals": 100,
+        "collisions": 0,
+        "mean_steps": 96.46,
+        "mean_path": 13.610661639847644
+      }
+    ],
+    "gazebo": [
+      {
+        "family": "open",
+        "episodes": 6,
+        "goals": 6,
+        "collisions": 0,
+        "mean_path": 7.466252297235304,
+        "mean_steps": 138.16666666666666,
+        "mean_seconds": 12.060216431831577
+      },
+      {
+        "family": "blocks",
+        "episodes": 6,
+        "goals": 6,
+        "collisions": 0,
+        "mean_path": 8.97204365181386,
+        "mean_steps": 159.16666666666666,
+        "mean_seconds": 13.783180075998947
+      },
+      {
+        "family": "barrier",
+        "episodes": 6,
+        "goals": 6,
+        "collisions": 0,
+        "mean_path": 10.124006984579053,
+        "mean_steps": 170.33333333333334,
+        "mean_seconds": 14.745561147833845
+      },
+      {
+        "family": "doorway",
+        "episodes": 6,
+        "goals": 6,
+        "collisions": 0,
+        "mean_path": 9.715776306875732,
+        "mean_steps": 164.16666666666666,
+        "mean_seconds": 14.254377704166473
+      },
+      {
+        "family": "u_trap",
+        "episodes": 6,
+        "goals": 6,
+        "collisions": 0,
+        "mean_path": 14.41311070935104,
+        "mean_steps": 256.0,
+        "mean_seconds": 21.83718833966668
+      }
+    ],
+    "max_settle_displacement_m": 0.18586201546922196,
+    "max_settle_speed_m_s": 0.03725071112474066,
+    "fault_episodes": 20,
+    "fault_goals": 20,
+    "fault_collisions": 0
+  },
+  "confidence": {
+    "cpu_success_wilson95": [
+      0.9923753814690964,
+      0.9999999999999999
+    ],
+    "cpu_collision_wilson95": [
+      0.0,
+      0.007624618530903363
+    ],
+    "gazebo_success_wilson95": [
+      0.8864829086095221,
+      1.0
+    ],
+    "gazebo_collision_wilson95": [
+      -1.3877787807814457e-17,
+      0.113517091390478
+    ]
+  },
+  "evidence_sha256": {
+    "fault_pilot.json": "d630cb2abfaf5ccb1dc98a87c9aac1c474262674cef390dc502c08af1e223491",
+    "cpu_qualification.json": "b3ea9953a64744efd45ea870e9f47133c9756f4e99e779b09c3b832c0f3cbdfe",
+    "gazebo_qualification.json": "2b0b9fd9622fc0c8185027306842d3b47a6f73b7a7b48665e15c7839c326c180",
+    "acceptance.json": "fa3e096b9d78bed748d55e6408a2bf7166ff7a44520ab5b84a2f5ad630e5b750"
+  }
+}

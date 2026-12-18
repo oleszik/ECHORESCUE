@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "summary": [
+    {
+      "backend": "cpu",
+      "episodes": 900,
+      "nominal_conflicts": 900
+    },
+    {
+      "backend": "native",
+      "episodes": 90,
+      "nominal_conflicts": 90
+    }
+  ],
+  "invalid": [],
+  "reference_reveal_distance_spread_m": 1.01304425195488
+}

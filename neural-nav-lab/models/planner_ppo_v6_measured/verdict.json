@@ -1,0 +1,66 @@
+{
+  "max_cpu_pose_error_m": 0.1377179771706897,
+  "max_native_pose_error_m": 0.1203996375780089,
+  "max_native_scan_age_s": 0.40000000000000213,
+  "stale_native_cycles": 34,
+  "summary": [
+    {
+      "family": "crossing",
+      "cpu_goals": 250,
+      "cpu_collisions": 0,
+      "native_goals": 25,
+      "native_collisions": 0,
+      "cpu_mean_steps": 163.272,
+      "native_mean_steps": 194.72,
+      "native_min_clearance_m": 0.6073090454447273,
+      "native_mean_path_m": 10.521532891464751
+    },
+    {
+      "family": "approaching",
+      "cpu_goals": 250,
+      "cpu_collisions": 0,
+      "native_goals": 25,
+      "native_collisions": 0,
+      "cpu_mean_steps": 139.784,
+      "native_mean_steps": 176.32,
+      "native_min_clearance_m": 0.5202455582586819,
+      "native_mean_path_m": 9.690360027345692
+    },
+    {
+      "family": "doorway",
+      "cpu_goals": 250,
+      "cpu_collisions": 0,
+      "native_goals": 25,
+      "native_collisions": 0,
+      "cpu_mean_steps": 252.448,
+      "native_mean_steps": 292.96,
+      "native_min_clearance_m": 0.4768635851400832,
+      "native_mean_path_m": 15.478982582728474
+    },
+    {
+      "family": "double_crossing",
+      "cpu_goals": 250,
+      "cpu_collisions": 0,
+      "native_goals": 25,
+      "native_collisions": 0,
+      "cpu_mean_steps": 161.824,
+      "native_mean_steps": 196.0,
+      "native_min_clearance_m": 0.5225221685972216,
+      "native_mean_path_m": 10.35214165345825
+    }
+  ],
+  "cpu_goals": 1000,
+  "native_goals": 100,
+  "minimum_cpu_clearance_m": 0.5485889488834671,
+  "minimum_native_clearance_m": 0.4768635851400832,
+  "max_motion_error_m": 0.030816487802170833,
+  "minimum_mover_displacement_m": 3.3861637050283537,
+  "max_settle_displacement_m": 0.2219682591505886,
+  "max_settle_speed_m_s": 0.06902843114237556,
+  "native_brake_cycles": 88,
+  "native_avoidance_cycles": 6528,
+  "native_best_effort_cycles": 1118,
+  "native_encounter_trials": 100,
+  "cleared_native_voxels": 165138,
+  "model_sha256": "dd1b92f6453d540bd1a3b56c1dbe7db57b06e50c5bc50ddfcf1e40f0806b869d"
+}

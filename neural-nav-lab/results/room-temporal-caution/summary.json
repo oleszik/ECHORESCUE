@@ -1,0 +1,358 @@
+{
+  "benchmark_input_sha256": "7e6623963378a366b2443c10b985d941a081614e8d52c22e706ad9da5c4b075a",
+  "replay_input_sha256": "f9ea94b0b54d76de1faa4110ec6c65e6038be9f1ff17ff131363f8affda8007a",
+  "sequences": 3456,
+  "score_sequences": 13824,
+  "raw_comparator_exact": true,
+  "selected_groups": [
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "static_edge",
+      "noise_sigma_m": 0.0,
+      "pose_component_bound_m": 0.0,
+      "score": "raw",
+      "sequences": 16,
+      "warning_sequences": 0,
+      "body_contributed_sequences": 0,
+      "selected_body_sequences": 0,
+      "geometric_miss_sequences": null,
+      "mean_added_body_warning_delay_s": null,
+      "max_added_body_warning_delay_s": null
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "static_edge",
+      "noise_sigma_m": 0.0,
+      "pose_component_bound_m": 0.0,
+      "score": "two_frames",
+      "sequences": 16,
+      "warning_sequences": 0,
+      "body_contributed_sequences": 0,
+      "selected_body_sequences": 0,
+      "geometric_miss_sequences": null,
+      "mean_added_body_warning_delay_s": null,
+      "max_added_body_warning_delay_s": null
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "static_edge",
+      "noise_sigma_m": 0.0,
+      "pose_component_bound_m": 0.0,
+      "score": "three_frames",
+      "sequences": 16,
+      "warning_sequences": 0,
+      "body_contributed_sequences": 0,
+      "selected_body_sequences": 0,
+      "geometric_miss_sequences": null,
+      "mean_added_body_warning_delay_s": null,
+      "max_added_body_warning_delay_s": null
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "static_edge",
+      "noise_sigma_m": 0.0,
+      "pose_component_bound_m": 0.0,
+      "score": "decay_1p5",
+      "sequences": 16,
+      "warning_sequences": 0,
+      "body_contributed_sequences": 0,
+      "selected_body_sequences": 0,
+      "geometric_miss_sequences": null,
+      "mean_added_body_warning_delay_s": null,
+      "max_added_body_warning_delay_s": null
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "static_edge",
+      "noise_sigma_m": 0.025,
+      "pose_component_bound_m": 0.03,
+      "score": "raw",
+      "sequences": 16,
+      "warning_sequences": 13,
+      "body_contributed_sequences": 0,
+      "selected_body_sequences": 0,
+      "geometric_miss_sequences": null,
+      "mean_added_body_warning_delay_s": null,
+      "max_added_body_warning_delay_s": null
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "static_edge",
+      "noise_sigma_m": 0.025,
+      "pose_component_bound_m": 0.03,
+      "score": "two_frames",
+      "sequences": 16,
+      "warning_sequences": 8,
+      "body_contributed_sequences": 0,
+      "selected_body_sequences": 0,
+      "geometric_miss_sequences": null,
+      "mean_added_body_warning_delay_s": null,
+      "max_added_body_warning_delay_s": null
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "static_edge",
+      "noise_sigma_m": 0.025,
+      "pose_component_bound_m": 0.03,
+      "score": "three_frames",
+      "sequences": 16,
+      "warning_sequences": 7,
+      "body_contributed_sequences": 0,
+      "selected_body_sequences": 0,
+      "geometric_miss_sequences": null,
+      "mean_added_body_warning_delay_s": null,
+      "max_added_body_warning_delay_s": null
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "static_edge",
+      "noise_sigma_m": 0.025,
+      "pose_component_bound_m": 0.03,
+      "score": "decay_1p5",
+      "sequences": 16,
+      "warning_sequences": 7,
+      "body_contributed_sequences": 0,
+      "selected_body_sequences": 0,
+      "geometric_miss_sequences": null,
+      "mean_added_body_warning_delay_s": null,
+      "max_added_body_warning_delay_s": null
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "thin_crossing",
+      "noise_sigma_m": 0.0,
+      "pose_component_bound_m": 0.0,
+      "score": "raw",
+      "sequences": 16,
+      "warning_sequences": 16,
+      "body_contributed_sequences": 16,
+      "selected_body_sequences": 16,
+      "geometric_miss_sequences": 0,
+      "mean_added_body_warning_delay_s": 0.0,
+      "max_added_body_warning_delay_s": 0.0
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "thin_crossing",
+      "noise_sigma_m": 0.0,
+      "pose_component_bound_m": 0.0,
+      "score": "two_frames",
+      "sequences": 16,
+      "warning_sequences": 16,
+      "body_contributed_sequences": 16,
+      "selected_body_sequences": 16,
+      "geometric_miss_sequences": 0,
+      "mean_added_body_warning_delay_s": 0.1,
+      "max_added_body_warning_delay_s": 0.1
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "thin_crossing",
+      "noise_sigma_m": 0.0,
+      "pose_component_bound_m": 0.0,
+      "score": "three_frames",
+      "sequences": 16,
+      "warning_sequences": 15,
+      "body_contributed_sequences": 15,
+      "selected_body_sequences": 15,
+      "geometric_miss_sequences": 0,
+      "mean_added_body_warning_delay_s": 0.2000000000000001,
+      "max_added_body_warning_delay_s": 0.20000000000000004
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "thin_crossing",
+      "noise_sigma_m": 0.0,
+      "pose_component_bound_m": 0.0,
+      "score": "decay_1p5",
+      "sequences": 16,
+      "warning_sequences": 16,
+      "body_contributed_sequences": 16,
+      "selected_body_sequences": 16,
+      "geometric_miss_sequences": 0,
+      "mean_added_body_warning_delay_s": 0.1,
+      "max_added_body_warning_delay_s": 0.1
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "thin_crossing",
+      "noise_sigma_m": 0.025,
+      "pose_component_bound_m": 0.03,
+      "score": "raw",
+      "sequences": 16,
+      "warning_sequences": 14,
+      "body_contributed_sequences": 11,
+      "selected_body_sequences": 10,
+      "geometric_miss_sequences": 0,
+      "mean_added_body_warning_delay_s": 0.0,
+      "max_added_body_warning_delay_s": 0.0
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "thin_crossing",
+      "noise_sigma_m": 0.025,
+      "pose_component_bound_m": 0.03,
+      "score": "two_frames",
+      "sequences": 16,
+      "warning_sequences": 8,
+      "body_contributed_sequences": 7,
+      "selected_body_sequences": 7,
+      "geometric_miss_sequences": 0,
+      "mean_added_body_warning_delay_s": 0.042857142857142864,
+      "max_added_body_warning_delay_s": 0.1
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "thin_crossing",
+      "noise_sigma_m": 0.025,
+      "pose_component_bound_m": 0.03,
+      "score": "three_frames",
+      "sequences": 16,
+      "warning_sequences": 8,
+      "body_contributed_sequences": 5,
+      "selected_body_sequences": 3,
+      "geometric_miss_sequences": 0,
+      "mean_added_body_warning_delay_s": 0.16,
+      "max_added_body_warning_delay_s": 0.20000000000000004
+    },
+    {
+      "profile": "responsive15",
+      "view": "stationary",
+      "scene": "thin_crossing",
+      "noise_sigma_m": 0.025,
+      "pose_component_bound_m": 0.03,
+      "score": "decay_1p5",
+      "sequences": 16,
+      "warning_sequences": 8,
+      "body_contributed_sequences": 7,
+      "selected_body_sequences": 7,
+      "geometric_miss_sequences": 0,
+      "mean_added_body_warning_delay_s": 0.042857142857142864,
+      "max_added_body_warning_delay_s": 0.1
+    }
+  ],
+  "screening": [
+    {
+      "score": "two_frames",
+      "static_warning_sequences": 8,
+      "raw_static_warning_sequences": 13,
+      "body_warning_sequences": 7,
+      "raw_body_warning_sequences": 11,
+      "clean_body_warning_sequences": 16,
+      "reduces_static_without_losing_representative_body_coverage": false
+    },
+    {
+      "score": "three_frames",
+      "static_warning_sequences": 7,
+      "raw_static_warning_sequences": 13,
+      "body_warning_sequences": 5,
+      "raw_body_warning_sequences": 11,
+      "clean_body_warning_sequences": 15,
+      "reduces_static_without_losing_representative_body_coverage": false
+    },
+    {
+      "score": "decay_1p5",
+      "static_warning_sequences": 7,
+      "raw_static_warning_sequences": 13,
+      "body_warning_sequences": 7,
+      "raw_body_warning_sequences": 11,
+      "clean_body_warning_sequences": 16,
+      "reduces_static_without_losing_representative_body_coverage": false
+    }
+  ],
+  "replay": [
+    {
+      "run": "comparison",
+      "latest_sampled_optimistic_candidate_control": 50,
+      "summaries": [
+        {
+          "score": "raw",
+          "warning_ticks": 33,
+          "unique_warning_frames": 26,
+          "first_terminal_region_warning": 39,
+          "first_selected_terminal_region_warning": 49,
+          "selected_warning_no_later_than_sampled_optimistic_deadline": true
+        },
+        {
+          "score": "two_frames",
+          "warning_ticks": 14,
+          "unique_warning_frames": 14,
+          "first_terminal_region_warning": 50,
+          "first_selected_terminal_region_warning": 50,
+          "selected_warning_no_later_than_sampled_optimistic_deadline": true
+        },
+        {
+          "score": "three_frames",
+          "warning_ticks": 7,
+          "unique_warning_frames": 7,
+          "first_terminal_region_warning": null,
+          "first_selected_terminal_region_warning": null,
+          "selected_warning_no_later_than_sampled_optimistic_deadline": false
+        },
+        {
+          "score": "decay_1p5",
+          "warning_ticks": 9,
+          "unique_warning_frames": 9,
+          "first_terminal_region_warning": 50,
+          "first_selected_terminal_region_warning": 50,
+          "selected_warning_no_later_than_sampled_optimistic_deadline": true
+        }
+      ]
+    },
+    {
+      "run": "blocker",
+      "latest_sampled_optimistic_candidate_control": 66,
+      "summaries": [
+        {
+          "score": "raw",
+          "warning_ticks": 55,
+          "unique_warning_frames": 38,
+          "first_terminal_region_warning": 10,
+          "first_selected_terminal_region_warning": null,
+          "selected_warning_no_later_than_sampled_optimistic_deadline": false
+        },
+        {
+          "score": "two_frames",
+          "warning_ticks": 32,
+          "unique_warning_frames": 32,
+          "first_terminal_region_warning": 57,
+          "first_selected_terminal_region_warning": null,
+          "selected_warning_no_later_than_sampled_optimistic_deadline": false
+        },
+        {
+          "score": "three_frames",
+          "warning_ticks": 24,
+          "unique_warning_frames": 24,
+          "first_terminal_region_warning": null,
+          "first_selected_terminal_region_warning": null,
+          "selected_warning_no_later_than_sampled_optimistic_deadline": false
+        },
+        {
+          "score": "decay_1p5",
+          "warning_ticks": 25,
+          "unique_warning_frames": 25,
+          "first_terminal_region_warning": null,
+          "first_selected_terminal_region_warning": null,
+          "selected_warning_no_later_than_sampled_optimistic_deadline": false
+        }
+      ]
+    }
+  ],
+  "mission_rollouts_performed": false,
+  "scope": "Exploratory component/replay screen, not proof of detector reliability or mission safety. All scores lose body-warning coverage in the representative noisy control. No runtime score replacement or training justified."
+}

@@ -1,0 +1,38 @@
+{
+  "current_policy": {
+    "omp_max_threads": 1,
+    "omp_thread_limit": 2147483647,
+    "explicit_parallel_team_sizes": [
+      8
+    ],
+    "parallel_callbacks": 8,
+    "system_opencv_threads": 8,
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OMP_THREAD_LIMIT": null,
+      "OMP_WAIT_POLICY": null,
+      "OPENCV_FOR_THREADS_NUM": null,
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "bounded_policy": {
+    "omp_max_threads": 1,
+    "omp_thread_limit": 1,
+    "explicit_parallel_team_sizes": [
+      1
+    ],
+    "parallel_callbacks": 1,
+    "system_opencv_threads": 8,
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OMP_THREAD_LIMIT": "1",
+      "OMP_WAIT_POLICY": "PASSIVE",
+      "OPENCV_FOR_THREADS_NUM": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "passed": false,
+  "scope": "Library setting verification only; no flight reliability or latency improvement established"
+}

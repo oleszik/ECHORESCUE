@@ -1,0 +1,66 @@
+{
+  "summary": [
+    {
+      "family": "short_outage",
+      "cpu_goals": 200,
+      "native_goals": 20,
+      "native_min_clearance_m": 0.5809965594321395,
+      "min_native_completed_stale_s": 0.8799999999999999,
+      "max_native_actor_track_delay_s": 0.6878600640046546,
+      "max_native_release_delay_s": 0.6878600640046546,
+      "min_native_actor_shift_during_loss_m": 0.029926871419220902,
+      "min_native_hidden_blind_turns": 0
+    },
+    {
+      "family": "long_outage",
+      "cpu_goals": 200,
+      "native_goals": 20,
+      "native_min_clearance_m": 0.40929885688012557,
+      "min_native_completed_stale_s": 2.5599999999999996,
+      "max_native_actor_track_delay_s": 0.7364829533527377,
+      "max_native_release_delay_s": 0.7364829533527377,
+      "min_native_actor_shift_during_loss_m": 0.8992393892825357,
+      "min_native_hidden_blind_turns": 0
+    },
+    {
+      "family": "hidden_turn_outage",
+      "cpu_goals": 200,
+      "native_goals": 20,
+      "native_min_clearance_m": 0.5681151002945871,
+      "min_native_completed_stale_s": 2.4000000000000004,
+      "max_native_actor_track_delay_s": 0.7566392113237841,
+      "max_native_release_delay_s": 0.7566392113237841,
+      "min_native_actor_shift_during_loss_m": 0.3715853851637827,
+      "min_native_hidden_blind_turns": 1
+    }
+  ],
+  "cpu_goals": 600,
+  "native_goals": 60,
+  "cpu_collisions": 0,
+  "native_collisions": 0,
+  "cpu_min_clearance_m": 0.6099406683511076,
+  "native_min_clearance_m": 0.40929885688012557,
+  "max_native_motion_error_m": 0.022181038032416556,
+  "min_native_actor_displacement_m": 2.418578468436011,
+  "max_native_sensor_age_s": 3.26,
+  "native_stale_control_cycles": 1701,
+  "native_nonzero_stale_commands": 0,
+  "native_best_effort_cycles": 158,
+  "max_arrival_hold_displacement_m": 0.23804921907869342,
+  "max_arrival_hold_speed_m_s": 0.07296384189150382,
+  "model_sha256": "9fa3eab82f145c31e77abcc5f6624cb7d3b0a3f2c0ab2622e56d814271befb4e",
+  "matched_guard_comparison": {
+    "recovery": {
+      "goals": 60,
+      "collisions": 0,
+      "trace_contract_passes": 60,
+      "mean_steps": 153.83333333333334
+    },
+    "legacy": {
+      "goals": 60,
+      "collisions": 0,
+      "trace_contract_passes": 0,
+      "mean_steps": 152.66666666666666
+    }
+  }
+}

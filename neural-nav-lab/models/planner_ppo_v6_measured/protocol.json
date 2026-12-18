@@ -1,0 +1,59 @@
+{
+  "version": "moving-solids-v6-measured-route",
+  "families": [
+    "crossing",
+    "approaching",
+    "doorway",
+    "double_crossing"
+  ],
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "base_steps": 262144,
+  "new_steps_per_seed": 32768,
+  "development_cpu_seed_start": 3041000000,
+  "development_count_per_family": 25,
+  "final_cpu_seed_start": 9000000000,
+  "final_cpu_count_per_family": 250,
+  "final_native_seed_start": 9100000000,
+  "final_native_count_per_family": 25,
+  "faults": "V5 random heading, bounded pose bias/walk, nominal 0-2 scan delay, 4% ray dropout and 0.025m range noise retained",
+  "geometry": "10x10x4m room; axis-aligned static surfaces; 3.3m tall moving solids; doorway width4.0m; mover nominal speeds at most0.546m/s; native feedback commands capped0.8m/s; drone desired speed capped0.75m/s",
+  "counterfactual": "Each generated trajectory conflicts with an unavoided constant0.75m/s start-to-goal flight; do not require close passes to qualify, report actual encounters and clearances",
+  "selection": "Fixed trained seed2, selected on earlier100-route comparison; no new selection against holdouts",
+  "cpu_gate": {
+    "episodes": 1000,
+    "minimum_goals": 950,
+    "minimum_family_goals": 225,
+    "maximum_collisions": 0,
+    "minimum_actual_dynamic_clearance_m": 0.1
+  },
+  "native_gate": {
+    "episodes": 100,
+    "minimum_goals": 95,
+    "maximum_collisions": 0,
+    "minimum_displacement_each_mover_m": 0.5,
+    "maximum_mover_path_error_m": 0.15,
+    "maximum_settle_displacement_m": 0.3,
+    "maximum_settle_speed_m_s": 0.2,
+    "minimum_actual_dynamic_clearance_m": 0.1
+  },
+  "scope": "Sensor-only cluster motion estimates and classical predictive control; PPO local waypoint follower; scripted dynamic bodies, no adversarial pursuit, no real flight; development failures retained separately; intentional contact test excluded from navigation cohort",
+  "static_regression_gate": {
+    "episodes": 100,
+    "minimum_goals": 95,
+    "minimum_family_goals": 18,
+    "maximum_collisions": 0,
+    "seed_start": 3000006000
+  },
+  "profile": "measured",
+  "changes": "Global routing uses measured occupancy with0.6s transient expiry and persistent confirmed structure. Independent safety retains sensor-derived motion prediction,1.2s rollout,0.66m+age comfort margin. No policy ensembles or altered geometry.",
+  "development_gate": {
+    "episodes": 100,
+    "minimum_goals": 95,
+    "minimum_family_goals": 23,
+    "maximum_collisions": 0
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "summary": [
+    {
+      "family": "continuous_reocclusion",
+      "cpu_goals": 200,
+      "cpu_episodes": 200,
+      "native_goals": 20,
+      "native_episodes": 20,
+      "native_min_clearance_m": 0.4131644759540506,
+      "min_native_completed_gap_s": 1.8399999999999999,
+      "min_native_gap_displacement_m": 1.2648482002165709,
+      "max_native_reacquisition_delay_s": 0.0,
+      "min_native_measured_gap_s": 0.0,
+      "max_native_measured_gap_s": 2.3199999999999994
+    },
+    {
+      "family": "abrupt_reversal",
+      "cpu_goals": 200,
+      "cpu_episodes": 200,
+      "native_goals": 20,
+      "native_episodes": 20,
+      "native_min_clearance_m": 0.6527290646290225,
+      "min_native_visible_reversals": 2,
+      "max_native_reversal_s": 0.28000000000000114,
+      "max_closest_visible_turn_distance_m": 2.21113093723781
+    },
+    {
+      "family": "occluded_reversal",
+      "cpu_goals": 200,
+      "cpu_episodes": 200,
+      "native_goals": 20,
+      "native_episodes": 20,
+      "native_min_clearance_m": 0.4963474380198927,
+      "min_native_completed_gap_s": 3.4,
+      "min_native_gap_displacement_m": 2.26923340413267,
+      "max_native_reacquisition_delay_s": 0.0,
+      "min_native_measured_gap_s": 0.19999999999999973,
+      "max_native_measured_gap_s": 2.98,
+      "min_native_visible_reversals": 2,
+      "max_native_reversal_s": 0.2599999999999998,
+      "max_closest_visible_turn_distance_m": 2.139402147561987
+    }
+  ],
+  "cpu_goals": 600,
+  "native_goals": 60,
+  "cpu_collisions": 0,
+  "native_collisions": 0,
+  "cpu_min_clearance_m": 0.4396302075725096,
+  "native_min_clearance_m": 0.4131644759540506,
+  "max_native_motion_error_m": 0.024499329752216248,
+  "min_native_actor_displacement_m": 1.6004323700917338,
+  "max_native_sensor_age_s": 0.5,
+  "stale_native_cycles": 147,
+  "native_best_effort_cycles": 659,
+  "max_arrival_hold_displacement_m": 0.24043228712801318,
+  "max_arrival_hold_speed_m_s": 0.06978137646428588,
+  "model_sha256": "9fa3eab82f145c31e77abcc5f6624cb7d3b0a3f2c0ab2622e56d814271befb4e"
+}

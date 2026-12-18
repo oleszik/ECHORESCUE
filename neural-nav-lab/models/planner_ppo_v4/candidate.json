@@ -1,0 +1,155 @@
+{
+  "selected": {
+    "seed": 0,
+    "model": "runs/generalization_v4/seed0/checkpoint_000000196608.zip",
+    "goals": 100,
+    "collisions": 0,
+    "mean_steps": 84.85,
+    "episodes": 100
+  },
+  "model_sha256": "d33d4ed570a77a636e4592fd7f14a23cb2c3d2dd1a78bc5db300c0fe65f047e1",
+  "protocol": {
+    "version": "generalization-v4",
+    "development_cpu_seeds": [
+      2200000000,
+      2200000099
+    ],
+    "development_native_seeds": [
+      2300000000,
+      2300000099
+    ],
+    "final_cpu_seeds": [
+      3300000000,
+      3300000199
+    ],
+    "final_native_seeds": [
+      3400000000,
+      3400000019
+    ],
+    "families": [
+      "connected_rooms",
+      "corridor",
+      "nested_deadend",
+      "vertical_gates",
+      "offset_rooms"
+    ],
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "selection": "Highest development success; then fewest collisions; then lowest mean route steps. Final holdout never used for selection.",
+    "cpu_gate": {
+      "episodes": 1000,
+      "minimum_success": 950,
+      "minimum_per_family_success": 180,
+      "maximum_collisions": 0
+    },
+    "native_gate": {
+      "episodes": 100,
+      "minimum_success": 95,
+      "maximum_collisions": 0,
+      "settle_seconds": 1,
+      "maximum_settle_displacement_m": 0.3,
+      "maximum_settle_speed_m_s": 0.2
+    },
+    "sensor_uncertainty": {
+      "dense_range_additional_std_m": 0.025,
+      "independent_ray_dropout": 0.04
+    },
+    "limitations": [
+      "Static boxes in a 10x10x4 metre room",
+      "Localized position and goal coordinates remain exact",
+      "World-frame CPU control and native heading held at zero",
+      "No added transport delay",
+      "Planner-assisted PPO local tracking; global routes come from sensor-map A*",
+      "No real-world safety claim"
+    ]
+  },
+  "source_sha256": {
+    "echorescue_nav/generalization.py": "181661adbf421f3789ed71b23e22863292152a09f8db1ac30f51d12d5712daff",
+    "echorescue_nav/generalization_native.py": "37446bdedefe14367f9d9a829037428f71e042f81bb3403a95a14010451faea4",
+    "echorescue_nav/generalization_gazebo.py": "506748fc103e567783e8aa2411bff3a896d9591efd16fa7eb8fa59a0af70657b",
+    "echorescue_nav/mapping.py": "4b73acc6ad864e516df5c0c60698f2a895d4821eb526b6cdb180a44410d406d0",
+    "echorescue_nav/physical_search.py": "cb8526ef66beccc689c03bea7c2acd4aa167caa969ad516257c12ab19ce699a2",
+    "echorescue_nav/search.py": "028098b9c6b5857f294d3ba0b11501343f0c517a3886109fb0d6f61a213d1f8e",
+    "echorescue_nav/selected_search.py": "aa902b8189ad474697e6be22787e02e051d7f87a63c5932af152214098e4796f",
+    "echorescue_nav/env.py": "1567b0afe5abf5b8fd031d70dd1329e3661f55d38e559acbab45b729df11b72a",
+    "echorescue_nav/safety.py": "2de3766581a8d205110e3f719f7f9fcb78f1f4b068d3164a413585fcd303af41",
+    "echorescue_nav/geometry.py": "f63a63e7f2de5f2c2eb37a40976d62b0ca8ff7d175f9a0e366355878e24b7633",
+    "echorescue_nav/gazebo_env.py": "3b6b8c9dcaa301a9a02613ceae9856ece671790e78de24e501c1979dd43d4de7",
+    "echorescue_nav/gazebo.py": "6f8ef44ebb7528e7d5f4d90b11b234fe56572d9b32618decbc9165087eb582a3"
+  },
+  "status": "passed_cpu_and_native_generalization_gates",
+  "results": {
+    "summary": [
+      {
+        "family": "connected_rooms",
+        "cpu_goals": 200,
+        "cpu_collisions": 0,
+        "native_goals": 20,
+        "native_collisions": 0,
+        "cpu_mean_steps": 80.255,
+        "native_mean_steps": 202.2,
+        "native_mean_path_m": 11.655362662815698,
+        "native_mean_control_ms": 6.446965188131922
+      },
+      {
+        "family": "corridor",
+        "cpu_goals": 200,
+        "cpu_collisions": 0,
+        "native_goals": 20,
+        "native_collisions": 0,
+        "cpu_mean_steps": 62.575,
+        "native_mean_steps": 162.0,
+        "native_mean_path_m": 9.321936624626634,
+        "native_mean_control_ms": 7.305069466222639
+      },
+      {
+        "family": "nested_deadend",
+        "cpu_goals": 200,
+        "cpu_collisions": 0,
+        "native_goals": 20,
+        "native_collisions": 0,
+        "cpu_mean_steps": 154.275,
+        "native_mean_steps": 371.3,
+        "native_mean_path_m": 20.747402727312338,
+        "native_mean_control_ms": 10.103450349410162
+      },
+      {
+        "family": "vertical_gates",
+        "cpu_goals": 200,
+        "cpu_collisions": 0,
+        "native_goals": 20,
+        "native_collisions": 0,
+        "cpu_mean_steps": 59.9,
+        "native_mean_steps": 152.55,
+        "native_mean_path_m": 8.273032503296406,
+        "native_mean_control_ms": 3.4416316148010653
+      },
+      {
+        "family": "offset_rooms",
+        "cpu_goals": 200,
+        "cpu_collisions": 0,
+        "native_goals": 20,
+        "native_collisions": 0,
+        "cpu_mean_steps": 80.735,
+        "native_mean_steps": 200.55,
+        "native_mean_path_m": 11.628673392990539,
+        "native_mean_control_ms": 6.081977287545662
+      }
+    ],
+    "cpu_goals": 1000,
+    "native_goals": 100,
+    "max_settle_displacement_m": 0.19559260898370698,
+    "max_settle_speed_m_s": 0.04354945795816182,
+    "model_sha256": "d33d4ed570a77a636e4592fd7f14a23cb2c3d2dd1a78bc5db300c0fe65f047e1"
+  },
+  "evidence_sha256": {
+    "final_native.json": "3cf13a0cd9ab1fc38fab1b50a22629facd4fafc56d669e4b62ca6196814659ce",
+    "protocol.json": "b6eef6e101366315da3de7eea0a44a952c823178340e52e9a1a516c3f22bbc05",
+    "final_cpu.json": "cf4f84bd76e15dcfb0191429550274f3c4e707fc8964e0b6cdb91a510d97705a",
+    "verdict.json": "2fc3df7ce9651f1838a58234d6d087dbef4f48f4ca6e54a9db57a0bd27a4cd83",
+    "selection.json": "568ca96bdbc181e648fbc84285213d1573a185ade26fde55a838be5e37faa644"
+  }
+}

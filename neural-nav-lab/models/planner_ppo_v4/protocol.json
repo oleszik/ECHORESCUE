@@ -1,0 +1,14 @@
+{
+  "version": "generalization-v4",
+  "development_cpu_seeds": [2200000000, 2200000099],
+  "development_native_seeds": [2300000000, 2300000099],
+  "final_cpu_seeds": [3300000000, 3300000199],
+  "final_native_seeds": [3400000000, 3400000019],
+  "families": ["connected_rooms", "corridor", "nested_deadend", "vertical_gates", "offset_rooms"],
+  "training_seeds": [0, 1, 2],
+  "selection": "Highest development success; then fewest collisions; then lowest mean route steps. Final holdout never used for selection.",
+  "cpu_gate": {"episodes": 1000, "minimum_success": 950, "minimum_per_family_success": 180, "maximum_collisions": 0},
+  "native_gate": {"episodes": 100, "minimum_success": 95, "maximum_collisions": 0, "settle_seconds": 1, "maximum_settle_displacement_m": 0.3, "maximum_settle_speed_m_s": 0.2},
+  "sensor_uncertainty": {"dense_range_additional_std_m": 0.025, "independent_ray_dropout": 0.04},
+  "limitations": ["Static boxes in a 10x10x4 metre room", "Localized position and goal coordinates remain exact", "World-frame CPU control and native heading held at zero", "No added transport delay", "Planner-assisted PPO local tracking; global routes come from sensor-map A*", "No real-world safety claim"]
+}

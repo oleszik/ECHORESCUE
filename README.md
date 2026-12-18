@@ -36,6 +36,11 @@ EchoRescue investigates how autonomous aerial robots can explore indoor environm
 | Multi-agent coordination, shared mapping, energy management and mission replay | Single-vehicle ROS 2 / ArduPilot SITL / Gazebo flight, mapping and perception |
 | [Launch browser replay](https://oleszik.github.io/ECHORESCUE/) | [Reproduce the portfolio flight](docs/portfolio-gazebo-demo.md) |
 
+### Navigation and reliability research
+
+- [Neural Navigation Lab](neural-nav-lab/README.md) contains the opt-in PPO and Gazebo navigation research, including native LiDAR, independent command safety, outage recovery, and a live mission view. [Simulation Release 1.0 results](neural-nav-lab/SIMULATION_RELEASE_1_RESULTS.md) record the bounded release evaluation. [The temporal-warning study](neural-nav-lab/ROOM_TEMPORAL_CAUTION_RESULTS.md) documents the tradeoff between suppressing static noise and retaining genuine motion warnings.
+- [OpenMP thread-budget study](reliability-research/thread-budget-v1/README.md) reproduces the effect of a hard worker cap on explicit OpenMP teams. The archived results cover the library probe and a partial timing diagnosis.
+
 ### Engineering evidence at a glance
 
 | Milestone | Accepted result |

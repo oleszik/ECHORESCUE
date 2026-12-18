@@ -1,0 +1,83 @@
+{
+  "version": "continuous-reversal-v9",
+  "families": [
+    "continuous_reocclusion",
+    "abrupt_reversal",
+    "occluded_reversal"
+  ],
+  "base_model": "models/planner_ppo_v8/model.zip",
+  "base_steps": 360448,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "new_steps_per_seed": 32768,
+  "development_seed": 14030000000,
+  "development_count_per_family": 30,
+  "final_cpu_seed": 15000000000,
+  "final_cpu_count_per_family": 200,
+  "final_native_seed": 15100000000,
+  "final_native_count_per_family": 20,
+  "regression_seeds": {
+    "static": 3000009000,
+    "v6": 15200000000,
+    "v7": 15300000000,
+    "v8": 15400000000
+  },
+  "selection": "Require all90 development scenario audits, then goals desc, collisions asc, mean steps asc among V8+3 fine-tunes. Freeze weights+33 source files before regressions and cold gates.",
+  "cpu_gate": {
+    "episodes": 600,
+    "min_goals": 570,
+    "min_family_goals": 180,
+    "max_collisions": 0,
+    "min_dynamic_clearance_m": 0.1
+  },
+  "native_gate": {
+    "episodes": 60,
+    "min_goals": 57,
+    "min_family_goals": 18,
+    "max_collisions": 0,
+    "min_dynamic_clearance_m": 0.1,
+    "max_motion_error_m": 0.15,
+    "min_actor_displacement_m": 0.5,
+    "max_hover_displacement_m": 0.3,
+    "max_hover_speed_m_s": 0.2
+  },
+  "scenario_gate": {
+    "initial_visibility_min": 0.5,
+    "min_completed_reocclusions": 1,
+    "min_prior_tracked_gaps": 1,
+    "min_track_reacquisitions": 1,
+    "max_reacquisition_delay_s": 2.0,
+    "min_geometric_gap_s": 1.0,
+    "min_gap_drone_displacement_m": 0.5,
+    "min_visible_rapid_reversals": 1,
+    "min_post_gap_visible_reversals": 1,
+    "max_actual_reversal_s": 0.65,
+    "max_visible_reversal_distance_m": 3.5
+  },
+  "regression_gate": {
+    "min_success_fraction": 0.95,
+    "max_collisions": 0
+  },
+  "sensing": {
+    "horizontal_samples": 64,
+    "vertical_samples": 13,
+    "rate_hz": 10,
+    "range_m": 10,
+    "CPU_extra_poles": 2,
+    "observation_size": 129,
+    "pose_and_scan_faults": "Preserved V8 stage3",
+    "previous_CPU_resolution": [
+      32,
+      7
+    ],
+    "previous_native_resolution": [
+      48,
+      5
+    ]
+  },
+  "mission": "Final goal active from first step, no hold timer or hold servo. Safety can brake/stop. Each occluded trial must record >=0.5m actual net drone displacement within a completed >=1s mostly-hidden gap. Actor schedules never feed control.",
+  "scope": "Bounded 10x10x4m single-drone scenes; 0.55m/s nominal actor, 0.8m/s driver feedback cap, 0.75m/s drone. Rapid speed reversal ramps over0.2s. Physical sampled-face <=25% to >=50% visibility gap; not full invisibility. Previous scenario regressions use V9 dense CPU LiDAR. No arbitrary hidden-motion inference claim."
+}

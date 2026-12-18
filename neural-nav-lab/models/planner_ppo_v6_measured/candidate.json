@@ -1,0 +1,177 @@
+{
+  "selected": {
+    "seed": 2,
+    "label": "V6 fine-tune, measured-map routing",
+    "model_steps": 294912,
+    "model": "runs/dynamic_v6/seed2/checkpoint_000000294912.zip",
+    "goals": 100,
+    "collisions": 0,
+    "mean_steps": 176.08,
+    "episodes": 100
+  },
+  "model_sha256": "dd1b92f6453d540bd1a3b56c1dbe7db57b06e50c5bc50ddfcf1e40f0806b869d",
+  "protocol": {
+    "version": "moving-solids-v6-measured-route",
+    "families": [
+      "crossing",
+      "approaching",
+      "doorway",
+      "double_crossing"
+    ],
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "base_steps": 262144,
+    "new_steps_per_seed": 32768,
+    "development_cpu_seed_start": 3041000000,
+    "development_count_per_family": 25,
+    "final_cpu_seed_start": 9000000000,
+    "final_cpu_count_per_family": 250,
+    "final_native_seed_start": 9100000000,
+    "final_native_count_per_family": 25,
+    "faults": "V5 random heading, bounded pose bias/walk, nominal 0-2 scan delay, 4% ray dropout and 0.025m range noise retained",
+    "geometry": "10x10x4m room; axis-aligned static surfaces; 3.3m tall moving solids; doorway width4.0m; mover nominal speeds at most0.546m/s; native feedback commands capped0.8m/s; drone desired speed capped0.75m/s",
+    "counterfactual": "Each generated trajectory conflicts with an unavoided constant0.75m/s start-to-goal flight; do not require close passes to qualify, report actual encounters and clearances",
+    "selection": "Fixed trained seed2, selected on earlier100-route comparison; no new selection against holdouts",
+    "cpu_gate": {
+      "episodes": 1000,
+      "minimum_goals": 950,
+      "minimum_family_goals": 225,
+      "maximum_collisions": 0,
+      "minimum_actual_dynamic_clearance_m": 0.1
+    },
+    "native_gate": {
+      "episodes": 100,
+      "minimum_goals": 95,
+      "maximum_collisions": 0,
+      "minimum_displacement_each_mover_m": 0.5,
+      "maximum_mover_path_error_m": 0.15,
+      "maximum_settle_displacement_m": 0.3,
+      "maximum_settle_speed_m_s": 0.2,
+      "minimum_actual_dynamic_clearance_m": 0.1
+    },
+    "scope": "Sensor-only cluster motion estimates and classical predictive control; PPO local waypoint follower; scripted dynamic bodies, no adversarial pursuit, no real flight; development failures retained separately; intentional contact test excluded from navigation cohort",
+    "static_regression_gate": {
+      "episodes": 100,
+      "minimum_goals": 95,
+      "minimum_family_goals": 18,
+      "maximum_collisions": 0,
+      "seed_start": 3000006000
+    },
+    "profile": "measured",
+    "changes": "Global routing uses measured occupancy with0.6s transient expiry and persistent confirmed structure. Independent safety retains sensor-derived motion prediction,1.2s rollout,0.66m+age comfort margin. No policy ensembles or altered geometry.",
+    "development_gate": {
+      "episodes": 100,
+      "minimum_goals": 95,
+      "minimum_family_goals": 23,
+      "maximum_collisions": 0
+    }
+  },
+  "source_sha256": {
+    "echorescue_nav/dynamic_measured.py": "d5f12b4050457cf1725e3b7f72efbe16766329d25ba1dd80e31db704876e3e7b",
+    "echorescue_nav/dynamic_gap_tracking.py": "5dfd7eb563b96fe3dab53415bfa2f5e6cc741378e2effabb234b58d0e5a81bee",
+    "echorescue_nav/dynamic_gap_env.py": "4e3e18098072e3a9d9283dfacdb6d1963476b4577e863ebc96f3fa1ec612b8a3",
+    "echorescue_nav/dynamic_structure.py": "21da02f5ff0bc6b836856fb34cfabdc4fa15ff8ee09733a3c9b9e85ce767e34d",
+    "echorescue_nav/dynamic_scenes.py": "0920bc3de21ca8fa303b4118bd2b05c62c86722542de20913f2ced6c913bccab",
+    "echorescue_nav/dynamic_sensing.py": "b7cdabf4981373563fd9d0930b47f18996ddaa60b32ee3489638302c6bc834c8",
+    "echorescue_nav/dynamic_env.py": "fd557899128c8a7cd09838ffd2c090c347b290510cc67ae1b30ea033b97fc50e",
+    "echorescue_nav/dynamic_native.py": "4f57617ee073d06bf83d96874364c85097414b5db719104f570b2b36850a9636",
+    "echorescue_nav/robust_sensing.py": "b01426a343367f841161de7d42453a8c7f55a11b9888ac88b6aa2486b4bb61c5",
+    "echorescue_nav/robust_env.py": "d85d6ab58a9c4c93fca85a3999e294fbdb12e2da784cf972b83b533b952a08c2",
+    "echorescue_nav/robust_native.py": "73ca06a01917ae3264890e3d42a1bc6d02dd9c837e126015073d20ab5d601578",
+    "echorescue_nav/generalization.py": "181661adbf421f3789ed71b23e22863292152a09f8db1ac30f51d12d5712daff",
+    "echorescue_nav/detour_scenes.py": "6b4b1ba860192a01a8eba211187e20f99b41bde19428c97f4a6dcb544810a1d5",
+    "echorescue_nav/mapping.py": "4b73acc6ad864e516df5c0c60698f2a895d4821eb526b6cdb180a44410d406d0",
+    "echorescue_nav/search.py": "028098b9c6b5857f294d3ba0b11501343f0c517a3886109fb0d6f61a213d1f8e",
+    "echorescue_nav/selected_search.py": "aa902b8189ad474697e6be22787e02e051d7f87a63c5932af152214098e4796f",
+    "echorescue_nav/env.py": "1567b0afe5abf5b8fd031d70dd1329e3661f55d38e559acbab45b729df11b72a",
+    "echorescue_nav/safety.py": "2de3766581a8d205110e3f719f7f9fcb78f1f4b068d3164a413585fcd303af41",
+    "echorescue_nav/geometry.py": "f63a63e7f2de5f2c2eb37a40976d62b0ca8ff7d175f9a0e366355878e24b7633",
+    "echorescue_nav/gazebo_env.py": "3b6b8c9dcaa301a9a02613ceae9856ece671790e78de24e501c1979dd43d4de7",
+    "echorescue_nav/gazebo.py": "6f8ef44ebb7528e7d5f4d90b11b234fe56572d9b32618decbc9165087eb582a3",
+    "echorescue_nav/generalization_gazebo.py": "506748fc103e567783e8aa2411bff3a896d9591efd16fa7eb8fa59a0af70657b"
+  },
+  "status": "passed_cpu_and_native_dynamic_gates",
+  "results": {
+    "max_cpu_pose_error_m": 0.1377179771706897,
+    "max_native_pose_error_m": 0.1203996375780089,
+    "max_native_scan_age_s": 0.40000000000000213,
+    "stale_native_cycles": 34,
+    "summary": [
+      {
+        "family": "crossing",
+        "cpu_goals": 250,
+        "cpu_collisions": 0,
+        "native_goals": 25,
+        "native_collisions": 0,
+        "cpu_mean_steps": 163.272,
+        "native_mean_steps": 194.72,
+        "native_min_clearance_m": 0.6073090454447273,
+        "native_mean_path_m": 10.521532891464751
+      },
+      {
+        "family": "approaching",
+        "cpu_goals": 250,
+        "cpu_collisions": 0,
+        "native_goals": 25,
+        "native_collisions": 0,
+        "cpu_mean_steps": 139.784,
+        "native_mean_steps": 176.32,
+        "native_min_clearance_m": 0.5202455582586819,
+        "native_mean_path_m": 9.690360027345692
+      },
+      {
+        "family": "doorway",
+        "cpu_goals": 250,
+        "cpu_collisions": 0,
+        "native_goals": 25,
+        "native_collisions": 0,
+        "cpu_mean_steps": 252.448,
+        "native_mean_steps": 292.96,
+        "native_min_clearance_m": 0.4768635851400832,
+        "native_mean_path_m": 15.478982582728474
+      },
+      {
+        "family": "double_crossing",
+        "cpu_goals": 250,
+        "cpu_collisions": 0,
+        "native_goals": 25,
+        "native_collisions": 0,
+        "cpu_mean_steps": 161.824,
+        "native_mean_steps": 196.0,
+        "native_min_clearance_m": 0.5225221685972216,
+        "native_mean_path_m": 10.35214165345825
+      }
+    ],
+    "cpu_goals": 1000,
+    "native_goals": 100,
+    "minimum_cpu_clearance_m": 0.5485889488834671,
+    "minimum_native_clearance_m": 0.4768635851400832,
+    "max_motion_error_m": 0.030816487802170833,
+    "minimum_mover_displacement_m": 3.3861637050283537,
+    "max_settle_displacement_m": 0.2219682591505886,
+    "max_settle_speed_m_s": 0.06902843114237556,
+    "native_brake_cycles": 88,
+    "native_avoidance_cycles": 6528,
+    "native_best_effort_cycles": 1118,
+    "native_encounter_trials": 100,
+    "cleared_native_voxels": 165138,
+    "model_sha256": "dd1b92f6453d540bd1a3b56c1dbe7db57b06e50c5bc50ddfcf1e40f0806b869d"
+  },
+  "evidence_sha256": {
+    "resume-check.json": "b6d8142a1cf4367bce439f8757aacb4a10d663c006ac6932f6f8cf52f5e9700c",
+    "contact_probe.json": "b2d7e65444cdbb09e7b0e98f2bc5cc6e821d17970612fe6402e1e80e19c0beef",
+    "final_native.json": "c83e3f27f5144087310d4f03d08e93981223663f05745b71b542fdea56162a72",
+    "protocol.json": "2669be092e19dd8917b1757e97abe56905fce5d8f8b4f18053d8eb0963e61c29",
+    "final_cpu.json": "bbcdf9ae3c163b3c79bd200478cc74bfcde87cbd5ed8508d9b6346fba144d7c2",
+    "selected_weights_measured_comparison.json": "77a4b674a87b7618740de9b734f3e9214425beca6e5b549f994c4e6170598767",
+    "static_regression.json": "b728eadfc9fe273874e226a4efcbaf35c6b0f31bb52ecb8845847c6c397e2acb",
+    "v5_weights_measured_comparison.json": "45c17504c768c2dea6ef80652f04ea1f74b9c9d1a9ec71525a49fa0def3c04e5",
+    "development.json": "34ffbc5bd130d084dc56d4dac46cf2e82cdcbc0035799117c7959c2ee0b9cb03",
+    "counterfactual_validation.json": "7aad6128c33e42a3267d787f05237747b943880847e440660a49ddcdb5902938",
+    "verdict.json": "463ee4142cae306c90ea768d952b4eaecfa13d357936de46c085464c2378ee2d",
+    "selection.json": "0a03fdb244d33b2b560884ac7ac9803d58dbeca3a22c8ea89a8bbb4699128d70"
+  }
+}

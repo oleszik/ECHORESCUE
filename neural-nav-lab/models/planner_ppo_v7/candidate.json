@@ -1,0 +1,157 @@
+{
+  "status": "passed_cpu_and_native_stress_gates",
+  "selected": {
+    "name": "1",
+    "model": "runs/stress_v7/seed1/checkpoint_000000327680.zip",
+    "goals": 90,
+    "collisions": 0,
+    "mean_steps": 171.56666666666666,
+    "episodes": 90
+  },
+  "model_sha256": "638d6230d0ef4ebb0570fefddf0f7a7a61217df5d88129c4c468dd9e2e5cee08",
+  "source_sha256": {
+    "echorescue_nav/dynamic_measured.py": "d5f12b4050457cf1725e3b7f72efbe16766329d25ba1dd80e31db704876e3e7b",
+    "echorescue_nav/dynamic_gap_tracking.py": "5dfd7eb563b96fe3dab53415bfa2f5e6cc741378e2effabb234b58d0e5a81bee",
+    "echorescue_nav/dynamic_gap_env.py": "4e3e18098072e3a9d9283dfacdb6d1963476b4577e863ebc96f3fa1ec612b8a3",
+    "echorescue_nav/dynamic_structure.py": "21da02f5ff0bc6b836856fb34cfabdc4fa15ff8ee09733a3c9b9e85ce767e34d",
+    "echorescue_nav/dynamic_scenes.py": "0920bc3de21ca8fa303b4118bd2b05c62c86722542de20913f2ced6c913bccab",
+    "echorescue_nav/dynamic_sensing.py": "b7cdabf4981373563fd9d0930b47f18996ddaa60b32ee3489638302c6bc834c8",
+    "echorescue_nav/dynamic_env.py": "fd557899128c8a7cd09838ffd2c090c347b290510cc67ae1b30ea033b97fc50e",
+    "echorescue_nav/dynamic_native.py": "4f57617ee073d06bf83d96874364c85097414b5db719104f570b2b36850a9636",
+    "echorescue_nav/robust_sensing.py": "b01426a343367f841161de7d42453a8c7f55a11b9888ac88b6aa2486b4bb61c5",
+    "echorescue_nav/robust_env.py": "d85d6ab58a9c4c93fca85a3999e294fbdb12e2da784cf972b83b533b952a08c2",
+    "echorescue_nav/robust_native.py": "73ca06a01917ae3264890e3d42a1bc6d02dd9c837e126015073d20ab5d601578",
+    "echorescue_nav/generalization.py": "181661adbf421f3789ed71b23e22863292152a09f8db1ac30f51d12d5712daff",
+    "echorescue_nav/detour_scenes.py": "6b4b1ba860192a01a8eba211187e20f99b41bde19428c97f4a6dcb544810a1d5",
+    "echorescue_nav/mapping.py": "4b73acc6ad864e516df5c0c60698f2a895d4821eb526b6cdb180a44410d406d0",
+    "echorescue_nav/search.py": "028098b9c6b5857f294d3ba0b11501343f0c517a3886109fb0d6f61a213d1f8e",
+    "echorescue_nav/selected_search.py": "aa902b8189ad474697e6be22787e02e051d7f87a63c5932af152214098e4796f",
+    "echorescue_nav/env.py": "1567b0afe5abf5b8fd031d70dd1329e3661f55d38e559acbab45b729df11b72a",
+    "echorescue_nav/safety.py": "2de3766581a8d205110e3f719f7f9fcb78f1f4b068d3164a413585fcd303af41",
+    "echorescue_nav/geometry.py": "f63a63e7f2de5f2c2eb37a40976d62b0ca8ff7d175f9a0e366355878e24b7633",
+    "echorescue_nav/gazebo_env.py": "3b6b8c9dcaa301a9a02613ceae9856ece671790e78de24e501c1979dd43d4de7",
+    "echorescue_nav/gazebo.py": "6f8ef44ebb7528e7d5f4d90b11b234fe56572d9b32618decbc9165087eb582a3",
+    "echorescue_nav/generalization_gazebo.py": "506748fc103e567783e8aa2411bff3a896d9591efd16fa7eb8fa59a0af70657b",
+    "echorescue_nav/stress_scenes.py": "1e6d738a8ba07624708a56ad71c08bf2bdfa107fbc82d7118a7eece1cd68f4cf",
+    "echorescue_nav/stress_env.py": "41d4804f2985ccb67299f6031868d84f358f556f267db5efbf88b25a10be0ae6",
+    "echorescue_nav/stress_native.py": "32d0bd845903b2cc9463e1bed40dd55e33bb15265e2c7b9b3d22afda0d96333b"
+  },
+  "protocol": {
+    "version": "stop-start-occlusion-v7",
+    "families": [
+      "stop_start",
+      "occluded_crossing",
+      "occluded_stop_start"
+    ],
+    "base_model": "models/planner_ppo_v6_measured/model.zip",
+    "base_steps": 294912,
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "new_steps_per_seed": 32768,
+    "development_seed": 10030000000,
+    "development_count_per_family": 30,
+    "static_regression_seed": 3000007000,
+    "v6_regression_seed": 11200000000,
+    "final_cpu_seed": 11000000000,
+    "final_cpu_count_per_family": 300,
+    "final_native_seed": 11100000000,
+    "final_native_count_per_family": 30,
+    "selection": "Compare base and three fine-tuned policies on90 development routes; goals descending,collisions ascending,mean steps ascending; no holdout-based selection",
+    "cpu_gate": {
+      "episodes": 900,
+      "min_goals": 855,
+      "min_family_goals": 270,
+      "max_collisions": 0,
+      "min_dynamic_clearance_m": 0.1
+    },
+    "native_gate": {
+      "episodes": 90,
+      "min_goals": 86,
+      "min_family_goals": 27,
+      "max_collisions": 0,
+      "min_dynamic_clearance_m": 0.1,
+      "max_path_error_m": 0.15,
+      "min_actor_displacement_m": 0.5,
+      "max_hover_displacement_m": 0.3,
+      "max_hover_speed_m_s": 0.2
+    },
+    "scenario_gate": {
+      "max_initial_visibility_occluded": 0.25,
+      "min_maximum_visibility": 0.5,
+      "min_actual_stop_samples": 3,
+      "min_actual_restart_samples": 3
+    },
+    "regression_gate": {
+      "static_episodes": 100,
+      "min_static_goals": 95,
+      "min_static_family_goals": 18,
+      "v6_episodes": 100,
+      "min_v6_goals": 95,
+      "min_v6_family_goals": 23,
+      "max_collisions": 0
+    },
+    "scope": "Three bounded scenarios; physical full-height screen,finite nonperiodic C1 stop/start schedules,actor max speed0.55m/s; V6 fault and safety contract unchanged; actual visibility and actual native stop/restart audited outside control"
+  },
+  "results": {
+    "summary": [
+      {
+        "family": "stop_start",
+        "cpu_goals": 300,
+        "cpu_collisions": 0,
+        "native_goals": 30,
+        "native_collisions": 0,
+        "native_min_clearance_m": 0.40570727294260356,
+        "mean_native_steps": 239.2
+      },
+      {
+        "family": "occluded_crossing",
+        "cpu_goals": 300,
+        "cpu_collisions": 0,
+        "native_goals": 30,
+        "native_collisions": 0,
+        "native_min_clearance_m": 0.40032124208859565,
+        "mean_native_steps": 237.56666666666666
+      },
+      {
+        "family": "occluded_stop_start",
+        "cpu_goals": 300,
+        "cpu_collisions": 0,
+        "native_goals": 30,
+        "native_collisions": 0,
+        "native_min_clearance_m": 0.46118762344831465,
+        "mean_native_steps": 236.5
+      }
+    ],
+    "cpu_goals": 900,
+    "native_goals": 90,
+    "cpu_min_clearance_m": 0.4086491950527761,
+    "native_min_clearance_m": 0.40032124208859565,
+    "max_native_motion_error_m": 0.014069407666997158,
+    "min_native_actor_displacement_m": 3.600076787080342,
+    "min_native_stop_samples": 17,
+    "min_native_restart_samples": 36,
+    "max_initial_occluded_visibility": 0.0,
+    "min_later_occluded_visibility": 1.0,
+    "min_native_occluded_steps": 17,
+    "max_hold_displacement_m": 0.22010356747287582,
+    "max_hold_speed_m_s": 0.07092977865798977,
+    "max_native_sensor_age_s": 0.4200000000000017,
+    "stale_native_cycles": 11,
+    "native_best_effort_cycles": 2128,
+    "model_sha256": "638d6230d0ef4ebb0570fefddf0f7a7a61217df5d88129c4c468dd9e2e5cee08"
+  },
+  "evidence_sha256": {
+    "resume-check.json": "370c7290f42aabefb365eb61bdba41e4a827314612591c6a35ca80fa6df6ad19",
+    "final_native.json": "c5009334e7d23c792c066640e3039c62b1eb8a6ceabfc0426a785ff3a6d07293",
+    "protocol.json": "11b7b0b67801531a06178a837f91aa8054c3d695190ce01842cd54dc1d2a6277",
+    "v6_regression.json": "fde4381d24aad40b24b52b92d26e088db17ae93fdd04bf98c0fb1e509d13c033",
+    "scenario_validation.json": "e558b4e10fa18b179e6c980779c2e2a5794026a6d92add01fd192c0560b0c3a4",
+    "final_cpu.json": "99fcc8b8ab21434272962bce2e950b716232bbe8278fef2496b1b1a0a69ca265",
+    "static_regression.json": "1cf21b5caeb750a07cfd549aa1ffc7e8a4d8455fb68c696ba23391373d03d2bb",
+    "verdict.json": "f70182b490d29ca8b8d79c7fac22d50735f90ed3e24225f1db129f535c0b6661",
+    "selection.json": "699c07d9f360e3e1e0f700dc7e5b12aa43982a4567fc1940991d73fe46a71cc6"
+  }
+}

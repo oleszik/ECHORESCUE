@@ -1,0 +1,44 @@
+{
+  "selected": {
+    "name": "1",
+    "model": "runs/stress_v7/seed1/checkpoint_000000327680.zip",
+    "goals": 90,
+    "collisions": 0,
+    "mean_steps": 171.56666666666666,
+    "episodes": 90
+  },
+  "scores": [
+    {
+      "name": "1",
+      "model": "runs/stress_v7/seed1/checkpoint_000000327680.zip",
+      "goals": 90,
+      "collisions": 0,
+      "mean_steps": 171.56666666666666,
+      "episodes": 90
+    },
+    {
+      "name": "0",
+      "model": "runs/stress_v7/seed0/checkpoint_000000327680.zip",
+      "goals": 90,
+      "collisions": 0,
+      "mean_steps": 172.0888888888889,
+      "episodes": 90
+    },
+    {
+      "name": "base",
+      "model": "models/planner_ppo_v6_measured/model.zip",
+      "goals": 90,
+      "collisions": 0,
+      "mean_steps": 172.8,
+      "episodes": 90
+    },
+    {
+      "name": "2",
+      "model": "runs/stress_v7/seed2/checkpoint_000000327680.zip",
+      "goals": 90,
+      "collisions": 0,
+      "mean_steps": 173.23333333333332,
+      "episodes": 90
+    }
+  ]
+}

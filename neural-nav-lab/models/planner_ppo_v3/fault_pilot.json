@@ -1,0 +1,302 @@
+[
+  {
+    "fault": "half_second_lidar_outage",
+    "family": "open",
+    "seed": 7000,
+    "stop_checks": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.37797372965867526,
+    "interventions": 5,
+    "steps": 58
+  },
+  {
+    "fault": "half_second_lidar_outage",
+    "family": "open",
+    "seed": 7001,
+    "stop_checks": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.4344874441546153,
+    "interventions": 5,
+    "steps": 57
+  },
+  {
+    "fault": "half_second_lidar_outage",
+    "family": "blocks",
+    "seed": 7000,
+    "stop_checks": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.40680672656967004,
+    "interventions": 5,
+    "steps": 66
+  },
+  {
+    "fault": "half_second_lidar_outage",
+    "family": "blocks",
+    "seed": 7001,
+    "stop_checks": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.4414089127221274,
+    "interventions": 5,
+    "steps": 64
+  },
+  {
+    "fault": "half_second_lidar_outage",
+    "family": "barrier",
+    "seed": 7000,
+    "stop_checks": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.3848919414841016,
+    "interventions": 5,
+    "steps": 71
+  },
+  {
+    "fault": "half_second_lidar_outage",
+    "family": "barrier",
+    "seed": 7001,
+    "stop_checks": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.4316678103439042,
+    "interventions": 5,
+    "steps": 61
+  },
+  {
+    "fault": "half_second_lidar_outage",
+    "family": "doorway",
+    "seed": 7000,
+    "stop_checks": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.39128331788205223,
+    "interventions": 5,
+    "steps": 65
+  },
+  {
+    "fault": "half_second_lidar_outage",
+    "family": "doorway",
+    "seed": 7001,
+    "stop_checks": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.4062001449707866,
+    "interventions": 5,
+    "steps": 62
+  },
+  {
+    "fault": "half_second_lidar_outage",
+    "family": "u_trap",
+    "seed": 7000,
+    "stop_checks": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.4462509613956143,
+    "interventions": 8,
+    "steps": 93
+  },
+  {
+    "fault": "half_second_lidar_outage",
+    "family": "u_trap",
+    "seed": 7001,
+    "stop_checks": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.36429827086056127,
+    "interventions": 10,
+    "steps": 102
+  },
+  {
+    "fault": "twenty_percent_dropout",
+    "family": "open",
+    "seed": 7000,
+    "stop_checks": [],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.40993696292348597,
+    "interventions": 0,
+    "steps": 53
+  },
+  {
+    "fault": "twenty_percent_dropout",
+    "family": "open",
+    "seed": 7001,
+    "stop_checks": [],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.43728707841686465,
+    "interventions": 0,
+    "steps": 53
+  },
+  {
+    "fault": "twenty_percent_dropout",
+    "family": "blocks",
+    "seed": 7000,
+    "stop_checks": [],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.429882890904627,
+    "interventions": 0,
+    "steps": 64
+  },
+  {
+    "fault": "twenty_percent_dropout",
+    "family": "blocks",
+    "seed": 7001,
+    "stop_checks": [],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.40079359071859827,
+    "interventions": 0,
+    "steps": 63
+  },
+  {
+    "fault": "twenty_percent_dropout",
+    "family": "barrier",
+    "seed": 7000,
+    "stop_checks": [],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.4098606914396785,
+    "interventions": 0,
+    "steps": 72
+  },
+  {
+    "fault": "twenty_percent_dropout",
+    "family": "barrier",
+    "seed": 7001,
+    "stop_checks": [],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.4021602549027297,
+    "interventions": 0,
+    "steps": 61
+  },
+  {
+    "fault": "twenty_percent_dropout",
+    "family": "doorway",
+    "seed": 7000,
+    "stop_checks": [],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.39117256104468007,
+    "interventions": 0,
+    "steps": 57
+  },
+  {
+    "fault": "twenty_percent_dropout",
+    "family": "doorway",
+    "seed": 7001,
+    "stop_checks": [],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.36384543757658033,
+    "interventions": 0,
+    "steps": 65
+  },
+  {
+    "fault": "twenty_percent_dropout",
+    "family": "u_trap",
+    "seed": 7000,
+    "stop_checks": [],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.3971450143569409,
+    "interventions": 1,
+    "steps": 92
+  },
+  {
+    "fault": "twenty_percent_dropout",
+    "family": "u_trap",
+    "seed": 7001,
+    "stop_checks": [],
+    "success": true,
+    "collision": false,
+    "difficulty": 0,
+    "distance": 0.3852668860371082,
+    "interventions": 5,
+    "steps": 99
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "name": "EchoRescue CPU PPO + predictive dense-LiDAR shield v2",
+  "status": "passed_cpu_gate",
+  "backend": "cpu-surrogate-v1",
+  "training_seed": 2,
+  "training_steps": 262144,
+  "policy_sha256": "bb37efcd5c33bf3c13ff03c10d8f23b11413894096a4ec4056cf36efd8112cfc",
+  "shield_source_sha256": "aa902b8189ad474697e6be22787e02e051d7f87a63c5932af152214098e4796f",
+  "sensors": "48 policy LiDAR rays + 226 independent safety LiDAR rays, 1.5cm noise, level-dependent dropout; IMU and target localization",
+  "safety_clearance_m": 0.6,
+  "gate": {
+    "min_success": 0.9,
+    "max_collision": 0.02,
+    "episodes_per_level": 200,
+    "levels": [
+      0,
+      1,
+      2
+    ],
+    "seeds": [
+      70000,
+      70199
+    ]
+  },
+  "results": [
+    {
+      "level": 0,
+      "goals": 196,
+      "collisions": 0,
+      "success_rate": 0.98,
+      "collision_rate": 0.0,
+      "success_wilson95": [
+        0.9497121344948062,
+        0.9921956998236058
+      ],
+      "collision_wilson95": [
+        0.0,
+        0.018846005918320894
+      ]
+    },
+    {
+      "level": 1,
+      "goals": 199,
+      "collisions": 0,
+      "success_rate": 0.995,
+      "collision_rate": 0.0,
+      "success_wilson95": [
+        0.9722256001302286,
+        0.999116854010634
+      ],
+      "collision_wilson95": [
+        0.0,
+        0.018846005918320894
+      ]
+    },
+    {
+      "level": 2,
+      "goals": 194,
+      "collisions": 0,
+      "success_rate": 0.97,
+      "collision_rate": 0.0,
+      "success_wilson95": [
+        0.9361048802675267,
+        0.9861798741692518
+      ],
+      "collision_wilson95": [
+        0.0,
+        0.018846005918320894
+      ]
+    }
+  ],
+  "limitations": [
+    "Observed rates, not a population safety guarantee",
+    "Requires predictive shield and denser safety scan; weights alone do not have these results",
+    "No CPU level3 qualification",
+    "Gazebo qualification reported separately; no real-aircraft qualification",
+    "Full-height broad-barrier stress test times out; qualification covers the sparse-box distribution, not general barrier navigation"
+  ],
+  "physical_pilot": {
+    "cpu_pass": true,
+    "physical_pilot_pass": true,
+    "physical": [
+      {
+        "level": 0,
+        "episodes": 10,
+        "goals": 10,
+        "collisions": 0,
+        "timeouts": 0
+      },
+      {
+        "level": 1,
+        "episodes": 10,
+        "goals": 10,
+        "collisions": 0,
+        "timeouts": 0
+      },
+      {
+        "level": 2,
+        "episodes": 10,
+        "goals": 10,
+        "collisions": 0,
+        "timeouts": 0
+      }
+    ],
+    "physical_scope": "30-scene pilot, not a population-level safety qualification"
+  },
+  "physical_results_sha256": "399340c6c273e0aabfed660ca5cb7e6438f6143113109c88cf0216e8ad8232f8",
+  "physical_predictive_source_sha256": "028098b9c6b5857f294d3ba0b11501343f0c517a3886109fb0d6f61a213d1f8e",
+  "stress_tests": {
+    "broad_barrier": {
+      "success": false,
+      "collision": false,
+      "timeout_steps": 240,
+      "evidence": "results/broad_barrier_failure.json"
+    },
+    "obstructed_demo": {
+      "direct_path_blockers": 2,
+      "first_two_fresh_server_flights": "goals reached, zero collisions",
+      "evidence": "results/obstructed_demo/"
+    }
+  }
+}

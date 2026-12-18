@@ -1,0 +1,20 @@
+{
+  "scope": "Small physical-simulator validation, not a real-world qualification",
+  "scene_seed_start": 32000,
+  "scene_seed_end": 32009,
+  "levels": [
+    0,
+    1,
+    2
+  ],
+  "episodes_per_level": 10,
+  "min_success_rate_per_level": 0.9,
+  "max_collisions_per_level": 0,
+  "policy_steps": 262144,
+  "policy_seed": 2,
+  "command_scale": 0.5,
+  "prediction_acceleration": 2.0,
+  "clearance_m": 0.6,
+  "final_approach": "within1m:clip(.8*delta-.2*velocity,-.5,.5)",
+  "adapter_sha256": "cb8526ef66beccc689c03bea7c2acd4aa167caa969ad516257c12ab19ce699a2"
+}

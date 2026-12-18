@@ -1,0 +1,5 @@
+{
+  "source_observations": "results/room-provisional/refusal-observation-replay-1/observations.json",
+  "source_observations_sha256": "e03326391014d9f79f3161cb35b04a191e7bd102f49e2d431482e6750e3a083b",
+  "scope": "Frozen measured startup refusal; selected programmes are untrusted proposals, not ground-truth inputs."
+}

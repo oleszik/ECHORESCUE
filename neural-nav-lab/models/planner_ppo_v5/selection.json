@@ -1,0 +1,36 @@
+{
+  "scores": [
+    {
+      "seed": 2,
+      "model": "runs/robustness_v5/seed2/checkpoint_000000262144.zip",
+      "goals": 100,
+      "collisions": 0,
+      "mean_steps": 87.68,
+      "episodes": 100
+    },
+    {
+      "seed": 1,
+      "model": "runs/robustness_v5/seed1/checkpoint_000000262144.zip",
+      "goals": 100,
+      "collisions": 0,
+      "mean_steps": 88.59,
+      "episodes": 100
+    },
+    {
+      "seed": 0,
+      "model": "runs/robustness_v5/seed0/checkpoint_000000262144.zip",
+      "goals": 98,
+      "collisions": 0,
+      "mean_steps": 108.17,
+      "episodes": 100
+    }
+  ],
+  "selected": {
+    "seed": 2,
+    "model": "runs/robustness_v5/seed2/checkpoint_000000262144.zip",
+    "goals": 100,
+    "collisions": 0,
+    "mean_steps": 87.68,
+    "episodes": 100
+  }
+}

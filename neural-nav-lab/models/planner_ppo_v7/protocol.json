@@ -1,0 +1,59 @@
+{
+  "version": "stop-start-occlusion-v7",
+  "families": [
+    "stop_start",
+    "occluded_crossing",
+    "occluded_stop_start"
+  ],
+  "base_model": "models/planner_ppo_v6_measured/model.zip",
+  "base_steps": 294912,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "new_steps_per_seed": 32768,
+  "development_seed": 10030000000,
+  "development_count_per_family": 30,
+  "static_regression_seed": 3000007000,
+  "v6_regression_seed": 11200000000,
+  "final_cpu_seed": 11000000000,
+  "final_cpu_count_per_family": 300,
+  "final_native_seed": 11100000000,
+  "final_native_count_per_family": 30,
+  "selection": "Compare base and three fine-tuned policies on90 development routes; goals descending,collisions ascending,mean steps ascending; no holdout-based selection",
+  "cpu_gate": {
+    "episodes": 900,
+    "min_goals": 855,
+    "min_family_goals": 270,
+    "max_collisions": 0,
+    "min_dynamic_clearance_m": 0.1
+  },
+  "native_gate": {
+    "episodes": 90,
+    "min_goals": 86,
+    "min_family_goals": 27,
+    "max_collisions": 0,
+    "min_dynamic_clearance_m": 0.1,
+    "max_path_error_m": 0.15,
+    "min_actor_displacement_m": 0.5,
+    "max_hover_displacement_m": 0.3,
+    "max_hover_speed_m_s": 0.2
+  },
+  "scenario_gate": {
+    "max_initial_visibility_occluded": 0.25,
+    "min_maximum_visibility": 0.5,
+    "min_actual_stop_samples": 3,
+    "min_actual_restart_samples": 3
+  },
+  "regression_gate": {
+    "static_episodes": 100,
+    "min_static_goals": 95,
+    "min_static_family_goals": 18,
+    "v6_episodes": 100,
+    "min_v6_goals": 95,
+    "min_v6_family_goals": 23,
+    "max_collisions": 0
+  },
+  "scope": "Three bounded scenarios; physical full-height screen,finite nonperiodic C1 stop/start schedules,actor max speed0.55m/s; V6 fault and safety contract unchanged; actual visibility and actual native stop/restart audited outside control"
+}

@@ -1,0 +1,36 @@
+{
+  "scores": [
+    {
+      "seed": 0,
+      "model": "runs/generalization_v4/seed0/checkpoint_000000196608.zip",
+      "goals": 100,
+      "collisions": 0,
+      "mean_steps": 84.85,
+      "episodes": 100
+    },
+    {
+      "seed": 1,
+      "model": "runs/generalization_v4/seed1/checkpoint_000000196608.zip",
+      "goals": 100,
+      "collisions": 0,
+      "mean_steps": 87.69,
+      "episodes": 100
+    },
+    {
+      "seed": 2,
+      "model": "runs/generalization_v4/seed2/checkpoint_000000196608.zip",
+      "goals": 100,
+      "collisions": 0,
+      "mean_steps": 90.93,
+      "episodes": 100
+    }
+  ],
+  "selected": {
+    "seed": 0,
+    "model": "runs/generalization_v4/seed0/checkpoint_000000196608.zip",
+    "goals": 100,
+    "collisions": 0,
+    "mean_steps": 84.85,
+    "episodes": 100
+  }
+}

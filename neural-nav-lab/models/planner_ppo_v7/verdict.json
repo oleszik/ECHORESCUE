@@ -1,0 +1,48 @@
+{
+  "summary": [
+    {
+      "family": "stop_start",
+      "cpu_goals": 300,
+      "cpu_collisions": 0,
+      "native_goals": 30,
+      "native_collisions": 0,
+      "native_min_clearance_m": 0.40570727294260356,
+      "mean_native_steps": 239.2
+    },
+    {
+      "family": "occluded_crossing",
+      "cpu_goals": 300,
+      "cpu_collisions": 0,
+      "native_goals": 30,
+      "native_collisions": 0,
+      "native_min_clearance_m": 0.40032124208859565,
+      "mean_native_steps": 237.56666666666666
+    },
+    {
+      "family": "occluded_stop_start",
+      "cpu_goals": 300,
+      "cpu_collisions": 0,
+      "native_goals": 30,
+      "native_collisions": 0,
+      "native_min_clearance_m": 0.46118762344831465,
+      "mean_native_steps": 236.5
+    }
+  ],
+  "cpu_goals": 900,
+  "native_goals": 90,
+  "cpu_min_clearance_m": 0.4086491950527761,
+  "native_min_clearance_m": 0.40032124208859565,
+  "max_native_motion_error_m": 0.014069407666997158,
+  "min_native_actor_displacement_m": 3.600076787080342,
+  "min_native_stop_samples": 17,
+  "min_native_restart_samples": 36,
+  "max_initial_occluded_visibility": 0.0,
+  "min_later_occluded_visibility": 1.0,
+  "min_native_occluded_steps": 17,
+  "max_hold_displacement_m": 0.22010356747287582,
+  "max_hold_speed_m_s": 0.07092977865798977,
+  "max_native_sensor_age_s": 0.4200000000000017,
+  "stale_native_cycles": 11,
+  "native_best_effort_cycles": 2128,
+  "model_sha256": "638d6230d0ef4ebb0570fefddf0f7a7a61217df5d88129c4c468dd9e2e5cee08"
+}
